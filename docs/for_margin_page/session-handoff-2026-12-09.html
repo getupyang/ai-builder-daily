@@ -231,4 +231,18 @@
 <p>另一条上游线索是 <a href="https://github.com/anomalyco/opencode/issues/66084">OpenCode #66084</a>，让插件提前请求后台摘要但暂不应用。可减少等待，也可能白写。当前列在 backlog，未见明确设计批准。<a href="https://github.com/anomalyco/opencode/blob/dev/CONTRIBUTING.md">贡献规则</a>要求先就核心功能达成设计共识。已有<a href="https://github.com/anomalyco/opencode/blob/d80620dd4ed090a72e240f4980fb9cf4a0ee7b6c/packages/core/src/session/compaction.ts#L362-L390">内部触发条件</a>，直接暴露方法可能仍会提前返回。先谈语义、禁用、重复请求和准备后新增纠正如何保留。这个方向主要优化等待，我会排在前两项之后。</p>
 <h3>建议的两次起步</h3>
 <p>第一步花最少成本判断 PR 是否成立。固定 Pi 版本，检查重复工单，做一条无网络、无模型费用的失败测试。若成立，保留修复前后请求差异、最小补丁、相关测试和未覆盖边界。公共复现全部用合成内容。不要上传私人聊天、未公开项目路径、凭据或旧交接原件。</p>
-<p>第二步回到产品。先拿一份已经失效的结果，分别测试“追查事故”和“评估新方案”。再换到写作场景，看看同一套选择办法是否仍然成立。即使第一份 PR 成功，仍要独立回答这一层问题。若最后发现只需要在原会话里及时找回一两句关键纠正，也是一项有价值的产品结论。</p><footer><a href="#top">返回开头</a></footer></main></body></html>
+<p>第二步回到产品。先拿一份已经失效的结果，分别测试“追查事故”和“评估新方案”。再换到写作场景，看看同一套选择办法是否仍然成立。即使第一份 PR 成功，仍要独立回答这一层问题。若最后发现只需要在原会话里及时找回一两句关键纠正，也是一项有价值的产品结论。</p><footer><a href="#top">返回开头</a></footer></main><script>
+// Keep the article URL stable for readers that key annotations by location.href.
+// Plain fragment links still work without JavaScript and for modified clicks.
+document.querySelectorAll('nav a[href^="#"], footer a[href^="#"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target) return;
+    event.preventDefault();
+    target.tabIndex = -1;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: 'start'});
+  });
+});
+</script></body></html>
