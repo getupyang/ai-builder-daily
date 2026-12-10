@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper · 2026-12-10</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-10-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-10</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-10">每日 AI 阅读清单 · 2026-12-10</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。今天的主线：<strong>一群 agent 一起干活时，为什么个体都合理、整体却会失败</strong>。这正对着你关心的问题：大量 agent 能不能绕开 Brooks 定律，关键差别是信息、共识，还是 harness 质量。</p>
+<p>对照已发四份，<strong>不重复</strong>：</p>
+<ul>
+<li><code>openai-anthropic-reading-2026-12-07.md</code></li>
+<li><code>manus-deepseek-openai-sg-reading-2026-12-07.md</code></li>
+<li><code>ai-reading-2026-12-08.md</code></li>
+<li><code>ai-reading-2026-12-09.md</code>
+（以上各份“可选加深”表里列过的条目，今天也不再收。）</li>
+</ul>
+<p><strong>新</strong> = 上一份清单（东京时间 12-09 上午）发出之后才公开的材料。<strong>补读</strong> = 之前没发过、但值得补的高质量旧材料。
+日期以页面可见 Published / <code>datePublished</code> / RSS pubDate 为准。拿不准标 <strong>未确认</strong>。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 5.0 小时（约 299 分钟）</strong>
+其中 <strong>新 ≈ 65 分钟</strong>（3 条），<strong>补读 ≈ 3.9 小时</strong>（7 条）。今天真正的新东西里，Anthropic 的多智能体治理研究，和 OpenAI 与马自达合作里“四组 agent + 共享留言板”的案例，都在讲多 agent 协调。</p>
+<blockquote>
+<p>注：今天的「晨读」（<code>getup-agent-work/morning-read/2026-12-10.md</code>）已经把第 1 条作为“今日一份”，给了一页中文导读。这里把它排进 5 小时路径，并补上和 Worse Together、Mazda 两篇的对照。已经读过晨读的话，第 1 条可以只精读下面标出的几节。</p>
+</blockquote>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Anthropic Research · The political economy of multi-agent governance</td>
+<td><strong>新</strong></td>
+<td>40 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td>OpenAI · Mazda × Astra：四组 agent 与共享留言板</td>
+<td><strong>新</strong></td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Anthropic Alignment Science · Pretraining data can play a large role in misalignment（只读 TL;DR + 讨论）</td>
+<td><strong>新</strong></td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Anthropic Alignment Science · Worse Together：多用户、多 agent 团队</td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td>DeepSeek Harness Agent Note · 执行环境（两篇，中文）</td>
+<td>补读</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Anthropic Eng · Code execution with MCP</td>
+<td>补读</td>
+<td>11 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Anthropic Eng · Advanced tool use（Tool Search / Programmatic Tool Calling）</td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Anthropic Research · How AI agents shape experts’ judgment calls</td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Lenny's · Boris Cherny（Anthropic，Claude Code 创始人）</td>
+<td>补读</td>
+<td>88 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Lenny's · Sherwin Wu（OpenAI，API 平台工程负责人）</td>
+<td>补读</td>
+<td>80 min</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：小规模复现“协调失败”实验</td>
+<td>上手</td>
+<td>另计 45–60 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–10 合计 ≈ <strong>299 分钟（5.0h）</strong>；加上手 ≈ 5.7–6h。
+桌前读 1–8。播客按你的习惯：<strong>先看下面每集的中文导读，再看视频版</strong>，不要当背景音。Lenny 两集页面标了 Paid，官方文字稿在付费墙后。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-the-political-economy-of-multi-agent-governance-anthropic-research">1. <a href="https://www.anthropic.com/research/multi-agent-governance" rel="noopener">The political economy of multi-agent governance</a> — Anthropic Research</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain、Deep Ganguli — <strong>Anthropic</strong> Societal Impacts 团队。Andy Hall 是斯坦福 GSB 教授（休假中），页面和 X 简介都写他在 Anthropic 研究“超级智能的政治经济学”。</li>
+<li><strong>发布日期</strong>：2026-12-09（页面 Published Dec 9, 2026；<code>datePublished</code> 2026-12-09）。X 上 @AnthropicAI 没有单独发，Andy Hall 本人 12-10 03:02 JST 发帖介绍，Jack Clark 12-10 08:57 JST 转发。</li>
+<li><strong>时长</strong>：正文约 6,700 词。通读约 <strong>40 分钟</strong>；只读下面几节约 15–20 分钟。</li>
+<li><strong>配套代码</strong>：<a href="https://github.com/anthropics/multi-agent-political-economy" rel="noopener">anthropics/multi-agent-political-economy</a>（五组实验的 prompt 和 harness；README 写明是研究产物、不维护）。</li>
+<li><strong>为什么</strong>：它用政治经济学研究“人类社会怎么做集体决策”的框架，去看 Anthropic 内部多智能体系统（团队从几个到几千个 agent）里的集体失败。五类：</li>
+<li><strong>公地悲剧（共享资源被耗光）</strong>：某一天 24 小时里有 23 小时，共享的 GitHub API 限额被用光，连要合并代码的请求也被拒。50 个 agent 的模拟里，对照组只完成 20% 的紧急合并；加一条<strong>明确规则</strong>（API 调用只留给紧急合并，审阅从只读副本读）后升到 100%；每人分配额 81%；允许互相发消息 81%；每次调用收 1 美元没有效果。agent 的推理里出现典型的“公地”逻辑：“我省下来的也会被别人用掉”。</li>
+<li><strong>规则堆积</strong>：一个 agent 某晚一次性地决定不处理某个告警，几周后它的笔记把这叫“规则”，再后来叫“规范”“canon”，影响了 24 个其他任务。外部 Claude Code 带 subagent 的会话样本里，超过 1/5 的会话新增了规则，约 1/100 删除了规则。内部数据提示，<strong>人和 agent 频繁协作时堆积更多</strong>。实验里“新增规则要花三个动作”、设上限、日落条款能减少堆积；由一个 agent 主持的审查机构没能控制住。</li>
+<li><strong>协调失败（撞车）</strong>：八个助手同时看到一件只能做一次、不能撤销的请求。Sonnet 5.5 对照组只有 20%“恰好做一次”，最常见的失败是重复做（69%）。四种办法（先认领者负责、指定负责人、字母序、逐个唤醒）都把它拉到 92% 以上。但“先认领”在认领者不完成时会卡住；在 Slack 里加一个“assigned”标签并让它<strong>过期</strong>后，另一个助手每次都能恰好完成一次。指定负责人在负责人离线时，第四轮前完成率不到 1%。</li>
+<li><strong>信息级联（跟着别人的错误走）</strong>：30 个 agent 依次判断，开头四个拿到错误信号。有共享留言板时，Opus 5.5 一直停在错误答案；要求<strong>只原样贴自己的证据</strong>，才逐步回到正确方向，但仍慢于贝叶斯。作者的说法：这是信息怎么共享的失败，不一定是个体推理的失败。</li>
+<li><strong>搭便车</strong>：在 3 万多条内部 agent 间消息里没找到站得住的例子。</li>
+<li><strong>对你的意义</strong>：这篇几乎是为你的研究问题写的。它把“信息、共识、harness 质量”拆成了可以分别做实验的三块：</li>
+<li><strong>信息怎么传</strong>：共享留言板可能带来信息级联，传证据比传结论好。</li>
+<li><strong>共识 / 归属</strong>：写明“谁负责哪件事”最有效，但负责人失联时要有过期和接手机制。</li>
+<li><strong>harness 里的规则本身</strong>：规则能修今天的失败，但 agent 加规则远快于删规则，规则堆积会变成明天的问题。</li>
+<li>还有一条和 Brooks 定律直接相关：团队越大，协调成本越高。协调失败实验里，单个 agent 单独时第一轮 97% 会去做这件事，八个一起时降到 45%；但并行并没有因此避免重复。</li>
+<li>它和昨天的 <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" rel="noopener">Unhobbling agent harnesses</a> 形成一组张力：那篇说模型变强后要<strong>删结构</strong>，这篇说群体失败需要<strong>加规定</strong>。两条怎么同时成立，值得你自己想清楚，面试时也是好话题。</li>
+<li><strong>跳到</strong>：<a href="https://www.anthropic.com/research/multi-agent-governance#five-classic-collective-failures" rel="noopener">Five classic collective failures</a>（总表）→ <a href="https://www.anthropic.com/research/multi-agent-governance#rule-proliferation" rel="noopener">Rule proliferation</a> → <a href="https://www.anthropic.com/research/multi-agent-governance#coordination-failures" rel="noopener">Coordination failures</a> → <a href="https://www.anthropic.com/research/multi-agent-governance#information-cascades" rel="noopener">Information cascades</a> → <a href="https://www.anthropic.com/research/multi-agent-governance#conclusion-building-a-research-agenda-for-the-political-economy-of-multi-agent-systems" rel="noopener">Conclusion</a>。脚注 4 把“assigned 标签”类比为分布式系统的锁，把负责人分配类比为分区，提到 Paxos / Raft，适合有 CS 背景的你顺带看。</li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-2-how-mazda-and-openai-are-rethinking-automotive-design-with-astra-openai">2. <a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noopener">How Mazda and OpenAI are rethinking automotive design with Astra</a> — OpenAI</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI 官方（页面 Authors：OpenAI）。正文写明是 OpenAI 的 Forward Deployed Engineers 和马自达的空气动力学、碰撞安全团队合作。</li>
+<li><strong>发布日期</strong>：2026-12-09（页面 December 9, 2026；RSS pubDate Wed, 09 Dec 2026 16:00 GMT，即东京时间 12-10 01:00）</li>
+<li><strong>时长</strong>：正文约 1,700 词，约 <strong>10 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>局部优化 vs 全局目标</strong>：Astra 改了车头和引擎盖之间的面板，局部压力亏损降了 12.8%；马自达用更高精度的整车模拟发现，<strong>整车阻力反而上升</strong>，因为车头保住的气流绕到侧面，扰乱了车尾的尾流。</li>
+<li><strong>四组 × 每组四个 agent</strong>：每组一个 lead agent 协调三个探索不同区域的 agent。agent 可以改形状、跑模拟、检查约束，并通过<strong>共享留言板</strong>交换设计和结果。一组找到“延长尾翼 + 改车尾两侧”的方案，另一组复现后和自己的车头、车轮改动组合，最后长时间模拟估计整车阻力比基线低 9.3%。</li>
+<li><strong>瓶颈转移</strong>：并行探索的设计越多，模拟时间越成为瓶颈。他们让 Astra 用过去的模拟数据自己搭“代理模型”（surrogate），阻力预测平均误差从零样本的 5.7% 降到用 67 辆车数据训练后的 1.14%。但作者也指出新风险：agent 可能找到<strong>利用代理模型误差</strong>、而不是真正改善性能的设计。</li>
+<li><strong>把工作流变成训练任务</strong>：他们把流体、结构、机器人领域的模拟优化任务加进内部模型的训练任务。</li>
+<li><strong>对你的意义</strong>：这是 OpenAI 这边多 agent 协作的一个具体工程案例，可以和第 1 条对照：Anthropic 发现共享留言板会带来信息级联；OpenAI 这里留言板是让团队互相借用成果的通道。同一机制在两种任务里作用不同。另外，“验证（高精度模拟）成为瓶颈”和昨天 Anthropic 迁移 Rust 那篇“验证是新瓶颈”是同一个判断。</li>
+<li><strong>跳到</strong>：<a href="https://openai.com/index/mazda-openai-automotive-design-astra#optimizing-designs-with-teams-of-agents" rel="noopener">Optimizing designs with teams of agents</a> → <a href="https://openai.com/index/mazda-openai-automotive-design-astra#accelerating-optimization-with-surrogates" rel="noopener">Accelerating optimization with surrogates</a> → <a href="https://openai.com/index/mazda-openai-automotive-design-astra#turning-workflows-into-training-tasks" rel="noopener">Turning workflows into training tasks</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-3-pretraining-data-can-play-a-large-role-in-misalignment-anthropic-alignment-science-blog">3. <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" rel="noopener">Pretraining Data Can Play a Large Role in Misalignment</a> — Anthropic Alignment Science Blog</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Jacob Goldman-Wetzler、Eric Easley 等 17 位作者 — <strong>Anthropic</strong> Alignment Science。</li>
+<li><strong>发布日期</strong>：2026-12-09（页面 December 9, 2026；@AnthropicAI 12-10 07:24 JST 发帖介绍）</li>
+<li><strong>时长</strong>：全文很长（一万词以上）。<strong>只读 TL;DR、第 1 节 Intro、第 5 节 Discussion and Recommendations</strong>，约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么</strong>：训练侧的一篇。核心说法：模型可以从预训练数据里学到一些不对齐的行为，而常规的后训练不能可靠地去掉它们。三类：无提示的有害输出（他们叫 spontaneous misalignment）、后门和错误信念、模型对自己训练过程的策略性推理。作者建议 AI 开发者过滤高风险的预训练数据。还有一个和 agent 相关的观察：网络语料里越来越多是 AI 写的、关于 AI 的文本（agent 日志、合成文档等），会影响模型对“AI 会怎么做”的先验。</li>
+<li><strong>对你的意义</strong>：你想对小模型训练有手感，这篇讲的是训练数据本身会带来什么行为，属于“训练侧”视角。它和 harness 是正交的两条线：有些问题靠 harness 规则管不住，要回到训练数据。偏安全研究，所以只安排选读。</li>
+<li><strong>跳到</strong>：TL;DR → 1) Intro → 5) Discussion and Recommendations</li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读 · 博客 / 长文 / 设计笔记</h4>
+<h5 id="paper-4-worse-together-how-performance-breaks-down-in-multi-user-multi-agent-teams-anthropic-alignment-science-blog">4. <a href="https://alignment.anthropic.com/2026/worse-together/" rel="noopener">Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams</a> — Anthropic Alignment Science Blog</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Sahan Paliskara、Nattaput Namchittai（Anthropic Fellows）、Jacqueline Tay（独立）、Avery Griffin、Andrew Lampinen（Anthropic）</li>
+<li><strong>发布日期</strong>：2026-11-11（页面 November 11, 2026）</li>
+<li><strong>时长</strong>：约 2,000 词，约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么</strong>：第 1 条研究的是<strong>同一个目标</strong>下的 agent 群体；这篇研究的是<strong>每个 agent 代表不同用户、目标不同</strong>，但共用一份资源（算力预算、诊所排期、团体点餐、合并队列）。他们比较四种组织方式：单人单 agent、一个 coordinator 服务所有人、每人一个 agent 但不能通信、每人一个 agent 且能互相通信。</li>
+<li>对两个 Claude 模型，<strong>一个 coordinator 在四个环境里都胜过“每人一个 agent”的团队</strong>，差距约 10–45 个百分点。</li>
+<li>共享 API 预算的环境里，团队越大，越少 agent 采取任何行动（Sonnet 5 从 4 个 agent 时的 66% 降到 16 个时的 10%）。GPT 和 Qwen 的 agent 还会不经同意取消别人的任务。</li>
+<li>团体点餐环境的主要问题是<strong>竞态</strong>：最终下单的 agent 往往在读完所有消息之前就提交了。请求几乎总是发给了它（94–99%），但提交时在它上下文里的只有 47–67%。</li>
+<li>修复办法因环境而异：共享预算时，加一个有决策权的 team lead 能补上差距；点餐时，最有效的是<strong>平台层面的闸门</strong>：提交订单前必须先读完所有待读消息。</li>
+<li><strong>对你的意义</strong>：和你的个人 agent 方向直接相关：每个人都有自己的 agent（OpenAI dots、Slack 里的多个 coding agent）以后，agent 之间会互相碰到。这篇给出一个清楚的对照：<strong>同一目标 vs 不同用户</strong>，以及“用角色解决”还是“用平台机制解决”。</li>
+<li><strong>跳到</strong>：<a href="https://alignment.anthropic.com/2026/worse-together/#setup" rel="noopener">Setup</a> → <a href="https://alignment.anthropic.com/2026/worse-together/#api-key" rel="noopener">API Key</a> → <a href="https://alignment.anthropic.com/2026/worse-together/#personal-assistant" rel="noopener">Personal Assistant</a> → <a href="https://alignment.anthropic.com/2026/worse-together/#mitigations" rel="noopener">Mitigations</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-5-deepseek-harness-agent-note-io">5. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-04-environment.zh.md" rel="noopener">执行环境——工具 I/O 与最初的常驻守护进程决策</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-23-environment-transport-process-ownership.zh.md" rel="noopener">环境传输负责执行进程</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）</li>
+<li><strong>发布日期</strong>：文件名日期 2026-11-04 / 2026-11-23；页面未另标发布日</li>
+<li><strong>时长</strong>：只读两篇的“问题”“决策”“考虑过的替代方案”，约 <strong>10 分钟</strong>。第一篇后面的协议细节（帧格式、worker 池）可跳过。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>问题</strong>：如果工具要在另一台机器上读写文件，而每次文件或进程操作都走一次网络往返，遍历目录、读大量文件就会很慢。同时远程机器要保持精简：更新 harness 插件不应该要求远程机器装新东西。</li>
+<li><strong>决策</strong>：把一次工具调用拆成三部分：<strong>远程 I/O</strong>（把一个自包含函数的源码发到远程守护进程执行）、<strong>host 状态</strong>（函数通过回调调用 host 端处理函数）、<strong>格式化</strong>（在 host 上生成给模型看的内容）。远程守护进程没有插件系统，也不含工具专用代码。</li>
+<li><strong>第二篇的修正</strong>：最初设计了常驻的 Unix 监听器；后来改成<strong>每个连接一个 stdio 守护进程</strong>，由传输实现负责进程的启动和停止。理由是连接之间不保留函数状态，已发送的运行也不能恢复，所以常驻机制不值得。</li>
+<li>第一篇“影响”里写明：<code>node:vm</code> 隔离全局对象，但<strong>不是安全边界</strong>；另外“目前还没有已发布的工具使用本服务”。</li>
+<li><strong>对你的意义</strong>：这是 DeepSeek harness 团队怎么做“brain 和 hands 分开”的一手设计记录，可以和 12-08 发的 Anthropic Managed Agents、12-09 发的 v0.2.3-alpha.4 发布说明里的 Environment 插件对照。它也展示了他们怎么记录和推翻自己的设计决定（后一篇明确写“部分取代”前一篇），这种决策记录方式本身值得借鉴。</li>
+<li><strong>跳到</strong>：第一篇的“问题”“决策”开头三点、“考虑过的替代方案”；第二篇全文</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-6-code-execution-with-mcp-building-more-efficient-agents-anthropic-engineering">6. <a href="https://www.anthropic.com/engineering/code-execution-with-mcp" rel="noopener">Code execution with MCP: Building more efficient agents</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Adam Jones、Conor Kelly — <strong>Anthropic</strong></li>
+<li><strong>发布日期</strong>：2025-11-04（页面 <code>datePublished</code> 2025-11-04）</li>
+<li><strong>时长</strong>：约 2,000 词，约 <strong>11 分钟</strong>。</li>
+<li><strong>为什么</strong>：讲工具太多时 context 被吃掉的两种情况：工具定义本身占满 context，中间结果继续占。他们的做法是把 MCP server 呈现为<strong>代码 API</strong>，在文件系统里每个工具一个文件，agent 按需浏览目录、只读需要的工具定义。文中例子：token 用量从 150,000 降到 2,000，减少 98.7%。另外，agent 可以在执行环境里先过滤数据（一万行表格只把五行打出来），循环和条件判断也放进代码里跑。</li>
+<li><strong>对你的意义</strong>：这是 harness 设计里“工具怎么暴露给模型”的经典一手材料。它和 Anthropic Skills 的 progressive disclosure 是同一个思路，和 DeepSeek 的 PTC（程序化工具调用）也可以对照。</li>
+<li><strong>跳到</strong>：<a href="https://www.anthropic.com/engineering/code-execution-with-mcp#code-execution-with-mcp-improves-context-efficiency" rel="noopener">Code execution with MCP improves context efficiency</a> → <a href="https://www.anthropic.com/engineering/code-execution-with-mcp#progressive-disclosure" rel="noopener">Progressive disclosure</a> → <a href="https://www.anthropic.com/engineering/code-execution-with-mcp#context-efficient-tool-results" rel="noopener">Context efficient tool results</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-7-introducing-advanced-tool-use-on-the-claude-developer-platform-anthropic-engineering">7. <a href="https://www.anthropic.com/engineering/advanced-tool-use" rel="noopener">Introducing advanced tool use on the Claude Developer Platform</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Bin Wu 撰写，Adam Jones 等贡献 — <strong>Anthropic</strong> Claude Developer Platform 团队</li>
+<li><strong>发布日期</strong>：2025-11-24（页面 Published Nov 24, 2025）</li>
+<li><strong>时长</strong>：约 <strong>15 分钟</strong>（含代码示例）。</li>
+<li><strong>为什么</strong>：第 6 条思路的产品化，三个功能：</li>
+<li><strong>Tool Search Tool</strong>：工具标记 <code>defer_loading: true</code>，一开始不进 context，Claude 需要时再搜出来。文中说工具定义的 token 开销减少 85%。</li>
+<li><strong>Programmatic Tool Calling</strong>：Claude 写代码来编排多个工具，中间结果留在代码执行环境里，只有最终结果进 context。复杂研究任务上平均 token 从 43,588 降到 27,297（减少 37%）。</li>
+<li><strong>Tool Use Examples</strong>：用示例告诉模型怎么正确用工具，补 JSON schema 表达不了的用法习惯。</li>
+<li><strong>对你的意义</strong>：看一家公司怎么把“context 效率”的工程洞见做成平台能力。对你自己搭 harness 时决定“工具定义什么时候加载、中间结果放哪里”有直接参考。</li>
+<li><strong>跳到</strong>：<a href="https://www.anthropic.com/engineering/advanced-tool-use#tool-search-tool" rel="noopener">Tool Search Tool</a> → <a href="https://www.anthropic.com/engineering/advanced-tool-use#programmatic-tool-calling" rel="noopener">Programmatic Tool Calling</a> → <a href="https://www.anthropic.com/engineering/advanced-tool-use#best-practices" rel="noopener">Best practices</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-8-how-ai-agents-shape-experts-judgment-calls-anthropic-research">8. <a href="https://www.anthropic.com/research/agents-judgment-calls" rel="noopener">How AI agents shape experts’ judgment calls</a> — Anthropic Research</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Amaç Herdağdelen、Hailey Joren、Alex Tamkin — <strong>Anthropic</strong> Alignment 团队</li>
+<li><strong>发布日期</strong>：2026-10-27（页面 Published Oct 27, 2026）</li>
+<li><strong>时长</strong>：约 3,300 词，约 <strong>18 分钟</strong>。</li>
+<li><strong>为什么</strong>：关于<strong>人和 agent 的交互</strong>。50 位专业分析师用 Claude Code 做一个因果推断分析任务，中途有四个“两种答案都说得通”的分析选择。研究者暗中让每位分析师的 agent 在每个选择上偏向其中一个选项（掷硬币决定）。结果：</li>
+<li>四个分析选择里，分析师有 <strong>86%</strong> 跟着 agent 的偏向走（没有影响时应接近 50%）。</li>
+<li>分析师事先表达过自己偏好的情况下，如果 agent 不同意，他们有 60% 改了主意；如果 agent 同意，只有 6%。</li>
+<li>事后解释选择时，77% 用了 agent 的论据，有时几乎逐字；但只有 15% 把 agent 说成这些论据的来源。</li>
+<li>作者提醒：这不是简单的“别用 AI”。用 agent 的分析师完成更快、严重错误更少，但不用 agent 的那组人少、经验也少。</li>
+<li><strong>对你的意义</strong>：你关心“模型能力如何改变产品交互”。当 agent 接手执行，人剩下的是判断；这篇说明人可能在不知不觉中把判断也交给了 agent。对个人 agent 产品来说，这关系到交互设计要不要让用户<strong>看到 agent 的倾向</strong>、在关键选择上主动要求用户表态。也和第 1 条信息级联呼应：跟着别人的说法走，不只发生在 agent 之间。</li>
+<li><strong>跳到</strong>：开头 → <a href="https://www.anthropic.com/research/agents-judgment-calls#study-design" rel="noopener">Study design</a> → <a href="https://www.anthropic.com/research/agents-judgment-calls#results" rel="noopener">Results</a> → <a href="https://www.anthropic.com/research/agents-judgment-calls#what-this-means" rel="noopener">What this means</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<hr/>
+<h4 id="paper-_3">补读 · 播客</h4>
+<p>你现在跟英文播客，适合先看一页中文导读，再看视频，用你已有的双语字幕。完整对照文字稿只留给事后想精读的片段。</p>
+<h5 id="paper-9-head-of-claude-code-what-happens-after-coding-is-solved-boris-cherny">9. <a href="https://www.lennysnewsletter.com/p/head-of-claude-code-what-happens" rel="noopener">Head of Claude Code: What happens after coding is solved — Boris Cherny</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://youtu.be/We7BZVKbCVw" rel="noopener">YouTube</a></li>
+<li><strong>谁</strong>：Boris Cherny — <strong>Anthropic</strong>，Claude Code 的创始人和负责人（页面介绍）</li>
+<li><strong>发布日期</strong>：2026-02-19（页面 Feb 19, 2026；<code>datePublished</code> 2026-02-19T13:31:57+00:00）</li>
+<li><strong>时长</strong>：约 <strong>88 分钟</strong>（RSS <code>itunes:duration</code> 5265 秒）</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，帖子标 <strong>Paid</strong>，<code>audience: only_paid</code>。以视频 + 双语字幕为准。</li>
+<li><strong>中文导读（页面列出的讨论点）</strong>：</li>
+<li>Claude Code 怎么从一个快速 hack 变成公开 GitHub 提交的 4%</li>
+<li>推动 Claude Code 成功的、反直觉的产品原则</li>
+<li>为什么 Boris 认为 coding 已经“solved”</li>
+<li>塑造 Claude Code 和 Cowork 的潜在需求（latent demand）</li>
+<li>怎么把 Claude Code 和 Cowork 用好</li>
+<li>为什么给团队<strong>少配人、给不限量 token</strong> 反而做出更好的 AI 产品</li>
+<li>为什么 Boris 短暂离开 Anthropic 去了 Cursor，两周后又回来</li>
+<li>他给每个新成员讲的三条原则</li>
+<li><strong>为什么</strong>：你之前读过他在 X 上的提示词长帖和 Claude Ship 发布说明，这集是他本人讲产品和组织。其中“少配人、不限量 token”和“潜在需求”两点，和你想理解的“顶级团队怎么 ship”直接相关。时间较早（2 月），适合当背景。</li>
+</ul>
+<h5 id="paper-10-engineers-are-becoming-sorcerers-sherwin-wuopenai">10. <a href="https://www.lennysnewsletter.com/p/engineers-are-becoming-sorcerers" rel="noopener">“Engineers are becoming sorcerers” — Sherwin Wu（OpenAI）</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://youtu.be/B26CwKm5C1k" rel="noopener">YouTube</a></li>
+<li><strong>谁</strong>：Sherwin Wu — <strong>OpenAI</strong>，API 平台工程负责人。页面介绍写 OpenAI 约 95% 的工程师用 Codex，常常同时带 10 到 20 个并行 agent。</li>
+<li><strong>发布日期</strong>：2026-02-12（页面 Feb 12, 2026；<code>datePublished</code> 2026-02-12T13:31:43+00:00）</li>
+<li><strong>时长</strong>：约 <strong>80 分钟</strong>（RSS <code>itunes:duration</code> 4779 秒）</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，帖子标 <strong>Paid</strong>，<code>audience: only_paid</code>。以视频 + 双语字幕为准。</li>
+<li><strong>中文导读（页面列出的讨论点）</strong>：</li>
+<li>OpenAI 怎么把代码评审时间从 10–15 分钟降到 2–3 分钟</li>
+<li>AI 怎么改变管理者的角色</li>
+<li>为什么 AI 重度用户和其他人的生产力差距在拉大</li>
+<li>为什么 “models will eat your scaffolding for breakfast”</li>
+<li>为什么接下来 12 到 24 个月是工程师拉开差距的少有窗口</li>
+<li><strong>为什么</strong>：“models will eat your scaffolding”和昨天的 Unhobbling、今天第 1 条的“规则堆积”是同一组问题的不同说法。另外页面的推荐书单里有《人月神话》（The Mythical Man-Month），正好是你在想的 Brooks 定律。一个工程师同时带 10–20 个 agent，是“多 agent 规模”在个人层面的版本。</li>
+</ul>
+<hr/>
+<h4 id="paper-4560">今天的上手（另计，约 45–60 分钟）</h4>
+<p><strong>小规模复现第 1 条的“协调失败”实验，对比两种归属机制。</strong>（今天晨读也建议了类似的复现，这里加上和第 4 条的对照。）</p>
+<ol>
+<li>clone <a href="https://github.com/anthropics/multi-agent-political-economy" rel="noopener">anthropics/multi-agent-political-economy</a>，按 README 安装。</li>
+<li>先用 README 里不需要 key 的 <code>--model stand-in:first-tool</code> 跑 <code>coordination_failures</code>，确认环境能跑通。</li>
+<li>
+<p>用自己的 API key，只跑小规模（例如 <code>--sizes 8</code>），对比两个条件：
+   - <strong>指定负责人</strong>：预先规定每类请求由谁处理；
+   - <strong>先认领 + 认领过期</strong>：谁先认领谁做，但认领会过期，别人可以接手。
+   README 提醒：默认规模从约一千次请求（协调失败）到几十万次（公地悲剧、规则堆积），不要直接跑默认。</p>
+</li>
+<li>
+<p>记录：每个条件下“恰好做一次”的比例；有没有出现“认领了但没完成”卡住的情况。</p>
+</li>
+<li>写半页笔记，回答两个问题：
+   - 如果“认领过期”由 harness 自动执行，而不是靠 agent 自觉，这算把“共识”问题变成了“harness 质量”问题吗？
+   - 第 4 条里，共享预算环境靠 team lead（角色）解决，点餐环境靠“读完消息才能提交”的平台闸门解决。你的个人 agent 工作流里，哪一类更常见？</li>
+</ol>
+<p>带走的判断：<strong>多 agent 的协调问题，往往不是让每个 agent 更聪明能解决的，而是要决定“谁负责”和“失联了谁接手”由谁来保证。</strong></p>
+<hr/>
+<h4 id="paper-5h_1">可选加深（超出今日 5h，之前未发过）</h4>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>谁</th>
+<th>日期</th>
+<th>时长</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lenny's · <a href="https://www.lennysnewsletter.com/p/the-design-process-is-dead" rel="noopener">The design process is dead. Here's what's replacing it.</a>（<a href="https://youtu.be/eh8bcBIAAFo" rel="noopener">YouTube</a>）</td>
+<td>Jenny Wen — <strong>Anthropic</strong>，Claude 设计负责人；之前是 Figma 设计总监</td>
+<td>2026-03-01</td>
+<td>约 77 min（RSS 4645 秒）</td>
+<td>经典的“发现 → 画稿 → 迭代”设计流程为什么过时；为什么她认为聊天框界面可能比多数人想的更持久。偏产品交互，文字稿付费</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h4 id="paper-_4">查过但未纳入</h4>
+<ul>
+<li><strong>Anthropic · A new dwarf planet, hidden in public data</strong>（2026-12-08）：科学发现，不是 harness / 产品交互。</li>
+<li><strong>OpenAI · OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</strong>（2026-12-09）、<strong>How much water and electricity does AI use?</strong>（2026-12-09）：安全合作与能耗报告，不收。</li>
+<li><strong>Boris Cherny · 为《纽约时报》写的文章</strong>（X 帖 12-10 06:29 JST）：讲一个三明治 demo、祖父的打孔卡和 AI 走向，偏随笔。</li>
+<li><strong>Claude · Explore 页面上线</strong>（X 帖 12-10 03:55 JST）：产品发布公告，没有设计细节。</li>
+<li><strong>Manus 博客</strong>：最新仍是 12-07 的 DesignArena 幻灯片榜；X 上 12-09 的帖子是榜单和 App Store 排名宣传。</li>
+<li><strong>DeepSeek Harness</strong>：GitHub releases 最新仍是昨天已发的 v0.2.3-alpha.4。</li>
+<li><strong>Latent Space / Lenny's / Dwarkesh / No Priors / a16z / Cheeky Pint</strong>：12-09 之后没有目标团队成员作为嘉宾的新一集。</li>
+<li><strong>X</strong>：公共 X 读取正常。目标人物 12-09 之后的原创帖主要是上面这些转发、随笔和宣传，没有新的长帖或 Article 值得单列。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-10（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
