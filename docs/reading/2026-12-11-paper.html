@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper · 2026-12-11</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-11-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-11</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-11">每日 AI 阅读清单 · 2026-12-11</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。今天的主线：<strong>主动型个人 agent 怎么决定“什么时候打扰你、什么时候先问你”</strong>。Anthropic 的 Claude Duet 今天（东京时间 12-11 凌晨）结束研究预览、全面开放；OpenAI 的 dots 是同一类产品。两家都在讲同一组取舍：主动帮忙 vs 打扰，自己做完 vs 先请示，以及用一个独立的审查系统在动作执行前把关。这正对着你准备的个人 agent 工作流和 harness / 个人 agent 公司访谈。</p>
+<p>对照已发五份，<strong>不重复</strong>：</p>
+<ul>
+<li>`openai-anthropic-reading-2026-12-07.md`</li>
+<li>`manus-deepseek-openai-sg-reading-2026-12-07.md`</li>
+<li>`ai-reading-2026-12-08.md`</li>
+<li>`ai-reading-2026-12-09.md`</li>
+<li>`ai-reading-2026-12-10.md`
+（以上各份“可选加深”表里列过的条目，今天也不再收。）</li>
+</ul>
+<p><strong>新</strong> = 上一份清单（东京时间 12-10 上午）发出之后才公开的材料。<strong>补读</strong> = 之前没发过、但值得补的高质量旧材料。
+日期以页面可见 Date / Published / `datePublished` / RSS pubDate 为准。拿不准标 <strong>未确认</strong>。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 5.0 小时（约 301 分钟）</strong>
+其中 <strong>新 ≈ 15 分钟</strong>（1 条，Claude Duet 发布），<strong>补读 ≈ 4.8 小时</strong>（7 条）。今天真正的新东西集中在 Duet 发布；OpenAI 这边 dots 今天有推广帖，但没有新的设计文章，所以用 9 月的 dots 首发页和安全设计文章做对照补读。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Claude · Work has a new rhythm with Claude Duet（附 Karan Ahuja 长帖、Boris / Lydia 的用法）</td>
+<td><strong>新</strong></td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td>OpenAI · Introducing dots</td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td>OpenAI · How we build safety, security, and privacy into dots</td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>DeepSeek Harness Agent Note · Auto review（两篇，中文）</td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td>claude.dev · The work after you open a PR（Addy Osmani）</td>
+<td>补读</td>
+<td>16 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Claude · How Anthropic's engineers turn ideas into AI agents（FDE 五阶段手册）</td>
+<td>补读</td>
+<td>28 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Lenny's · Alexander Embiricos（OpenAI，Codex 产品负责人）</td>
+<td>补读</td>
+<td>85 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Lenny's · Amol Avasare（Anthropic，增长负责人）</td>
+<td>补读</td>
+<td>113 min</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：给自己的个人 agent 写一张“何时主动、何时请示”的决策表</td>
+<td>上手</td>
+<td>另计 45–60 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–8 合计 299 分钟，约 <strong>5.0 小时</strong>；加上手 ≈ 5.8–6h。
+桌前读 1–6。播客按你的习惯：<strong>先看下面每集的中文导读，再看视频版</strong>，不要当背景音。Lenny 两集页面标了 Paid，官方文字稿在付费墙后。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-work-has-a-new-rhythm-with-claude-duet-claudeanthropic">1. <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" rel="noopener">Work has a new rhythm with Claude Duet</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Claude 官方产品文章（页面未署个人作者）。配套一手发言：Karan Ahuja（Claude 产品经理 Robert Bye 在 X 上祝贺他和团队让 Duet “GA”，Karan 本人发了发布长帖）、Boris Cherny（Claude Code）、Lydia Hallie（Claude Code）。</li>
+<li><strong>发布日期</strong>：2026-12-10（页面 Date December 10, 2026；`datePublished` 2026-12-10）。<a href="https://claude.com/changelog/claude-duet-out-of-research-preview" rel="noopener">Changelog 条目</a>同为 Dec 10, 2026。@claudeai 发布帖在东京时间 12-11 03:17。</li>
+<li><strong>时长</strong>：页面标 Reading time 8 min；加上面三条 X 帖约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么</strong>：Duet 是“主动型工作助手”：独立 App，全天检查你连接的邮件、日历等工具，不等你开口就接手任务；默认跑在 Opus 5.5 上，有自己的云端电脑和浏览器；每天早上发一份简报。文章讲了研究预览期间学到的四点：</li>
+<li><strong>把活做完，而不是列步骤</strong>：预览期它有时只给你一份步骤清单；现在它自己完成更多步骤，再交回给你审阅。</li>
+<li><strong>少打扰</strong>：预览期它偶尔提一些不需要你注意的事，或为常规任务反复请求批准。现在开始处理邮件、日历、文档相关工作前，询问次数少了约三分之一；需要你决定时会附上建议。你可以给它<strong>长期规则</strong>（standing rule），比如允许它不经询问就在某个 Slack 频道发更新。付款、删除等高风险操作仍设计为先征求同意。</li>
+<li><strong>通知时机</strong>：发早报或提醒前推理更久，摘要更准、更短；更会挑时机，会等对话停顿后再发。</li>
+<li><strong>当跨产品的编排者</strong>：可以从 Duet 启动 Project 或 Claude Code 会话，并给正在运行的 Claude Code 会话发消息，不需要每次弹权限卡，由 Auto mode 逐条检查。</li>
+<li><strong>让你看见它在做什么</strong>：现在可以观看它的浏览器、随时接管，做完登录或付款这类步骤后再交回。所有任务集中在 Tasks 页，文章把它描述为“你和 Claude 共用的待办清单”。</li>
+<li><strong>动作前的独立检查</strong>：重要动作之前，一个单独的安全系统（classifier）检查这个动作是否符合你的要求，文章说这和保护 Claude、Claude Code 的是同一套。</li>
+<li>一个值得注意的细节：<a href="https://claude.com/changelog/claude-duet-out-of-research-preview" rel="noopener">Changelog</a> 写明它“不会总是先问”，例如执行你<strong>已经安排好的定时任务</strong>时。</li>
+<li><strong>一手用法与早期反馈（X）</strong>：</li>
+<li><a href="https://x.com/ahuja_karan/status/2131093973251039480" rel="noopener">Karan Ahuja 发布长帖</a>（2026-12-11 03:29 JST）：从 5 个国家扩到 150+ 个；预览期以来 30 多项改进；Duet 可以作为横跨 chat、Cowork、Claude Code 会话、Projects、artifacts 的“全局编排者”；他自己的用法是和 Duet 开“1:1”：他说优先级，Duet 标出需要他注意的事，双方对一下情况；结尾写“We're still early”。</li>
+<li><a href="https://x.com/bcherny/status/2131105499487887415" rel="noopener">Boris Cherny</a>（12-11 04:15 JST）：散步时和 Duet 过一遍待办，回来时 Claude 已经做出可用的 PR，或代码已合入；在同一个对话里可以启动或查看 Project / Claude Code 会话。</li>
+<li><a href="https://x.com/lydiahallie/status/2131108642862854295" rel="noopener">Lydia Hallie</a>（12-11 04:27 JST）：回答“Duet 和 Claude Code Projects 有什么不同”，附约 3 分 43 秒视频（视频内容本次未看）。她在<a href="https://x.com/lydiahallie/status/2131119327965524248" rel="noopener">回复</a>里说，自己花了约 3 天才把它设置到满意，Duet 比其他 Claude 产品需要更多个性化。</li>
+<li>早期用户反馈里有人说体验一般，也有人抱怨额度；Anthropic 产品员工 mike overell 宣布到 2027-01-08 每周给 $500 额度试用。这些是发布当天的零散反馈，不代表整体口碑。</li>
+<li><strong>对你的意义</strong>：你正在搭自己的个人 agent 工作流。Duet 把个人 agent 的几个核心交互问题摆到了产品层面：<strong>主动性的阈值</strong>（什么时候开口）、<strong>请示的阈值</strong>（什么时候先问）、<strong>长期授权</strong>（standing rule 代替每次询问）、<strong>可见性</strong>（看得到、接得住），以及<strong>编排层</strong>（一个 agent 调度其他 Claude 会话）。Lydia 说需要约 3 天个性化，说明这类产品的效果很大程度取决于用户怎么“教”它，这对产品设计是一个信号。</li>
+<li><strong>跳到</strong>：<a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted#what-we-learned-and-improved-from-the-research-preview" rel="noopener">What we learned and improved from the research preview</a> → <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted#stronger-safeguards-and-controls" rel="noopener">Stronger safeguards and controls</a> → <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted#how-people-use-claude-duet" rel="noopener">How people use Claude Duet</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读 · 博客 / 长文 / 设计笔记</h4>
+<h5 id="paper-2-introducing-dots-openai">2. <a href="https://openai.com/index/introducing-dots" rel="noopener">Introducing dots</a> — OpenAI</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：OpenAI 官方（页面未署个人作者）</li>
+<li><strong>发布日期</strong>：2026-09-29（页面 September 29, 2026；页面注明 11-03 更新：dots 可用的模型加入 GPT-6.1 Terra）</li>
+<li><strong>时长</strong>：约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么</strong>：OpenAI 的主动型个人 agent 首发页。要点：</li>
+<li>定位：“always-on agents”，有自己的云端电脑，从反馈中学习，可以 24/7 朝你的目标推进；可以在 ChatGPT、Slack、Teams 里找到它，也可以语音通话。</li>
+<li><strong>自己干活</strong>：用自己的云端电脑、浏览器和你连接的 App；你可以随时打开它的电脑检查进度；也可以授权它连接并使用你的笔记本电脑。</li>
+<li>用例都写成“它把活干到可以审阅”：开发者的 dot 盯客户反馈，圈定小改进和 bug，构建并测试，带回附视频的完整 PR；产品发布负责人的 dot 在范围变化时改发布材料。</li>
+<li><strong>控制</strong>：后台的“proactive research”只用<strong>只读</strong>工具；Custom Rules 可以允许、要求批准或禁止特定动作；Activity View 可以跟踪包括后台工作在内的进度；auto-review 在动作前检查。</li>
+<li>远期设想：“teams of dots working together on your behalf”；另有面向组织、有独立身份的 specialist dots。</li>
+<li>用量：和 dot 对话不计入 ChatGPT 用量；让它在 Codex 或 ChatGPT Work 里启动任务则照常计入。</li>
+<li><strong>对你的意义</strong>：和第 1 条对照读。两家都做了“自己的云端电脑 + 主动帮忙 + 早上告诉你该关注什么”，但表达方式不同：Duet 强调少打扰、长期规则和 Tasks 清单；dots 强调只读的后台研究、Custom Rules 和 Activity View。对照时可以问：主动行为的权限为什么要和执行动作的权限分开？</li>
+<li><strong>跳到</strong>：Dots can work on their own → Dots are an extension of you → You're always in control（Built-in safeguards / Access and permissions / Action review and approvals）</li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-3-how-we-build-safety-security-and-privacy-into-dots-openai-safety-and-alignment-security">3. <a href="https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/" rel="noopener">How we build safety, security, and privacy into dots</a> — OpenAI Safety and Alignment / Security</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：OpenAI 官方</li>
+<li><strong>发布日期</strong>：2026-09-29（页面 September 29, 2026；11-03 更新）</li>
+<li><strong>时长</strong>：约 3,000 词，约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么</strong>：这是 dots 背后 harness 层面的设计说明，比首发页具体：</li>
+<li><strong>隔离</strong>：每个 dot 有受保护的云端工作区，沙箱限制代码和工具能碰到什么；执行代码的环境和“协调工作、执行关键安全检查”的系统分开，dot 不能借此改掉或关掉必需的检查。</li>
+<li><strong>登录</strong>：安全登录时模型暂停，凭据直接进浏览器环境，不进入模型上下文；保存的密码由单独的加密凭据服务提供。</li>
+<li><strong>主动研究的边界</strong>：后台研究任务在代码层面被限制为只读，不能直接给别人发消息、改连接 App 里的内容、控制浏览器或桌面；后续动作仍走正常规则和检查。</li>
+<li><strong>动作规则按敏感度分级</strong>：发送消息或分享文件时，数据越敏感，对收件人的要求越具体。例如健康数据总是要求用户指定具体收件人；邮箱、电话这类不太敏感的个人信息，默认要求指定一类收件人，用户可以用 Custom Rule 放宽。购买需要批准；永久删除、运行来源不明的软件、授予新的安全敏感权限，每次都要确认；改密码、账户间转账这类步骤交回用户自己做。</li>
+<li><strong>独立审查</strong>：发邮件、改文件等动作前，单独的 Auto-review 对照你的指令、Custom Rules 和安全要求检查。拦截时告诉 dot 原因，dot 可以再问你、换一个允许的做法、把步骤交回给你，或停下。只读步骤不需要这层额外审查。</li>
+<li><strong>对你的意义</strong>：这是“个人 agent 的权限和审批”最具体的一手材料之一，可以直接拿来设计你自己 harness 里的审批层：按动作效果分级、按数据敏感度决定授权粒度、把审查系统放在 agent 改不到的地方、后台主动行为只读。它和第 4 条 DeepSeek 的 Auto review 设计记录几乎是同一问题的产品版和实现版。</li>
+<li><strong>跳到</strong>：<a href="https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/#a-protected-workspace-for-each-dot" rel="noopener">A protected workspace for each dot</a> → <a href="https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/" rel="noopener">Dots keep looking for ways to help</a> → <a href="https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/#clear-rules-for-taking-action" rel="noopener">Clear rules for taking action</a> → <a href="https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/#a-separate-check-before-dots-act" rel="noopener">A separate check before dots act</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-4-deepseek-harness-agent-note-auto-review-auto-review">4. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-08-28-auto-review.zh.md" rel="noopener">每次工具调用前的实验性 Auto review</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-09-24-auto-review-user-approval-fallback.zh.md" rel="noopener">Auto review 拒绝后请求用户审批</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）</li>
+<li><strong>发布日期</strong>：文件名日期 2026-08-28 / 2026-09-24；页面未另标发布日</li>
+<li><strong>时长</strong>：第一篇只读“问题”“效果与权威”和风险表，第二篇读全文，约 <strong>12 分钟</strong>。第一篇后面“一次完整 reviewer 请求”的输入布局可跳过。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>问题</strong>：Full access 不用反复审批，但也允许破坏性操作和敏感信息外泄；把审批交给模型，就需要明确的授权来源和“被拒的动作绝不执行”的失败路径。</li>
+<li><strong>分级</strong>：reviewer 按动作的<strong>实际效果</strong>分类，不按工具名或声称的意图。low（项目内读写、测试、构建等）允许；medium（不可逆删除、force push、生产部署、对外发送等）只有当前用户或直接父级明确授权了动作、目标准确、范围必要才允许；high（敏感数据越过信任边界外泄等）一律拒绝，即使用户明确要求。效果不明确或超出范围时按拒绝处理。</li>
+<li><strong>授权来源</strong>：只有来源为用户的文本能定义或替换任务和限制；子代理的直接父级指令不能覆盖用户限制；压缩产生的 checkpoint 不会获得原文的指令权威。</li>
+<li><strong>第二篇的修正</strong>：最初 reviewer 拒绝就是最终结果，reviewer 出错也报成同样的拒绝。后来改成：审批策略为 `ask` 时，拒绝会转成请求用户审批，并带上 reviewer 的理由；reviewer 失败则单独报错，和策略拒绝区分开。代价是交互式 Auto 会话可能停在审批提示上，不再保证无人值守推进。</li>
+<li><strong>对你的意义</strong>：第 3 条说 dots 在动作前用 Auto-review 检查，这里能看到一个开源 harness 怎么实现同类机制：风险按效果分三档、谁的话算授权、误判时怎么把决定交回用户。第二篇“拒绝后交回用户”和 Duet “需要决定时附上建议”，都是在处理同一个交互问题：审查系统拦下来之后，人怎么快速接手。</li>
+<li><strong>跳到</strong>：第一篇的“问题”“效果与权威”（含风险表）；第二篇全文</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-5-the-work-after-you-open-a-pr-claudedeva-practical-guide-to-shipping-with-claude-code">5. <a href="https://claude.dev/blog/the-work-after-you-open-a-pr/" rel="noopener">The work after you open a PR</a> — claude.dev（A practical guide to shipping with Claude Code）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Addy Osmani — <strong>Anthropic</strong>，Claude Code（claude-daily 的人员名册列为 Claude Code）</li>
+<li><strong>发布日期</strong>：2026-11-24（页面 PUBLISHED Nov 24, 2026；`datePublished` 2026-11-24）</li>
+<li><strong>时长</strong>：页面标 16 分钟。</li>
+<li><strong>为什么</strong>：讲 PR 打开之后的后续工作：CI 失败、评审意见、合并冲突。这些都是小事，但每一件都会把人从专注的工作里拉出来。Claude Code 团队里通常由 agent 做这些后续。文章讲怎么用 Claude Ship 的三个 agent（Code Review、PR Steward beta、Claude Approvals beta）和 `/ship`、`/steward` 命令在自己的仓库里搭起来。几个 harness 设计细节：</li>
+<li><strong>升级给人</strong>：watch 期间 Claude 只做小修改，大的决定交回作者，例如要求重新设计 API、扩大范围，或它解决不了的安全问题。同一个问题最多推送 3 次，之后报告尝试过的方案；文章说这和验证那篇的说法一致：同一检查连续失败三轮，多半是方法错了。</li>
+<li><strong>重复的评论变成规则</strong>：团队原则是一个模式至少在 2 个 PR 上重复出现，才考虑写成规则；由人批准加入规则的 PR；并且“you should also be deleting rules as needed”。</li>
+<li><strong>规则分文件放</strong>：代码约定放 `CLAUDE.md`，评审规则放 `REVIEW.md`，怎么启动和验证应用放 verify skill，PR 怎么照看放 steward skill。</li>
+<li><strong>安全边界</strong>：本地 watch 以你的身份、在你的机器上运行；base 分支上能合入代码的人，也就能在 watch 期间让命令在你机器上执行，所以只在信任所有合入者的仓库里本地运行。</li>
+<li><strong>对你的意义</strong>：它把“agent 替你处理琐碎后续”落到了一个具体流程，和今天 Duet 的“主动接手”是同一个方向。它和第 1 条的“长期规则”、昨天 Anthropic 多智能体治理研究里的“规则堆积”可以连起来看：规则要有加入门槛，也要有人负责删。对你自己用 Claude Code 或 Codex 开发时也直接可用。</li>
+<li><strong>跳到</strong>：<a href="https://claude.dev/blog/the-work-after-you-open-a-pr/#the-post-pr-process" rel="noopener">The post-PR process</a> → <a href="https://claude.dev/blog/the-work-after-you-open-a-pr/#claude-escalates-bigger-calls-to-you" rel="noopener">Claude escalates bigger calls to you</a> → <a href="https://claude.dev/blog/the-work-after-you-open-a-pr/#repeat-comments-become-review-rules" rel="noopener">Repeat comments become review rules</a> → <a href="https://claude.dev/blog/the-work-after-you-open-a-pr/#things-to-try-this-week" rel="noopener">Things to try this week</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<h5 id="paper-6-how-anthropics-engineers-turn-ideas-into-ai-agents-claudenotes-from-the-field">6. <a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents" rel="noopener">How Anthropic's engineers turn ideas into AI agents</a> — Claude（Notes from the Field）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Abby Sticha 撰写 — <strong>Anthropic</strong> 前向部署工程师（FDE）和技术部署负责人的系列文章</li>
+<li><strong>发布日期</strong>：2026-12-07（页面 Date December 7, 2026；`datePublished` 2026-12-07）</li>
+<li><strong>时长</strong>：页面标 Reading time 28 min。</li>
+<li><strong>为什么</strong>：Anthropic FDE 团队把一个 agent 从想法带到生产的流程：五个阶段、13 个步骤。</li>
+<li><strong>先判断该不该做 agent</strong>：先排除更简单的方案（现成 Claude 产品、预测用 ML、优化用求解器、完全确定的流程用普通代码、一次性分类用单次 API 调用）。再过一张清单：技术上是否适合（多步骤多系统、需要判断、有可写下来的 SOP、输出可检查、能一句话说清触发/输入/完成），商业上是否值得（可衡量的价值、量和频率、错误容忍度、补偿性控制、一年后是否还会有用）。</li>
+<li><strong>进度风险多在准备工作</strong>：系统访问、流程知识、生产数据读取权限、人员、安全合规审查。建议第一天就启动访问申请和环境准备，因为它们常依赖其他团队，可能比开发本身更久。</li>
+<li><strong>需求文档</strong>：发现阶段产出 Agent Requirement Document（ARD），类似 PRD。建议发现第一天就起草，用草稿里的空缺安排每次专家访谈。</li>
+<li><strong>验收标准</strong>：准确率目标、绝不能犯或必须被拦住的关键错误、人工检查点、权限范围、交互方式、业务指标。要求在开发前和签字方书面约定；生产测试前锁定，因为“验收线一直在动”是上线延期的常见原因。</li>
+<li><strong>eval</strong>：用生产系统快照做 golden dataset，通过模拟生产的 mock MCP server 提供；背后是一个评估 harness，一条命令跑完所有用例、打分、出报告。</li>
+<li><strong>平台</strong>：建议一个企业或业务单元一套共享 agent 平台（共享运行时和 MCP 网关），而不是每个用例一套。</li>
+<li><strong>对你的意义</strong>：你关注“组织怎么 ship”，也在考虑 FDE 类岗位（12-07 收过 OpenAI 新加坡的 FDE JD 和 What FDE means at OpenAI）。这篇是 Anthropic 一侧 FDE 怎么把 agent 交付给企业的一手流程，里面“先排除非 agent 方案”“验收标准前置”对你做产品判断很实用。</li>
+<li><strong>跳到</strong>：<a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#phase-1-prioritize" rel="noopener">Phase 1: Prioritize</a> → <a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#phase-2-discover-and-design" rel="noopener">Phase 2: Discover and design</a> → <a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#phase-3-build-evaluate-and-prove-it-in-production" rel="noopener">Phase 3: Build, evaluate, and prove it in production</a> → <a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#a-repeatable-process-is-as-valuable-an-output-as-the-agent" rel="noopener">A repeatable process is as valuable an output as the agent</a></li>
+<li><strong>官方 transcript</strong>：不适用（长文）</li>
+</ul>
+<hr/>
+<h4 id="paper-_3">补读 · 播客</h4>
+<p>你现在跟英文播客，适合先看一页中文导读，再看视频，用你已有的双语字幕。完整对照文字稿只留给事后想精读的片段。</p>
+<h5 id="paper-7-why-humans-are-ais-biggest-bottleneck-and-whats-coming-in-2026-alexander-embiricos">7. <a href="https://www.lennysnewsletter.com/p/why-humans-are-ais-biggest-bottleneck" rel="noopener">Why humans are AI's biggest bottleneck (and what's coming in 2026) — Alexander Embiricos</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=z1ISq9Ty4Cg" rel="noopener">YouTube</a>（页面里的视频链接；另一个链接是页面引用的 OpenAI Podcast）</li>
+<li><strong>谁</strong>：Alexander Embiricos — <strong>OpenAI</strong>，Codex 产品负责人（页面介绍）；加入 OpenAI 前花五年做一个给工程师用的结对编程产品</li>
+<li><strong>发布日期</strong>：2025-12-14（页面 Dec 14, 2025；`datePublished` 2025-12-14T13:31:26+00:00）</li>
+<li><strong>时长</strong>：约 <strong>85 分钟</strong>（RSS `itunes:duration` 5113 秒）</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，帖子标 <strong>Paid</strong>，`audience: only_paid`。以视频 + 双语字幕为准。</li>
+<li><strong>中文导读（页面列出的讨论点）</strong>：</li>
+<li>Codex 为什么增长了 20 倍，哪些产品决策带来了增长</li>
+<li>OpenAI 怎么用 Codex 在 18 天里做出 Sora Android 应用</li>
+<li>为什么通往 AGI 级生产力的真正瓶颈不是模型能力，而是人的打字速度</li>
+<li>AI 作为主动的队友（proactive teammate），而不只是你去提示的工具</li>
+<li>瓶颈从“构建”转向“评审 AI 生成的工作”</li>
+<li>为什么写代码会成为每个 AI agent 的核心能力：写代码是 agent 使用电脑最好的方式</li>
+<li><strong>为什么</strong>：“主动的队友”正是今天 Duet 和 dots 的产品方向，这集是一年前 Codex 产品负责人的说法，可以看这个方向怎么从 coding agent 延伸到个人 agent。“瓶颈转向评审”也和第 5 条 PR 后续工作相呼应。时间较早，适合当背景。</li>
+</ul>
+<h5 id="paper-8-head-of-growth-anthropic-claude-is-growing-itself-at-this-point-amol-avasare">8. <a href="https://www.lennysnewsletter.com/p/anthropics-1b-to-19b-growth-run" rel="noopener">Head of Growth (Anthropic): "Claude is growing itself at this point" — Amol Avasare</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=k-H4nsOTuxU" rel="noopener">YouTube</a></li>
+<li><strong>谁</strong>：Amol Avasare — <strong>Anthropic</strong>，增长负责人（页面介绍）；此前在 Mercury 和 MasterClass 做增长</li>
+<li><strong>发布日期</strong>：2026-04-05（页面 Apr 05, 2026；`datePublished` 2026-04-05T12:31:45+00:00）</li>
+<li><strong>时长</strong>：约 <strong>113 分钟</strong>（RSS `itunes:duration` 6769 秒）</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，帖子标 <strong>Paid</strong>，`audience: only_paid`。以视频 + 双语字幕为准。</li>
+<li><strong>中文导读（页面列出的讨论点）</strong>：</li>
+<li>他怎么靠给 Anthropic 时任 CPO Mike Krieger 发 cold email 拿到这个职位</li>
+<li>Anthropic 怎么用 Claude 自动化增长实验（内部工具叫 “CASH”）</li>
+<li>为什么 AI 让工程师效率成倍提高后，PM 和工程师的比例可能要反过来（PM 多于工程师）</li>
+<li>为什么 activation（激活）是 AI 增长里杠杆最高的问题</li>
+<li>为什么 Anthropic 以 70/30 偏向大赌注，和多数增长团队相反</li>
+<li>他怎么用 Cowork 在 Slack 里发现团队之间的不一致</li>
+<li>公司聚焦 AI coding 怎么形成研究飞轮，加速了模型进步</li>
+<li><strong>为什么</strong>：你有增长背景（美团会员增长），这集是 Anthropic 增长负责人讲 AI 公司怎么做增长、怎么用 agent 做内部工作。“PM 多于工程师”和 activation 两点，对你理解 AI 产品的组织和商业化有参考。偏增长，排在最后。</li>
+</ul>
+<hr/>
+<h4 id="paper-4560">今天的上手（另计，约 45–60 分钟）</h4>
+<p><strong>给自己的个人 agent 写一张“何时主动、何时请示”的决策表。</strong></p>
+<ol>
+<li>列出你希望个人 agent 替你做的 10 件事，例如：整理邮件、准备会议简报、跟进别人答应的事、改文档、给别人发消息、跑代码或测试、提交 PR、付款或下单。</li>
+<li>对每件事填四列：
+   - <strong>主动</strong>：它能不能不等你开口就去做、去提醒？
+   - <strong>打扰方式</strong>：提醒、附建议的请示，还是只放进一份汇总？
+   - <strong>执行前</strong>：直接做、先问你、还是交回你自己做？
+   - <strong>长期授权</strong>：你愿不愿意给一条 standing rule，让它以后不用每次问？</li>
+<li>对照三份材料检查你的表：
+   - 第 3 条 dots：后台主动行为只读；按数据敏感度决定授权要多具体；删除、付款等每次确认。
+   - 第 4 条 DeepSeek Auto review：按实际效果分 low / medium / high；high 即使用户要求也拒绝。
+   - 第 1 条 Duet：长期规则代替反复询问；已安排的定时任务不一定先问。</li>
+<li>如果你已经有在用的 agent（Claude Code、Codex、DeepSeek Harness 等），挑 2–3 件事实际跑一下，记录它有没有在你预期的地方停下来问你。</li>
+<li>写半页笔记，回答：主动性带来的打扰，和请示带来的打断，哪个更伤体验？你愿意把哪一类决定交给长期规则？</li>
+</ol>
+<p>带走的判断：<strong>个人 agent 的体验，很大程度取决于它什么时候开口、什么时候停下来问；这两件事最好写成明确、可调整的规则，而不是每次临场判断。</strong></p>
+<hr/>
+<h4 id="paper-5h_1">可选加深（超出今日 5h，之前未发过）</h4>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>谁</th>
+<th>日期</th>
+<th>时长</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude · <a href="https://claude.com/resources/articles/async-tools" rel="noopener">Keep agents working while they wait for tools</a></td>
+<td>Claude Platform / Managed Agents</td>
+<td>2026-12-09</td>
+<td>页面标 3 min</td>
+<td>异步工具：应用可以告诉 Claude 某个工具结果稍后返回，Claude 先去做别的事。harness 里“等待工具时不空转”的平台能力</td>
+</tr>
+<tr>
+<td>DeepSeek Harness Agent Note · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-09-deferred-system-compaction.zh.md" rel="noopener">压缩后延迟重建系统指令</a></td>
+<td>DeepSeek Harness</td>
+<td>文件名日期 2026-11-09</td>
+<td>约 8 min</td>
+<td>压缩后不立刻重建系统指令，而是留到下一次模型尝试；考虑过的替代方案写得清楚</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h4 id="paper-_4">查过但未纳入</h4>
+<ul>
+<li><strong>Anthropic · Your thoughts on AI, 2026</strong>（2026-12-10）：约 49 万次 Claude 用户访谈，偏社会影响调查，不是 harness / 产品交互。</li>
+<li><strong>Anthropic · Understanding the acceleration in AI capabilities</strong>（2026-12-10）：经济学情景模型，不收。</li>
+<li><strong>OpenAI · Reconstructing molecular structures with AI</strong>（2026-12-10）、<strong>Investing in San Francisco</strong>、<strong>Honoring human rights defenders</strong>（2026-12-10）：科研、住房投资和人权议题，不收。</li>
+<li><strong>OpenAI · Meet your dot in ChatGPT</strong>（X 帖 12-11 04:01 JST）、Greg Brockman “set up your dot!”（12-11 04:35 JST）：dots 推广帖，没有新的设计细节；dots 的设计内容用第 2、3 条补读。</li>
+<li><strong>OpenAI · ChatGPT / Codex 网页端和桌面端界面简化</strong>（Ed Bayes X 帖 12-11 02:34 JST）：更新说明，只有要点列表。Tibo 随后发帖征集“还应该改进什么”。</li>
+<li><strong>Claude Approvals 设置说明</strong>（ClaudeDevs X 帖 12-11 04:51 JST）：策略文件、观察模式，内容在第 5 条里已有涉及。</li>
+<li><strong>Advent of Claude Day 10</strong>（Ado 的 X 帖）：“Summarize from here”、记忆按主题、Managed Agents memory stores，属于使用技巧。</li>
+<li><strong>Manus</strong>：博客最新仍是 12-07 的 DesignArena 幻灯片榜；X 上 12-10 至 12-11 的帖子是 3D 网站、团队项目、幻灯片导出 pptx、视频分镜等功能更新。</li>
+<li><strong>DeepSeek Harness</strong>：GitHub releases 最新仍是 12-09 已发的 v0.2.3-alpha.4；本地仓库 master 最新提交为 12-05。</li>
+<li><strong>Latent Space / Lenny's / Dwarkesh / Import AI</strong>：12-10 之后没有目标团队成员作为嘉宾或作者的新一期。Latent Space 12-11 的 Lovable 一期不在范围内。</li>
+<li><strong>X</strong>：公共 X 读取正常。目标人物 12-10 之后的原创帖主要是 Duet 发布相关、dots 推广和界面更新。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-11（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub / X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
