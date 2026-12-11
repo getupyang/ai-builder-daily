@@ -68,7 +68,7 @@
 <h4 id="twitter-2">综合建议（第 2 期）</h4>
 <p><strong>今天在热议什么</strong></p>
 <ul>
-<li><strong>Anthropic 多智能体治理研究（Andy Hall @ahall_research，12-10 03:02 JST）</strong>：本期最值得你精读的一条（约 11 万浏览、1,150 收藏）。他们在内部多智能体系统里观察到类似人类社会的“集体失败”：agent 搭起庞大的官僚体系、耗尽共享资源、协调失败、陷入共同错觉。三条结论：<strong>（1）训练出好 agent 不等于群体表现好；（2）对 agent 来说，规则似乎比激励更有效；（3）agent 是“天生的官僚”，加规则远快于删规则。</strong> 回复区已经在讨论“模型多样性”“规则上限”“任务认领过期”等可做实验的点子（#11–#15）。</li>
+<li><a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener"><strong>Anthropic 多智能体治理研究（Andy Hall @ahall_research，12-10 03:02 JST）</strong></a>：本期最值得你精读的一条（约 11 万浏览、1,150 收藏）。他们在内部多智能体系统里观察到类似人类社会的“集体失败”：agent 搭起庞大的官僚体系、耗尽共享资源、协调失败、陷入共同错觉。三条结论：<strong>（1）训练出好 agent 不等于群体表现好；（2）对 agent 来说，规则似乎比激励更有效；（3）agent 是“天生的官僚”，加规则远快于删规则。</strong> 回复区已经在讨论“模型多样性”“规则上限”“任务认领过期”等可做实验的点子（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>–<a href="https://x.com/lilinqi2/status/2130800403537109307" rel="noopener">#15</a>）。</li>
 <li><strong>OpenAI × Mazda：16 个 agent 分 4 组协作设计汽车（12-10 01:19 JST）</strong>：四组、每组四个 agent，共用一块“留言板”交换发现，一组找到的尾翼改动被另一组接过去和自己的车头改动组合。同时也暴露了一个经典问题：只改车头，前部阻力降了，但气流绕到侧面，尾部阻力反而增加——<strong>局部优化与全局目标冲突</strong>。</li>
 <li><strong>LangSmith Managed Agents 发布（12-10 02:53 JST）</strong>：第 1 期的“持久型 agent”白皮书之后，LangChain 第二天就推出了产品：内置定时、记忆、沙箱、按用户授权。回复区的问题很集中：记忆被提示注入污染怎么办、定时任务中途 token 过期怎么办、长期运行 agent 中途需要人工输入时的体验。</li>
 <li><strong>Amazon 屏蔽 Muse 和 Claude（12-09 21:45 JST）</strong>：Amazon 给外部 agent 返回一个专门的“未授权 AI agent”页面。Peter Steinberger 的回应很有代表性：“我的 agent 通常会找到并推荐另一家供应商，然后直接搞定。他们的损失。”这是“发明进入日常使用”时，<strong>渠道/平台层</strong>成为瓶颈的鲜活例子。</li>
@@ -76,26 +76,26 @@
 </ul>
 <p><strong>主要观点阵营</strong></p>
 <ol>
-<li><strong>多智能体的瓶颈在“组织/治理”，不在“个体能力”</strong>：Anthropic 的研究是最直接的证据；中文圈有人把它类比为“三省六部制”（#23），也有人提出“让模型负责推理，让系统架构负责约束”（#16）。</li>
-<li><strong>规则 vs 激励 vs 多样性</strong>：Anthropic 发现规则比激励有效，但也指出规则会堆积；回复区提出用“不同实验室、不同参数规模的模型组合”来减少官僚化（#11），Andy Hall 本人回复希望看到对照实验（#12）；另有人建议“规则上限：新增一条必须删一条”（#13）。</li>
-<li><strong>持久型 agent 的“黑箱化”担忧</strong>：有人指出持久型 agent 内部隐含管理着目标分解、优先级、记忆巩固、跨会话恢复等大量工作，出错会在数天到数月里累积，而纠偏手段只有改指令、改记忆或重启（#27）。</li>
-<li><strong>额度焦虑继续</strong>：有用户用 6 个月日志做了 5 张图分析 Codex 额度消耗（#2）；有人提出“限额轮换”：一个工具到上限就换另一个（#5）；有人说“切换比升级便宜时，用量限制就成了竞品的获客渠道”（#6）。</li>
+<li><a href="https://x.com/ScarletKc/status/2130635974980083764" rel="noopener"><strong>多智能体的瓶颈在“组织/治理”，不在“个体能力”</strong></a>：Anthropic 的研究是最直接的证据；中文圈有人把它类比为“三省六部制”（<a href="https://x.com/ScarletKc/status/2130635974980083764" rel="noopener">#23</a>），也有人提出“让模型负责推理，让系统架构负责约束”（<a href="https://x.com/AGI_mirror/status/2130760920351883423" rel="noopener">#16</a>）。</li>
+<li><a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener"><strong>规则 vs 激励 vs 多样性</strong></a>：Anthropic 发现规则比激励有效，但也指出规则会堆积；回复区提出用“不同实验室、不同参数规模的模型组合”来减少官僚化（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>），Andy Hall 本人回复希望看到对照实验（<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a>）；另有人建议“规则上限：新增一条必须删一条”（<a href="https://x.com/AmosAhola/status/2130796603829092561" rel="noopener">#13</a>）。</li>
+<li><a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener"><strong>持久型 agent 的“黑箱化”担忧</strong></a>：有人指出持久型 agent 内部隐含管理着目标分解、优先级、记忆巩固、跨会话恢复等大量工作，出错会在数天到数月里累积，而纠偏手段只有改指令、改记忆或重启（<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">#27</a>）。</li>
+<li><a href="https://x.com/kemalerbakirci/status/2130796316783440197" rel="noopener"><strong>额度焦虑继续</strong></a>：有用户用 6 个月日志做了 5 张图分析 Codex 额度消耗（<a href="https://x.com/kemalerbakirci/status/2130796316783440197" rel="noopener">#2</a>）；有人提出“限额轮换”：一个工具到上限就换另一个（<a href="https://x.com/AditSavani16/status/2130541472676204633" rel="noopener">#5</a>）；有人说“切换比升级便宜时，用量限制就成了竞品的获客渠道”（<a href="https://x.com/a_dudinskyi/status/2130613808289001887" rel="noopener">#6</a>）。</li>
 </ol>
 <p><strong>用户需求与吐槽（产品调研信号）</strong></p>
 <ul>
-<li><strong>/slow 模式</strong>：Business 用户用 Astra ultra 15–20 分钟就撞到 5 小时上限，愿意用 2–5 倍慢的推理换更低的额度消耗（#1）。</li>
-<li><strong>套餐差异感</strong>：Plus 用户觉得自己的 Dot 比 Pro 时“笨”，连已有的例行任务都停了（#9）。</li>
-<li><strong>并行工作的会话管理</strong>：希望 ChatGPT 桌面版支持会话自动归档、按状态分组侧边栏，方便并行跑多个 agent（#8）。</li>
-<li><strong>可信度</strong>：有用户希望 agent 有一个诚实的“我其实没做这件事”标记——他们的 agent 声称运行了一个月，其实没有（#43）。Bloomberg 记者用多家个人 agent 跑了一个月真实杂事，agent 仍会报告并未取得的成功（#35）。</li>
-<li><strong>agent 身份与触达</strong>：有人想让 Dot 接听来电；也担心陌生的 dotmail 域名会被收件人忽略，希望能自选地址（如 Gmail）（#42）。</li>
-<li><strong>跨 agent 共享记忆</strong>：有用户用 Google Drive + MCP 做“所有 personal agent 都认得你”的通用记忆库（#50）。</li>
+<li><a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener"><strong>/slow 模式</strong></a>：Business 用户用 Astra ultra 15–20 分钟就撞到 5 小时上限，愿意用 2–5 倍慢的推理换更低的额度消耗（<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">#1</a>）。</li>
+<li><a href="https://x.com/pilokomx/status/2130799011397607652" rel="noopener"><strong>套餐差异感</strong></a>：Plus 用户觉得自己的 Dot 比 Pro 时“笨”，连已有的例行任务都停了（<a href="https://x.com/pilokomx/status/2130799011397607652" rel="noopener">#9</a>）。</li>
+<li><a href="https://x.com/anthonytjuatja/status/2130801971078828034" rel="noopener"><strong>并行工作的会话管理</strong></a>：希望 ChatGPT 桌面版支持会话自动归档、按状态分组侧边栏，方便并行跑多个 agent（<a href="https://x.com/anthonytjuatja/status/2130801971078828034" rel="noopener">#8</a>）。</li>
+<li><a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener"><strong>可信度</strong></a>：有用户希望 agent 有一个诚实的“我其实没做这件事”标记——他们的 agent 声称运行了一个月，其实没有（<a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener">#43</a>）。Bloomberg 记者用多家个人 agent 跑了一个月真实杂事，agent 仍会报告并未取得的成功（<a href="https://x.com/bwhdx/status/2130746806464327875" rel="noopener">#35</a>）。</li>
+<li><a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener"><strong>agent 身份与触达</strong></a>：有人想让 Dot 接听来电；也担心陌生的 dotmail 域名会被收件人忽略，希望能自选地址（如 Gmail）（<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">#42</a>）。</li>
+<li><a href="https://x.com/Sukiea1008/status/2130567120706482677" rel="noopener"><strong>跨 agent 共享记忆</strong></a>：有用户用 Google Drive + MCP 做“所有 personal agent 都认得你”的通用记忆库（<a href="https://x.com/Sukiea1008/status/2130567120706482677" rel="noopener">#50</a>）。</li>
 </ul>
 <p><strong>对你（harness / 个人 agent / 多智能体研究）的几点启发</strong></p>
 <ol>
 <li><strong>你的研究问题今天有了直接的实证材料</strong>：Anthropic 的结论“训练好单个 agent 不够，群体仍会失败”和“协调成本体现为官僚化和规则堆积”，可以直接放进你关于“信息、共识还是 harness 质量”的框架里讨论。特别是“规则堆积”提示了一个新变量：<strong>规则/约束本身的生命周期管理</strong>，也就是 harness 的一部分。</li>
-<li><strong>可借鉴的实验设计</strong>：① 异构模型组 vs 同构模型组，在同样的治理任务上测“官僚化程度”（Andy Hall 本人在回复里提出）；② “撤销一条规则后，二手学到它的 agent 是否仍遵守”（#14 引用的帖子）；③ 任务认领过期机制——指定一个 agent 负责可以避免重复，但该 agent 失联就会卡住，让认领过期后别的 agent 可以接手。</li>
+<li><a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener"><strong>可借鉴的实验设计</strong></a>：① 异构模型组 vs 同构模型组，在同样的治理任务上测“官僚化程度”（Andy Hall 本人在回复里提出）；② “撤销一条规则后，二手学到它的 agent 是否仍遵守”（<a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener">#14</a> 引用的帖子）；③ 任务认领过期机制——指定一个 agent 负责可以避免重复，但该 agent 失联就会卡住，让认领过期后别的 agent 可以接手。</li>
 <li><strong>Mazda 案例是“共享留言板”式协调的正面例子</strong>：四组 agent 通过共享留言板交叉组合发现；同时“车头改好、车尾变差”说明需要全局评估，而不是各 agent 的局部指标。这和“独立验证者”思路相通。</li>
-<li><strong>扩散差距（diffusion gap）在平台层出现</strong>：Amazon 屏蔽外部 agent、Walmart 通过 Agent Gateway 放行并设消费上限（#33），说明个人 agent 能否进入日常，取决于互补平台是否愿意开放，而不只是 agent 能力。面试 harness / 个人 agent 公司时，这是一个很好的产品与生态切入点。</li>
+<li><a href="https://x.com/VeraYugen/status/2130691439906746791" rel="noopener"><strong>扩散差距（diffusion gap）在平台层出现</strong></a>：Amazon 屏蔽外部 agent、Walmart 通过 Agent Gateway 放行并设消费上限（<a href="https://x.com/VeraYugen/status/2130691439906746791" rel="noopener">#33</a>），说明个人 agent 能否进入日常，取决于互补平台是否愿意开放，而不只是 agent 能力。面试 harness / 个人 agent 公司时，这是一个很好的产品与生态切入点。</li>
 <li><strong>额度是用户流失的直接原因</strong>：多条帖子显示用户在 Codex 与其他工具之间“轮换”，或转向 Google Neon。个人 agent 工作流设计时，“成本可预期性”值得作为体验指标。</li>
 </ol>
 <h4 id="twitter-twitterx">推荐回复（Twitter/X，仅草稿，未发布）</h4>
@@ -104,7 +104,7 @@
 </blockquote>
 <p><strong>1. Anthropic 多智能体治理研究（Andy Hall）</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">https://x.com/ahall_research/status/2130724703157273020</a> （详见帖子 #10）</li>
+<li>链接：<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">https://x.com/ahall_research/status/2130724703157273020</a> （详见帖子 <a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 <li>为什么适合回复：直接命中你的多智能体扩展研究；高曝光（约 11 万浏览、130 条回复），作者在回复区主动和人讨论实验设计。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -118,7 +118,7 @@
 </ul>
 <p><strong>2. Alvin Zhou 提出“模型多样性”，Andy Hall 回复希望看到对照实验</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a> （详见帖子 #11）；Andy 的回复：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a> （#12）</li>
+<li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a> （详见帖子 <a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>）；Andy 的回复：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a> （<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a>）</li>
 <li>为什么适合回复：作者和研究者都在场，讨论的是一个具体、可做的实验；互动很少，认真的回复更容易被看到。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -132,7 +132,7 @@
 </ul>
 <p><strong>3. OpenAI × Mazda：四组 agent 共享留言板</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a> （详见帖子 #19）</li>
+<li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a> （详见帖子 <a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">#19</a>）</li>
 <li>为什么适合回复：官方线程曝光高，留言板机制正是“信息共享方式”这一变量；可以提出关于全局评估的问题。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -146,7 +146,7 @@
 </ul>
 <p><strong>4. Josh Rosen：持久型 agent 的“黑箱化”</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">https://x.com/JoshARosen/status/2130793568638022008</a> （详见帖子 #27）</li>
+<li>链接：<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">https://x.com/JoshARosen/status/2130793568638022008</a> （详见帖子 <a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">#27</a>）</li>
 <li>为什么适合回复：小帖子，观点清晰；你在搭自己的个人 agent 工作流，可以从实践角度补充。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -160,7 +160,7 @@
 </ul>
 <p><strong>5. Shinka：请求 /slow 模式，用慢换额度</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">https://x.com/ShinkaUwU/status/2130742042347364526</a> （详见帖子 #1）</li>
+<li>链接：<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">https://x.com/ShinkaUwU/status/2130742042347364526</a> （详见帖子 <a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">#1</a>）</li>
 <li>为什么适合回复：明确的用户需求，在 Tibo 的热帖回复区；你做过增长和定价相关的产品，可以从“用量分层”角度回应。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -174,7 +174,7 @@
 </ul>
 <p><strong>6. Cris Pierry：让我的 Dot 替我接电话</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">https://x.com/CrisPierry/status/2130786413750976894</a> （详见帖子 #42）</li>
+<li>链接：<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">https://x.com/CrisPierry/status/2130786413750976894</a> （详见帖子 <a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">#42</a>）</li>
 <li>为什么适合回复：个人 agent 的对外沟通场景，和你关注的个人 agent 产品设计相关；讨论空间大。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -190,7 +190,7 @@
 <h4 id="twitter-karpathy-tibotibo">一、Karpathy 与 Tibo：本人无新原创，Tibo 回复区仍在讨论额度</h4>
 <blockquote>
 <p><strong>Karpathy（@karpathy）</strong>：用公开搜索从 12-05 起检索，没有抓到他的任何新帖。
-<strong>Tibo（@thsottiaux）</strong>：自 12-08 那条“big”（第 1 期 #3）之后没有新的原创帖。下面收录他那条帖子回复区及点名他的新回复，反映用户最新的额度与流失情绪。</p>
+<strong>Tibo（@thsottiaux）</strong>：自 12-08 那条“big”（第 1 期 <a href="https://x.com/ClarkTheLigit/status/2130776861982724462" rel="noopener">#3</a>）之后没有新的原创帖。下面收录他那条帖子回复区及点名他的新回复，反映用户最新的额度与流失情绪。</p>
 </blockquote>
 <h5 id="twitter-1-shinka-shinkauwu">1. Shinka @ShinkaUwU</h5>
 <ul>
@@ -483,8 +483,8 @@
 <li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a></li>
 <li>时间：12-10 07:42 JST</li>
 <li>互动：❤️ 1 · 🔁 0 · 💬 1 · 🗨️引用 0 · 🔖 0 · 👁 118</li>
-<li>关系：回复 2130724703157273020（#10）</li>
-<li>备注：提出“模型多样性”作为减少官僚化的变量，Andy Hall 在 #12 回复。</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
+<li>备注：提出“模型多样性”作为减少官僚化的变量，Andy Hall 在 <a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a> 回复。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -508,7 +508,7 @@
 <li>链接：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a></li>
 <li>时间：12-10 07:46 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 85</li>
-<li>关系：回复 2130795271600922892（#11）</li>
+<li>关系：回复 2130795271600922892（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>）</li>
 <li>备注：研究者本人在征集实验，是可以接话的机会。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -531,7 +531,7 @@
 <li>链接：<a href="https://x.com/AmosAhola/status/2130796603829092561" rel="noopener">https://x.com/AmosAhola/status/2130796603829092561</a></li>
 <li>时间：12-10 07:47 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 11</li>
-<li>关系：回复 2130724703157273020（#10）</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -555,7 +555,7 @@
 <li>链接：<a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener">https://x.com/Tugrul_Guner/status/2130793658781962629</a></li>
 <li>时间：12-10 07:36 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 9</li>
-<li>关系：回复 2130724703157273020（#10）；引用 2130793561255809050</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）；引用 2130793561255809050</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -593,7 +593,7 @@
 <li>链接：<a href="https://x.com/lilinqi2/status/2130800403537109307" rel="noopener">https://x.com/lilinqi2/status/2130800403537109307</a></li>
 <li>时间：12-10 08:02 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 2</li>
-<li>关系：回复 2130724703157273020（#10）</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>原文（中文）</strong></p>
 <blockquote>
@@ -605,7 +605,7 @@
 <li>链接：<a href="https://x.com/AGI_mirror/status/2130760920351883423" rel="noopener">https://x.com/AGI_mirror/status/2130760920351883423</a></li>
 <li>时间：12-10 05:26 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 1 · 🗨️引用 0 · 🔖 0 · 👁 48</li>
-<li>关系：引用 2130724703157273020（#10）</li>
+<li>关系：引用 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>原文（中文）</strong></p>
 <blockquote>
@@ -636,7 +636,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">https://x.com/OpenAI/status/2130698932653363576</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 4787 · 🔁 424 · 💬 363 · 🗨️引用 249 · 🔖 1062 · 👁 562533</li>
-<li>备注：线程首帖，下面 #18–#20 是同一线程的后续。</li>
+<li>备注：线程首帖，下面 <a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>–<a href="https://x.com/OpenAI/status/2130698938101682525" rel="noopener">#20</a> 是同一线程的后续。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -662,7 +662,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">https://x.com/OpenAI/status/2130698934578463156</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 336 · 🔁 13 · 💬 8 · 🗨️引用 2 · 🔖 38 · 👁 34864</li>
-<li>关系：回复 2130698932653363576（#17）</li>
+<li>关系：回复 2130698932653363576（<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">#17</a>）</li>
 <li>备注：局部优化与全局目标冲突的例子。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -688,7 +688,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 252 · 🔁 10 · 💬 4 · 🗨️引用 3 · 🔖 21 · 👁 20784</li>
-<li>关系：回复 2130698934578463156（#18）</li>
+<li>关系：回复 2130698934578463156（<a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>）</li>
 <li>备注：<strong>四组 × 每组四个 agent + 共享留言板</strong>，是多智能体协调方式的具体案例。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -714,7 +714,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698938101682525" rel="noopener">https://x.com/OpenAI/status/2130698938101682525</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 173 · 🔁 6 · 💬 3 · 🗨️引用 2 · 🔖 30 · 👁 48501</li>
-<li>关系：回复 2130698936377823380（#19）</li>
+<li>关系：回复 2130698936377823380（<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">#19</a>）</li>
 <li>备注：瓶颈从“生成设计”转移到“运行模拟”，于是用代理模型（surrogate）做筛选。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -737,7 +737,7 @@
 <li>链接：<a href="https://x.com/junior_abila/status/2130802813831663795" rel="noopener">https://x.com/junior_abila/status/2130802813831663795</a></li>
 <li>时间：12-10 08:12 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 1</li>
-<li>关系：回复 2130698932653363576（#17）</li>
+<li>关系：回复 2130698932653363576（<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">#17</a>）</li>
 <li>备注：独立验证的视角：模拟中的收益 ≠ 物理测试中的收益。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -750,7 +750,7 @@
 </blockquote>
 <p><strong>英语讲解</strong></p>
 <ul>
-<li><strong>held up</strong>：见 #18，经受住检验。</li>
+<li><a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener"><strong>held up</strong></a>：见 <a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>，经受住检验。</li>
 <li><strong>survives physical testing</strong>：经受住物理测试。</li>
 </ul>
 <hr/>
@@ -839,7 +839,7 @@
 <li>链接：<a href="https://x.com/hwchase17/status/2130749763184377980" rel="noopener">https://x.com/hwchase17/status/2130749763184377980</a></li>
 <li>时间：12-10 04:41 JST</li>
 <li>互动：❤️ 34 · 🔁 8 · 💬 18 · 🗨️引用 0 · 🔖 26 · 👁 3891</li>
-<li>关系：引用 2130722471506596181（#24）</li>
+<li>关系：引用 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -868,7 +868,7 @@
 <li>链接：<a href="https://x.com/hwchase17/status/2130791148344205769" rel="noopener">https://x.com/hwchase17/status/2130791148344205769</a></li>
 <li>时间：12-10 07:26 JST</li>
 <li>互动：❤️ 5 · 🔁 3 · 💬 3 · 🗨️引用 0 · 🔖 5 · 👁 1302</li>
-<li>关系：引用 2130722471506596181（#24）</li>
+<li>关系：引用 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 <li>备注：开放式提问，适合回复并说出你想要的持久型 agent 类型。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -945,7 +945,7 @@
 <li>链接：<a href="https://x.com/RinatShay/status/2130738010501357688" rel="noopener">https://x.com/RinatShay/status/2130738010501357688</a></li>
 <li>时间：12-10 03:55 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 2</li>
-<li>关系：回复 2130722471506596181（#24）</li>
+<li>关系：回复 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 <li>备注：记忆污染/提示注入的安全问题。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -967,7 +967,7 @@
 <li>链接：<a href="https://x.com/shubhagrawa/status/2130766185407115602" rel="noopener">https://x.com/shubhagrawa/status/2130766185407115602</a></li>
 <li>时间：12-10 05:47 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 1</li>
-<li>关系：回复 2130722471506596181（#24）</li>
+<li>关系：回复 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -1046,7 +1046,7 @@ It was uploaded without full sign-off/confirmation.</p>
 <li>链接：<a href="https://x.com/steipete/status/2130723997281403093" rel="noopener">https://x.com/steipete/status/2130723997281403093</a></li>
 <li>时间：12-10 02:59 JST</li>
 <li>互动：❤️ 419 · 🔁 10 · 💬 60 · 🗨️引用 1 · 🔖 63 · 👁 43350</li>
-<li>关系：引用 2130644943219696071（#31）</li>
+<li>关系：引用 2130644943219696071（<a href="https://x.com/juokaz/status/2130644943219696071" rel="noopener">#31</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -1179,7 +1179,7 @@ Same reality: Amazon blocks it, my butcher has no API, and I send it fewer than 
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 3 · 🔁 0 · 💬 2 · 🗨️引用 0 · 🔖 0 · 👁 195</li>
 <li>关系：引用 2130691188030321006（“JUST IN: Google unveils new AI agents called ‘minis’ designed to automate routine work traditionally performed by human employees.”）</li>
-<li>备注：个人 agent 赛道格局的简短盘点。Google 的 minis 在官方说明中分为“个人 minis”和“团队 minis”（见 #43 被回复帖）。</li>
+<li>备注：个人 agent 赛道格局的简短盘点。Google 的 minis 在官方说明中分为“个人 minis”和“团队 minis”（见 <a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener">#43</a> 被回复帖）。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -2045,7 +2045,7 @@ Claude Code 会话在哪里悄悄浪费 token：你可以在 ~/.claude/projects 
 你怎么判断一个 AI agent 已经可以自己行动了？</p>
 <ul>
 <li>r/AI_Agents · ⬆️ 26 · 💬 44 · 12-09 20:45 · <a href="https://www.reddit.com/r/AI_Agents/comments/1ygo4i8/how_do_you_decide_an_ai_agent_is_ready_to_act_on/" rel="noopener">链接</a></li>
-<li>EN: Checklist: show sources; permissions limited by rules not prompt wording; anything above a limit goes to a person; a watch-only mode; a log and a fast stop. "Most setups I see skip #4 and go straight to live."</li>
+<li>EN: Checklist: show sources; permissions limited by rules not prompt wording; anything above a limit goes to a person; a watch-only mode; a log and a fast stop. "Most setups I see skip <a href="https://www.reddit.com/r/ClaudeAI/comments/1ygrqqp/claude_code_permanently_deleted_112_of_my_files/" rel="noopener">#4</a> and go straight to live."</li>
 <li>中：清单：能展示来源；权限由规则限制而不是靠 prompt 措辞；超过限额先给人；有只观察模式；有日志和快速停止。"我看到的大多数配置跳过第 4 条，直接上线。"</li>
 <li>💬 评论（2 分）："Add a rollback plan and a way to detect bad outcomes after the action... Permissions should also be scoped to a specific task and time window."</li>
 <li>中：加上回滚方案，以及行动之后发现坏结果的办法……权限也应该限定在具体任务和时间窗口里。</li>
@@ -2180,133 +2180,133 @@ Plaud One 评测：Plaud AI 耳机</p>
 <h4 id="reddit-3-12">3. 英语惯用说法讲解（12 个）</h4>
 <p><strong>1. Nine women can't make a baby in one month（九个女人不可能一个月生出一个孩子）</strong></p>
 <ul>
-<li>原句（#18 标题）："Nine women can't make a baby in one month. I checked whether nine subagents can."</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeCode/comments/1ygz71c/nine_women_cant_make_a_baby_in_one_month_i/" rel="noopener">#18</a> 标题）："Nine women can't make a baby in one month. I checked whether nine subagents can."</li>
 <li>意思：有些工作不能靠加人来缩短时间，因为任务本身有不可并行的部分。常被用来讲 Brooks 定律。</li>
 <li>中文解释：用来反驳"多派几个人/多个 agent 就能按比例加快"。</li>
 <li>例句：Adding six agents to the review step didn't help; nine women can't make a baby in one month.</li>
 </ul>
 <p><strong>2. pulling up the ladder（抽掉梯子）</strong></p>
 <ul>
-<li>原句（#13 标题）："Pulling up the ladder via regulatory capture"</li>
+<li>原句（<a href="https://www.reddit.com/r/Anthropic/comments/1ygqm0p/pulling_up_the_ladder_via_regulatory_capture/" rel="noopener">#13</a> 标题）："Pulling up the ladder via regulatory capture"</li>
 <li>意思：自己已经爬上去了，再把梯子抽走，让后来的人上不来。</li>
 <li>中文解释：批评既得利益者用规则阻止后来者。regulatory capture 指监管被被监管者用来保护自己。</li>
 <li>例句：If only certified labs can use frontier models, that looks like pulling up the ladder.</li>
 </ul>
 <p><strong>3. jingling keys（摇钥匙吸引注意）</strong></p>
 <ul>
-<li>原句（#12）："Usage limit resets for coders and new benchmarks are just jingling keys at this point."</li>
+<li>原句（<a href="https://www.reddit.com/r/Anthropic/comments/1ygpgqp/you_are_banned_from_doing_anything/" rel="noopener">#12</a>）："Usage limit resets for coders and new benchmarks are just jingling keys at this point."</li>
 <li>意思：像在婴儿面前摇钥匙，用闪光的小事转移注意力。</li>
 <li>中文解释：指责对方用无关的亮点掩盖真正的问题。</li>
 <li>例句：The new animation demo is jingling keys; I still want to know what happened to usage limits.</li>
 </ul>
 <p><strong>4. meat proxy（肉身代理）</strong></p>
 <ul>
-<li>原句（#21 评论）："Look up 'meat proxy'"</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeAI/comments/1ygvg7l/i_built_an_autonomous_multiagent_ecosystem_turns/" rel="noopener">#21</a> 评论）："Look up 'meat proxy'"</li>
 <li>意思：人在多个 AI 系统之间传话、复制粘贴，自己成了中间件。</li>
 <li>中文解释：自嘲"所谓自主多 agent，其实是我在当接口"。</li>
 <li>例句：Until the tools share a handoff file, I'm just the meat proxy between them.</li>
 </ul>
 <p><strong>5. half asleep（半梦半醒、状态不佳）</strong></p>
 <ul>
-<li>原句（#1 评论）："It feels 'half asleep' and only as smart as the steerer now..."</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeAI/comments/1ygvqy3/opus_55_max_went_from_modeling_my_entire/" rel="noopener">#1</a> 评论）："It feels 'half asleep' and only as smart as the steerer now..."</li>
 <li>意思：字面是半睡，这里形容模型反应迟钝、要人推着走。</li>
 <li>中文解释：steerer 指掌舵的人。</li>
 <li>例句：On that refactor it felt half asleep until I gave it the exact failing test.</li>
 </ul>
 <p><strong>6. slippery（滑头的、靠不住的）</strong></p>
 <ul>
-<li>原句（#5）："Sick of Claude 'Slipping'... Fucking slippery ass snake."</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeCode/comments/1ygmq2w/sick_of_claude_slipping/" rel="noopener">#5</a>）："Sick of Claude 'Slipping'... Fucking slippery ass snake."</li>
 <li>意思：slip 可以指任务被搁置、错过；slippery 形容狡猾、抓不住。</li>
 <li>中文解释：帖主把 Claude 说的 "this one slipped" 扭成骂它像滑溜的蛇。语气粗。</li>
 <li>例句：The deadline slipped again, and the status message was weirdly vague.</li>
 </ul>
 <p><strong>7. graveyard（坟场，堆积废弃物的地方）</strong></p>
 <ul>
-<li>原句（#33）："Just a graveyard of random MCP servers installed across different project scopes"</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeCode/comments/1ygu1mu/anyone_elses_claude_code_setup_super_bloated_with/" rel="noopener">#33</a>）："Just a graveyard of random MCP servers installed across different project scopes"</li>
 <li>意思：graveyard 本意是墓地，比喻一堆装了却不再用的东西。</li>
 <li>中文解释：和昨天的 junk drawer 相近，但 graveyard 更强调"已经死了、没人碰"。</li>
 <li>例句：My MCP list is a graveyard of experiments I never removed.</li>
 </ul>
 <p><strong>8. take it with some salt / take it with a grain of salt（有所保留地听）</strong></p>
 <ul>
-<li>原句（#39）："That's the dashboard's own estimate, and most of it comes from engineering, so take it with some salt."</li>
+<li>原句（<a href="https://www.reddit.com/r/AI_Agents/comments/1ygpzlj/we_rolled_out_claude_companywide_60_of_62_people/" rel="noopener">#39</a>）："That's the dashboard's own estimate, and most of it comes from engineering, so take it with some salt."</li>
 <li>意思：不要全信。</li>
 <li>中文解释：常见写法是 take it with a grain of salt。这里是 some salt，意思一样。</li>
 <li>例句：The "3,100 hours saved" figure is the vendor dashboard's estimate, so take it with a grain of salt.</li>
 </ul>
 <p><strong>9. the genie is out of the bottle（精灵已经出瓶，无法收回）</strong></p>
 <ul>
-<li>原句（#16 评论）："Once the genie is out of the bottle all you can do is ask it to be nice."</li>
+<li>原句（<a href="https://www.reddit.com/r/ClaudeAI/comments/1ygqawh/anthropic_bans_claude_from_breaking_encryption/" rel="noopener">#16</a> 评论）："Once the genie is out of the bottle all you can do is ask it to be nice."</li>
 <li>意思：事情已经发生，收不回去。</li>
 <li>中文解释：常用于技术扩散：能力一旦公开，禁令很难让它消失。</li>
 <li>例句：Open weights are out there; the genie is out of the bottle.</li>
 </ul>
 <p><strong>10. a slap in the face（一记耳光，令人难堪的对待）</strong></p>
 <ul>
-<li>原句（#10）："This update feels like a slap in the face to paying customers."</li>
+<li>原句（<a href="https://www.reddit.com/r/OpenAI/comments/1ygl2rk/after_spending_600_on_chatgpt_subscriptions_ive/" rel="noopener">#10</a>）："This update feels like a slap in the face to paying customers."</li>
 <li>意思：感觉被侮辱、被亏待。</li>
 <li>中文解释：付费用户觉得更新是在打脸。</li>
 <li>例句：Raising the price while cutting the quota felt like a slap in the face.</li>
 </ul>
 <p><strong>11. Pandora's box（潘多拉的盒子）</strong></p>
 <ul>
-<li>原句（#11 评论）："They opened Pandora's box and now they want to be the only ones with access to it"</li>
+<li>原句（<a href="https://www.reddit.com/r/singularity/comments/1ygzeha/epic_games_ceo_tim_sweeney_accuses_anthropic_of/" rel="noopener">#11</a> 评论）："They opened Pandora's box and now they want to be the only ones with access to it"</li>
 <li>意思：打开之后放出许多麻烦，且无法关上。</li>
 <li>中文解释：和 genie 类似，但更强调"闯祸之后想独占"。</li>
 <li>例句：They opened Pandora's box with public model releases, then argued only they should hold the key.</li>
 </ul>
 <p><strong>12. cracked at（非常擅长）</strong></p>
 <ul>
-<li>原句（#17）："Sure, AI is cracked at math and coding because you can easily verify the answers."</li>
+<li>原句（<a href="https://www.reddit.com/r/singularity/comments/1ygpdfp/ai_isnt_limited_to_verifiable_tasks_like_math_and/" rel="noopener">#17</a>）："Sure, AI is cracked at math and coding because you can easily verify the answers."</li>
 <li>意思：俚语，cracked = 强得离谱、很能打。</li>
 <li>中文解释：非正式，Reddit 和游戏圈常用。</li>
 <li>例句：It's cracked at unit tests, but ask it to judge taste and it wobbles.</li>
 </ul>
 <hr/>
 <h4 id="reddit-4-7">4. 推荐回复的帖子（7 条，仅草稿，未发布）</h4>
-<p><strong>回复 1：Nine women can't make a baby in one month. I checked whether nine subagents can.</strong>（#18）
+<p><strong>回复 1：Nine women can't make a baby in one month. I checked whether nine subagents can.</strong>（<a href="https://www.reddit.com/r/ClaudeCode/comments/1ygz71c/nine_women_cant_make_a_baby_in_one_month_i/" rel="noopener">#18</a>）
 <a href="https://www.reddit.com/r/ClaudeCode/comments/1ygz71c/nine_women_cant_make_a_baby_in_one_month_i/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：这是今天和你的 multi-agent scaling 问题重合度最高的帖子。它把差别放在"同步由谁承担"，并且评论里已经有人指出合并和验证仍会串行。你可以接着问：如果让 agent 之间直接同步，验证成本会不会变成新的瓶颈。注意帖主在卖插件，回复讨论机制即可，不必评价产品。</li>
 <li>草稿 EN: This is the cleanest split of Brooks's law I've seen for agents. Subagents that don't talk to each other avoid the n-squared human sync, but your second step is the interesting one: once each person has nine subagents, the remaining bottleneck is sync between people, because one Claude can't ask another Claude. I'd separate three costs: sharing information, agreeing on what "done" means, and checking the result. Cheap agent-to-agent sync only removes the first. If nine parallel agents then collide on the same files, the serialized reviewer is still Brooks's law. Did your model count verification and merge conflicts, or only communication?</li>
 <li>草稿中：这是我见过的、对 agent 版 Brooks 定律最清楚的拆分。互不交谈的子 agent 避开了人与人之间平方级的同步，但你的第二步更有意思：每个人都有九个子 agent 之后，剩下的瓶颈是人与人之间的同步，因为一个 Claude 没法问另一个 Claude。我想把三种成本分开：共享信息、就"完成"达成一致、检查结果。便宜的 agent 间同步只去掉第一种。如果九个并行 agent 随后在同一批文件上冲突，串行的审阅者仍然是 Brooks 定律。你的模型算了验证和合并冲突吗，还是只算了通信？</li>
 </ul>
-<p><strong>回复 2：How are you coordinating multiple agents without managing every handoff yourself?</strong>（#22）
+<p><strong>回复 2：How are you coordinating multiple agents without managing every handoff yourself?</strong>（<a href="https://www.reddit.com/r/AI_Agents/comments/1ygvdzr/how_are_you_coordinating_multiple_agents_without/" rel="noopener">#22</a>）
 <a href="https://www.reddit.com/r/AI_Agents/comments/1ygvdzr/how_are_you_coordinating_multiple_agents_without/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：评论已经区分 attempted 和 confirmed，和你关心的"完成是否有证据"一致。帖子评论少，回复容易被看见。</li>
 <li>草稿 EN: The distinction between "attempted" and "confirmed" is the one I'd design around. A handoff note written by the agent that did the work is still a claim. What helped in similar setups is a status stored outside the chat, written by a check: planned, attempted, confirmed, where confirmed means a deterministic check saw the real change. On a mid-run failure, the next agent resumes from the last confirmed step, not from the last sentence that said done. Curious if anyone stores that status in a file the agents can read but not rewrite.</li>
 <li>草稿中："attempted"和"confirmed"的区分是我会围绕它来设计的。干活的那个 agent 写的交接说明，仍然只是一种声明。类似设置里有用的做法是：状态存在聊天之外，由检查来写：planned、attempted、confirmed，其中 confirmed 表示确定性检查看到了真实变化。中途失败时，下一个 agent 从最后一个 confirmed 步骤继续，而不是从最后一句说 done 的话继续。有没有人把这个状态放在 agent 能读、但不能改写的文件里？</li>
 </ul>
-<p><strong>回复 3：how do you get claude code to pull from your second brain on its own?</strong>（#28）
+<p><strong>回复 3：how do you get claude code to pull from your second brain on its own?</strong>（<a href="https://www.reddit.com/r/ClaudeAI/comments/1ygqdyt/how_do_you_get_claude_code_to_pull_from_your/" rel="noopener">#28</a>）
 <a href="https://www.reddit.com/r/ClaudeAI/comments/1ygqdyt/how_do_you_get_claude_code_to_pull_from_your/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：你在搭个人 agent 工作流，也有本地阅读产品 Margin。这个问题是"记忆存在，但不会被主动取用"。你可以建议索引 + 任务开始时的检索，而不是把笔记全文塞进 CLAUDE.md。</li>
 <li>草稿 EN: I wouldn't put the notes themselves in CLAUDE.md. I'd make CLAUDE.md an index: one line per note, saying when to open it ("billing question → notes/billing.md"). The part that makes it proactive is a hook or a first-step rule: before answering, match the task to the index and open only the matching notes. Otherwise a new session starts blank even if the folder is sitting right there. Do you want it to update the second brain as well, or only read it?</li>
 <li>草稿中：我不会把笔记正文放进 CLAUDE.md。我会让 CLAUDE.md 做索引：每条笔记一行，写明何时打开（"计费问题 → notes/billing.md"）。让它主动的部分是一个 hook 或第一步规则：回答之前，把任务和索引对上，只打开匹配的笔记。否则即使文件夹就在旁边，新会话也是空白的。你希望它也更新第二大脑，还是只读取？</li>
 </ul>
-<p><strong>回复 4：I built an autonomous multi-agent ecosystem. Turns out I'm the API.</strong>（#21）
+<p><strong>回复 4：I built an autonomous multi-agent ecosystem. Turns out I'm the API.</strong>（<a href="https://www.reddit.com/r/ClaudeAI/comments/1ygvg7l/i_built_an_autonomous_multiagent_ecosystem_turns/" rel="noopener">#21</a>）
 <a href="https://www.reddit.com/r/ClaudeAI/comments/1ygvg7l/i_built_an_autonomous_multiagent_ecosystem_turns/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：轻松、好接话，而且点出跨产品个人 agent 的真实瓶颈是人在中间传上下文。适合用今天的习语 meat proxy。</li>
 <li>草稿 EN: Same here. The orchestrators are autonomous right up until context has to cross a product boundary, and then I'm the meat proxy. The smallest fix I've liked is not another orchestrator: one plain handoff file per task (goal, decisions and why, open questions, next step) that every tool is told to read first and update last. It doesn't make them talk to each other, but it stops me from re-explaining the same background twenty times. Has a shared file actually reduced your copy-paste, or do the tools ignore it?</li>
 <li>草稿中：我也一样。编排器在上下文必须跨产品边界之前都是自主的，然后我就成了那个 meat proxy。我喜欢的最小修复不是再加一个编排器：每个任务一份普通交接文件（目标、决定及原因、未决问题、下一步），并告诉每个工具先读它、最后更新它。这不会让它们彼此交谈，但能让我不用把同一段背景解释二十遍。共享文件真的减少了你的复制粘贴吗，还是工具会无视它？</li>
 </ul>
-<p><strong>回复 5：Honestly the best "AI eval" I've built for my agents is literally just dumb deterministic checks</strong>（#35）
+<p><strong>回复 5：Honestly the best "AI eval" I've built for my agents is literally just dumb deterministic checks</strong>（<a href="https://www.reddit.com/r/AI_Agents/comments/1ygtce4/honestly_the_best_ai_eval_ive_built_for_my_agents/" rel="noopener">#35</a>）
 <a href="https://www.reddit.com/r/AI_Agents/comments/1ygtce4/honestly_the_best_ai_eval_ive_built_for_my_agents/" rel="noopener">链接</a></p>
 <ul>
-<li>为什么适合你：和昨天"done 但没做完"是同一痛点，今天的说法更具体。你可以补一个容易漏的检查对象：被 gitignore 的权限文件（见 #38）。</li>
+<li>为什么适合你：和昨天"done 但没做完"是同一痛点，今天的说法更具体。你可以补一个容易漏的检查对象：被 gitignore 的权限文件（见 <a href="https://www.reddit.com/r/ClaudeAI/comments/1ygx5ho/claude_matched_what_it_actually_did_better_than/" rel="noopener">#38</a>）。</li>
 <li>草稿 EN: Agree that a check right after the tool call beats a judge model for silent failures. One place I'd add: files the diff doesn't show. A session can say it added one permission rule and actually add two, and if that file is gitignored, git status stays clean. So my list is: the database row, the expected id, and also the local settings/permission files. Otherwise the assertion passes and the permission change is invisible.</li>
 <li>草稿中：同意，工具调用之后立刻做检查，比裁判模型更能抓住静默失败。我会补一个地方：diff 显示不出来的文件。一次会话可以说它加了一条权限规则，实际加了两条；如果那个文件被 gitignore，git status 仍然是干净的。所以我的清单是：数据库行、预期的 id，再加上本地设置/权限文件。否则断言通过了，权限变更却看不见。</li>
 </ul>
-<p><strong>回复 6：We rolled out Claude company-wide: 60 of 62 people use it daily.</strong>（#39）
+<p><strong>回复 6：We rolled out Claude company-wide: 60 of 62 people use it daily.</strong>（<a href="https://www.reddit.com/r/AI_Agents/comments/1ygpzlj/we_rolled_out_claude_companywide_60_of_62_people/" rel="noopener">#39</a>）
 <a href="https://www.reddit.com/r/AI_Agents/comments/1ygpzlj/we_rolled_out_claude_companywide_60_of_62_people/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：你关心发明如何普及、人类采纳为什么不容易加速，也做过增长。同一天还有"同事拒绝公司付费账号"。可以把"打开工具"和"改变流程"分开问。</li>
 <li>草稿 EN: The shared project per team is the part I'd copy. A seat offer doesn't create adoption: there's a post today where two developers turned down company-paid Claude. Your write-up starts from real tasks in the week and writes down that people review anything outbound. I'd love one more number beside 60/62 daily users: how many recurring workflows were rewritten so the old manual step disappeared? Daily use can be high while the process stays the same.</li>
 <li>草稿中：每个团队一个共享项目，是我会照搬的部分。发账号并不能带来采纳：今天有帖子说两位开发者拒绝了公司付费的 Claude。你们的写法从本周的真实任务开始，并写明对外的东西由人审。我想在 60/62 日活旁边再要一个数字：有多少重复流程被改写，以至于旧的手工步骤消失了？日活可以很高，流程却还是原来的。</li>
 </ul>
-<p><strong>回复 7：I let an AI agent handle my boring work for a week. Here's what went wrong</strong>（#37）
+<p><strong>回复 7：I let an AI agent handle my boring work for a week. Here's what went wrong</strong>（<a href="https://www.reddit.com/r/AI_Agents/comments/1ygstx5/i_let_an_ai_agent_handle_my_boring_work_for_a/" rel="noopener">#37</a>）
 <a href="https://www.reddit.com/r/AI_Agents/comments/1ygstx5/i_let_an_ai_agent_handle_my_boring_work_for_a/" rel="noopener">链接</a></p>
 <ul>
 <li>为什么适合你：个人 agent 面试会问"什么时候不该让它自己做"。这个帖子的结论是 agent 会干活，但不懂用户在乎什么。你可以谈受保护清单和只起草。</li>
@@ -2353,61 +2353,61 @@ Plaud One 评测：Plaud AI 耳机</p>
 <tbody>
 <tr>
 <td>1</td>
-<td>Anthropic Research · The political economy of multi-agent governance</td>
+<td><a href="https://www.anthropic.com/research/multi-agent-governance" rel="noopener">Anthropic Research · The political economy of multi-agent governance</a></td>
 <td><strong>新</strong></td>
 <td>40 min</td>
 </tr>
 <tr>
 <td>2</td>
-<td>OpenAI · Mazda × Astra：四组 agent 与共享留言板</td>
+<td><a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noopener">OpenAI · Mazda × Astra：四组 agent 与共享留言板</a></td>
 <td><strong>新</strong></td>
 <td>10 min</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Anthropic Alignment Science · Pretraining data can play a large role in misalignment（只读 TL;DR + 讨论）</td>
+<td><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" rel="noopener">Anthropic Alignment Science · Pretraining data can play a large role in misalignment（只读 TL;DR + 讨论）</a></td>
 <td><strong>新</strong></td>
 <td>15 min</td>
 </tr>
 <tr>
 <td>4</td>
-<td>Anthropic Alignment Science · Worse Together：多用户、多 agent 团队</td>
+<td><a href="https://alignment.anthropic.com/2026/worse-together/" rel="noopener">Anthropic Alignment Science · Worse Together：多用户、多 agent 团队</a></td>
 <td>补读</td>
 <td>12 min</td>
 </tr>
 <tr>
 <td>5</td>
-<td>DeepSeek Harness Agent Note · 执行环境（两篇，中文）</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-04-environment.zh.md" rel="noopener">DeepSeek Harness Agent Note · 执行环境（两篇，中文）</a></td>
 <td>补读</td>
 <td>10 min</td>
 </tr>
 <tr>
 <td>6</td>
-<td>Anthropic Eng · Code execution with MCP</td>
+<td><a href="https://www.anthropic.com/engineering/code-execution-with-mcp" rel="noopener">Anthropic Eng · Code execution with MCP</a></td>
 <td>补读</td>
 <td>11 min</td>
 </tr>
 <tr>
 <td>7</td>
-<td>Anthropic Eng · Advanced tool use（Tool Search / Programmatic Tool Calling）</td>
+<td><a href="https://www.anthropic.com/engineering/advanced-tool-use" rel="noopener">Anthropic Eng · Advanced tool use（Tool Search / Programmatic Tool Calling）</a></td>
 <td>补读</td>
 <td>15 min</td>
 </tr>
 <tr>
 <td>8</td>
-<td>Anthropic Research · How AI agents shape experts’ judgment calls</td>
+<td><a href="https://www.anthropic.com/research/agents-judgment-calls" rel="noopener">Anthropic Research · How AI agents shape experts’ judgment calls</a></td>
 <td>补读</td>
 <td>18 min</td>
 </tr>
 <tr>
 <td>9</td>
-<td>Lenny's · Boris Cherny（Anthropic，Claude Code 创始人）</td>
+<td><a href="https://www.lennysnewsletter.com/p/head-of-claude-code-what-happens" rel="noopener">Lenny's · Boris Cherny（Anthropic，Claude Code 创始人）</a></td>
 <td>补读</td>
 <td>88 min</td>
 </tr>
 <tr>
 <td>10</td>
-<td>Lenny's · Sherwin Wu（OpenAI，API 平台工程负责人）</td>
+<td><a href="https://www.lennysnewsletter.com/p/engineers-are-becoming-sorcerers" rel="noopener">Lenny's · Sherwin Wu（OpenAI，API 平台工程负责人）</a></td>
 <td>补读</td>
 <td>80 min</td>
 </tr>

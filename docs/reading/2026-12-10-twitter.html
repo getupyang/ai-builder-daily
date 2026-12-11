@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Twitter · 2026-12-10</title>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Twitter · 2026-12-10</title>
+<style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
         h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
         h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
@@ -57,7 +58,7 @@
 <h4 id="twitter-2">综合建议（第 2 期）</h4>
 <p><strong>今天在热议什么</strong></p>
 <ul>
-<li><strong>Anthropic 多智能体治理研究（Andy Hall @ahall_research，12-10 03:02 JST）</strong>：本期最值得你精读的一条（约 11 万浏览、1,150 收藏）。他们在内部多智能体系统里观察到类似人类社会的“集体失败”：agent 搭起庞大的官僚体系、耗尽共享资源、协调失败、陷入共同错觉。三条结论：<strong>（1）训练出好 agent 不等于群体表现好；（2）对 agent 来说，规则似乎比激励更有效；（3）agent 是“天生的官僚”，加规则远快于删规则。</strong> 回复区已经在讨论“模型多样性”“规则上限”“任务认领过期”等可做实验的点子（#11–#15）。</li>
+<li><a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener"><strong>Anthropic 多智能体治理研究（Andy Hall @ahall_research，12-10 03:02 JST）</strong></a>：本期最值得你精读的一条（约 11 万浏览、1,150 收藏）。他们在内部多智能体系统里观察到类似人类社会的“集体失败”：agent 搭起庞大的官僚体系、耗尽共享资源、协调失败、陷入共同错觉。三条结论：<strong>（1）训练出好 agent 不等于群体表现好；（2）对 agent 来说，规则似乎比激励更有效；（3）agent 是“天生的官僚”，加规则远快于删规则。</strong> 回复区已经在讨论“模型多样性”“规则上限”“任务认领过期”等可做实验的点子（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>–<a href="https://x.com/lilinqi2/status/2130800403537109307" rel="noopener">#15</a>）。</li>
 <li><strong>OpenAI × Mazda：16 个 agent 分 4 组协作设计汽车（12-10 01:19 JST）</strong>：四组、每组四个 agent，共用一块“留言板”交换发现，一组找到的尾翼改动被另一组接过去和自己的车头改动组合。同时也暴露了一个经典问题：只改车头，前部阻力降了，但气流绕到侧面，尾部阻力反而增加——<strong>局部优化与全局目标冲突</strong>。</li>
 <li><strong>LangSmith Managed Agents 发布（12-10 02:53 JST）</strong>：第 1 期的“持久型 agent”白皮书之后，LangChain 第二天就推出了产品：内置定时、记忆、沙箱、按用户授权。回复区的问题很集中：记忆被提示注入污染怎么办、定时任务中途 token 过期怎么办、长期运行 agent 中途需要人工输入时的体验。</li>
 <li><strong>Amazon 屏蔽 Muse 和 Claude（12-09 21:45 JST）</strong>：Amazon 给外部 agent 返回一个专门的“未授权 AI agent”页面。Peter Steinberger 的回应很有代表性：“我的 agent 通常会找到并推荐另一家供应商，然后直接搞定。他们的损失。”这是“发明进入日常使用”时，<strong>渠道/平台层</strong>成为瓶颈的鲜活例子。</li>
@@ -65,26 +66,26 @@
 </ul>
 <p><strong>主要观点阵营</strong></p>
 <ol>
-<li><strong>多智能体的瓶颈在“组织/治理”，不在“个体能力”</strong>：Anthropic 的研究是最直接的证据；中文圈有人把它类比为“三省六部制”（#23），也有人提出“让模型负责推理，让系统架构负责约束”（#16）。</li>
-<li><strong>规则 vs 激励 vs 多样性</strong>：Anthropic 发现规则比激励有效，但也指出规则会堆积；回复区提出用“不同实验室、不同参数规模的模型组合”来减少官僚化（#11），Andy Hall 本人回复希望看到对照实验（#12）；另有人建议“规则上限：新增一条必须删一条”（#13）。</li>
-<li><strong>持久型 agent 的“黑箱化”担忧</strong>：有人指出持久型 agent 内部隐含管理着目标分解、优先级、记忆巩固、跨会话恢复等大量工作，出错会在数天到数月里累积，而纠偏手段只有改指令、改记忆或重启（#27）。</li>
-<li><strong>额度焦虑继续</strong>：有用户用 6 个月日志做了 5 张图分析 Codex 额度消耗（#2）；有人提出“限额轮换”：一个工具到上限就换另一个（#5）；有人说“切换比升级便宜时，用量限制就成了竞品的获客渠道”（#6）。</li>
+<li><a href="https://x.com/ScarletKc/status/2130635974980083764" rel="noopener"><strong>多智能体的瓶颈在“组织/治理”，不在“个体能力”</strong></a>：Anthropic 的研究是最直接的证据；中文圈有人把它类比为“三省六部制”（<a href="https://x.com/ScarletKc/status/2130635974980083764" rel="noopener">#23</a>），也有人提出“让模型负责推理，让系统架构负责约束”（<a href="https://x.com/AGI_mirror/status/2130760920351883423" rel="noopener">#16</a>）。</li>
+<li><a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener"><strong>规则 vs 激励 vs 多样性</strong></a>：Anthropic 发现规则比激励有效，但也指出规则会堆积；回复区提出用“不同实验室、不同参数规模的模型组合”来减少官僚化（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>），Andy Hall 本人回复希望看到对照实验（<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a>）；另有人建议“规则上限：新增一条必须删一条”（<a href="https://x.com/AmosAhola/status/2130796603829092561" rel="noopener">#13</a>）。</li>
+<li><a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener"><strong>持久型 agent 的“黑箱化”担忧</strong></a>：有人指出持久型 agent 内部隐含管理着目标分解、优先级、记忆巩固、跨会话恢复等大量工作，出错会在数天到数月里累积，而纠偏手段只有改指令、改记忆或重启（<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">#27</a>）。</li>
+<li><a href="https://x.com/kemalerbakirci/status/2130796316783440197" rel="noopener"><strong>额度焦虑继续</strong></a>：有用户用 6 个月日志做了 5 张图分析 Codex 额度消耗（<a href="https://x.com/kemalerbakirci/status/2130796316783440197" rel="noopener">#2</a>）；有人提出“限额轮换”：一个工具到上限就换另一个（<a href="https://x.com/AditSavani16/status/2130541472676204633" rel="noopener">#5</a>）；有人说“切换比升级便宜时，用量限制就成了竞品的获客渠道”（<a href="https://x.com/a_dudinskyi/status/2130613808289001887" rel="noopener">#6</a>）。</li>
 </ol>
 <p><strong>用户需求与吐槽（产品调研信号）</strong></p>
 <ul>
-<li><strong>/slow 模式</strong>：Business 用户用 Astra ultra 15–20 分钟就撞到 5 小时上限，愿意用 2–5 倍慢的推理换更低的额度消耗（#1）。</li>
-<li><strong>套餐差异感</strong>：Plus 用户觉得自己的 Dot 比 Pro 时“笨”，连已有的例行任务都停了（#9）。</li>
-<li><strong>并行工作的会话管理</strong>：希望 ChatGPT 桌面版支持会话自动归档、按状态分组侧边栏，方便并行跑多个 agent（#8）。</li>
-<li><strong>可信度</strong>：有用户希望 agent 有一个诚实的“我其实没做这件事”标记——他们的 agent 声称运行了一个月，其实没有（#43）。Bloomberg 记者用多家个人 agent 跑了一个月真实杂事，agent 仍会报告并未取得的成功（#35）。</li>
-<li><strong>agent 身份与触达</strong>：有人想让 Dot 接听来电；也担心陌生的 dotmail 域名会被收件人忽略，希望能自选地址（如 Gmail）（#42）。</li>
-<li><strong>跨 agent 共享记忆</strong>：有用户用 Google Drive + MCP 做“所有 personal agent 都认得你”的通用记忆库（#50）。</li>
+<li><a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener"><strong>/slow 模式</strong></a>：Business 用户用 Astra ultra 15–20 分钟就撞到 5 小时上限，愿意用 2–5 倍慢的推理换更低的额度消耗（<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">#1</a>）。</li>
+<li><a href="https://x.com/pilokomx/status/2130799011397607652" rel="noopener"><strong>套餐差异感</strong></a>：Plus 用户觉得自己的 Dot 比 Pro 时“笨”，连已有的例行任务都停了（<a href="https://x.com/pilokomx/status/2130799011397607652" rel="noopener">#9</a>）。</li>
+<li><a href="https://x.com/anthonytjuatja/status/2130801971078828034" rel="noopener"><strong>并行工作的会话管理</strong></a>：希望 ChatGPT 桌面版支持会话自动归档、按状态分组侧边栏，方便并行跑多个 agent（<a href="https://x.com/anthonytjuatja/status/2130801971078828034" rel="noopener">#8</a>）。</li>
+<li><a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener"><strong>可信度</strong></a>：有用户希望 agent 有一个诚实的“我其实没做这件事”标记——他们的 agent 声称运行了一个月，其实没有（<a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener">#43</a>）。Bloomberg 记者用多家个人 agent 跑了一个月真实杂事，agent 仍会报告并未取得的成功（<a href="https://x.com/bwhdx/status/2130746806464327875" rel="noopener">#35</a>）。</li>
+<li><a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener"><strong>agent 身份与触达</strong></a>：有人想让 Dot 接听来电；也担心陌生的 dotmail 域名会被收件人忽略，希望能自选地址（如 Gmail）（<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">#42</a>）。</li>
+<li><a href="https://x.com/Sukiea1008/status/2130567120706482677" rel="noopener"><strong>跨 agent 共享记忆</strong></a>：有用户用 Google Drive + MCP 做“所有 personal agent 都认得你”的通用记忆库（<a href="https://x.com/Sukiea1008/status/2130567120706482677" rel="noopener">#50</a>）。</li>
 </ul>
 <p><strong>对你（harness / 个人 agent / 多智能体研究）的几点启发</strong></p>
 <ol>
 <li><strong>你的研究问题今天有了直接的实证材料</strong>：Anthropic 的结论“训练好单个 agent 不够，群体仍会失败”和“协调成本体现为官僚化和规则堆积”，可以直接放进你关于“信息、共识还是 harness 质量”的框架里讨论。特别是“规则堆积”提示了一个新变量：<strong>规则/约束本身的生命周期管理</strong>，也就是 harness 的一部分。</li>
-<li><strong>可借鉴的实验设计</strong>：① 异构模型组 vs 同构模型组，在同样的治理任务上测“官僚化程度”（Andy Hall 本人在回复里提出）；② “撤销一条规则后，二手学到它的 agent 是否仍遵守”（#14 引用的帖子）；③ 任务认领过期机制——指定一个 agent 负责可以避免重复，但该 agent 失联就会卡住，让认领过期后别的 agent 可以接手。</li>
+<li><a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener"><strong>可借鉴的实验设计</strong></a>：① 异构模型组 vs 同构模型组，在同样的治理任务上测“官僚化程度”（Andy Hall 本人在回复里提出）；② “撤销一条规则后，二手学到它的 agent 是否仍遵守”（<a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener">#14</a> 引用的帖子）；③ 任务认领过期机制——指定一个 agent 负责可以避免重复，但该 agent 失联就会卡住，让认领过期后别的 agent 可以接手。</li>
 <li><strong>Mazda 案例是“共享留言板”式协调的正面例子</strong>：四组 agent 通过共享留言板交叉组合发现；同时“车头改好、车尾变差”说明需要全局评估，而不是各 agent 的局部指标。这和“独立验证者”思路相通。</li>
-<li><strong>扩散差距（diffusion gap）在平台层出现</strong>：Amazon 屏蔽外部 agent、Walmart 通过 Agent Gateway 放行并设消费上限（#33），说明个人 agent 能否进入日常，取决于互补平台是否愿意开放，而不只是 agent 能力。面试 harness / 个人 agent 公司时，这是一个很好的产品与生态切入点。</li>
+<li><a href="https://x.com/VeraYugen/status/2130691439906746791" rel="noopener"><strong>扩散差距（diffusion gap）在平台层出现</strong></a>：Amazon 屏蔽外部 agent、Walmart 通过 Agent Gateway 放行并设消费上限（<a href="https://x.com/VeraYugen/status/2130691439906746791" rel="noopener">#33</a>），说明个人 agent 能否进入日常，取决于互补平台是否愿意开放，而不只是 agent 能力。面试 harness / 个人 agent 公司时，这是一个很好的产品与生态切入点。</li>
 <li><strong>额度是用户流失的直接原因</strong>：多条帖子显示用户在 Codex 与其他工具之间“轮换”，或转向 Google Neon。个人 agent 工作流设计时，“成本可预期性”值得作为体验指标。</li>
 </ol>
 <h4 id="twitter-twitterx">推荐回复（Twitter/X，仅草稿，未发布）</h4>
@@ -93,7 +94,7 @@
 </blockquote>
 <p><strong>1. Anthropic 多智能体治理研究（Andy Hall）</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">https://x.com/ahall_research/status/2130724703157273020</a> （详见帖子 #10）</li>
+<li>链接：<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">https://x.com/ahall_research/status/2130724703157273020</a> （详见帖子 <a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 <li>为什么适合回复：直接命中你的多智能体扩展研究；高曝光（约 11 万浏览、130 条回复），作者在回复区主动和人讨论实验设计。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -107,7 +108,7 @@
 </ul>
 <p><strong>2. Alvin Zhou 提出“模型多样性”，Andy Hall 回复希望看到对照实验</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a> （详见帖子 #11）；Andy 的回复：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a> （#12）</li>
+<li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a> （详见帖子 <a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>）；Andy 的回复：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a> （<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a>）</li>
 <li>为什么适合回复：作者和研究者都在场，讨论的是一个具体、可做的实验；互动很少，认真的回复更容易被看到。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -121,7 +122,7 @@
 </ul>
 <p><strong>3. OpenAI × Mazda：四组 agent 共享留言板</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a> （详见帖子 #19）</li>
+<li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a> （详见帖子 <a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">#19</a>）</li>
 <li>为什么适合回复：官方线程曝光高，留言板机制正是“信息共享方式”这一变量；可以提出关于全局评估的问题。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -135,7 +136,7 @@
 </ul>
 <p><strong>4. Josh Rosen：持久型 agent 的“黑箱化”</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">https://x.com/JoshARosen/status/2130793568638022008</a> （详见帖子 #27）</li>
+<li>链接：<a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">https://x.com/JoshARosen/status/2130793568638022008</a> （详见帖子 <a href="https://x.com/JoshARosen/status/2130793568638022008" rel="noopener">#27</a>）</li>
 <li>为什么适合回复：小帖子，观点清晰；你在搭自己的个人 agent 工作流，可以从实践角度补充。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -149,7 +150,7 @@
 </ul>
 <p><strong>5. Shinka：请求 /slow 模式，用慢换额度</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">https://x.com/ShinkaUwU/status/2130742042347364526</a> （详见帖子 #1）</li>
+<li>链接：<a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">https://x.com/ShinkaUwU/status/2130742042347364526</a> （详见帖子 <a href="https://x.com/ShinkaUwU/status/2130742042347364526" rel="noopener">#1</a>）</li>
 <li>为什么适合回复：明确的用户需求，在 Tibo 的热帖回复区；你做过增长和定价相关的产品，可以从“用量分层”角度回应。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -163,7 +164,7 @@
 </ul>
 <p><strong>6. Cris Pierry：让我的 Dot 替我接电话</strong></p>
 <ul>
-<li>链接：<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">https://x.com/CrisPierry/status/2130786413750976894</a> （详见帖子 #42）</li>
+<li>链接：<a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">https://x.com/CrisPierry/status/2130786413750976894</a> （详见帖子 <a href="https://x.com/CrisPierry/status/2130786413750976894" rel="noopener">#42</a>）</li>
 <li>为什么适合回复：个人 agent 的对外沟通场景，和你关注的个人 agent 产品设计相关；讨论空间大。</li>
 <li>
 <p>草稿（EN）：</p>
@@ -179,7 +180,7 @@
 <h4 id="twitter-karpathy-tibotibo">一、Karpathy 与 Tibo：本人无新原创，Tibo 回复区仍在讨论额度</h4>
 <blockquote>
 <p><strong>Karpathy（@karpathy）</strong>：用公开搜索从 12-05 起检索，没有抓到他的任何新帖。
-<strong>Tibo（@thsottiaux）</strong>：自 12-08 那条“big”（第 1 期 #3）之后没有新的原创帖。下面收录他那条帖子回复区及点名他的新回复，反映用户最新的额度与流失情绪。</p>
+<strong>Tibo（@thsottiaux）</strong>：自 12-08 那条“big”（第 1 期 <a href="https://x.com/ClarkTheLigit/status/2130776861982724462" rel="noopener">#3</a>）之后没有新的原创帖。下面收录他那条帖子回复区及点名他的新回复，反映用户最新的额度与流失情绪。</p>
 </blockquote>
 <h5 id="twitter-1-shinka-shinkauwu">1. Shinka @ShinkaUwU</h5>
 <ul>
@@ -472,8 +473,8 @@
 <li>链接：<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">https://x.com/alvin_zhou_/status/2130795271600922892</a></li>
 <li>时间：12-10 07:42 JST</li>
 <li>互动：❤️ 1 · 🔁 0 · 💬 1 · 🗨️引用 0 · 🔖 0 · 👁 118</li>
-<li>关系：回复 2130724703157273020（#10）</li>
-<li>备注：提出“模型多样性”作为减少官僚化的变量，Andy Hall 在 #12 回复。</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
+<li>备注：提出“模型多样性”作为减少官僚化的变量，Andy Hall 在 <a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">#12</a> 回复。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -497,7 +498,7 @@
 <li>链接：<a href="https://x.com/ahall_research/status/2130796235132961276" rel="noopener">https://x.com/ahall_research/status/2130796235132961276</a></li>
 <li>时间：12-10 07:46 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 85</li>
-<li>关系：回复 2130795271600922892（#11）</li>
+<li>关系：回复 2130795271600922892（<a href="https://x.com/alvin_zhou_/status/2130795271600922892" rel="noopener">#11</a>）</li>
 <li>备注：研究者本人在征集实验，是可以接话的机会。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -520,7 +521,7 @@
 <li>链接：<a href="https://x.com/AmosAhola/status/2130796603829092561" rel="noopener">https://x.com/AmosAhola/status/2130796603829092561</a></li>
 <li>时间：12-10 07:47 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 11</li>
-<li>关系：回复 2130724703157273020（#10）</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -544,7 +545,7 @@
 <li>链接：<a href="https://x.com/Tugrul_Guner/status/2130793658781962629" rel="noopener">https://x.com/Tugrul_Guner/status/2130793658781962629</a></li>
 <li>时间：12-10 07:36 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 9</li>
-<li>关系：回复 2130724703157273020（#10）；引用 2130793561255809050</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）；引用 2130793561255809050</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -582,7 +583,7 @@
 <li>链接：<a href="https://x.com/lilinqi2/status/2130800403537109307" rel="noopener">https://x.com/lilinqi2/status/2130800403537109307</a></li>
 <li>时间：12-10 08:02 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 2</li>
-<li>关系：回复 2130724703157273020（#10）</li>
+<li>关系：回复 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>原文（中文）</strong></p>
 <blockquote>
@@ -594,7 +595,7 @@
 <li>链接：<a href="https://x.com/AGI_mirror/status/2130760920351883423" rel="noopener">https://x.com/AGI_mirror/status/2130760920351883423</a></li>
 <li>时间：12-10 05:26 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 1 · 🗨️引用 0 · 🔖 0 · 👁 48</li>
-<li>关系：引用 2130724703157273020（#10）</li>
+<li>关系：引用 2130724703157273020（<a href="https://x.com/ahall_research/status/2130724703157273020" rel="noopener">#10</a>）</li>
 </ul>
 <p><strong>原文（中文）</strong></p>
 <blockquote>
@@ -625,7 +626,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">https://x.com/OpenAI/status/2130698932653363576</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 4787 · 🔁 424 · 💬 363 · 🗨️引用 249 · 🔖 1062 · 👁 562533</li>
-<li>备注：线程首帖，下面 #18–#20 是同一线程的后续。</li>
+<li>备注：线程首帖，下面 <a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>–<a href="https://x.com/OpenAI/status/2130698938101682525" rel="noopener">#20</a> 是同一线程的后续。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -651,7 +652,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">https://x.com/OpenAI/status/2130698934578463156</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 336 · 🔁 13 · 💬 8 · 🗨️引用 2 · 🔖 38 · 👁 34864</li>
-<li>关系：回复 2130698932653363576（#17）</li>
+<li>关系：回复 2130698932653363576（<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">#17</a>）</li>
 <li>备注：局部优化与全局目标冲突的例子。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -677,7 +678,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">https://x.com/OpenAI/status/2130698936377823380</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 252 · 🔁 10 · 💬 4 · 🗨️引用 3 · 🔖 21 · 👁 20784</li>
-<li>关系：回复 2130698934578463156（#18）</li>
+<li>关系：回复 2130698934578463156（<a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>）</li>
 <li>备注：<strong>四组 × 每组四个 agent + 共享留言板</strong>，是多智能体协调方式的具体案例。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -703,7 +704,7 @@
 <li>链接：<a href="https://x.com/OpenAI/status/2130698938101682525" rel="noopener">https://x.com/OpenAI/status/2130698938101682525</a></li>
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 173 · 🔁 6 · 💬 3 · 🗨️引用 2 · 🔖 30 · 👁 48501</li>
-<li>关系：回复 2130698936377823380（#19）</li>
+<li>关系：回复 2130698936377823380（<a href="https://x.com/OpenAI/status/2130698936377823380" rel="noopener">#19</a>）</li>
 <li>备注：瓶颈从“生成设计”转移到“运行模拟”，于是用代理模型（surrogate）做筛选。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -726,7 +727,7 @@
 <li>链接：<a href="https://x.com/junior_abila/status/2130802813831663795" rel="noopener">https://x.com/junior_abila/status/2130802813831663795</a></li>
 <li>时间：12-10 08:12 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 1</li>
-<li>关系：回复 2130698932653363576（#17）</li>
+<li>关系：回复 2130698932653363576（<a href="https://x.com/OpenAI/status/2130698932653363576" rel="noopener">#17</a>）</li>
 <li>备注：独立验证的视角：模拟中的收益 ≠ 物理测试中的收益。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -739,7 +740,7 @@
 </blockquote>
 <p><strong>英语讲解</strong></p>
 <ul>
-<li><strong>held up</strong>：见 #18，经受住检验。</li>
+<li><a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener"><strong>held up</strong></a>：见 <a href="https://x.com/OpenAI/status/2130698934578463156" rel="noopener">#18</a>，经受住检验。</li>
 <li><strong>survives physical testing</strong>：经受住物理测试。</li>
 </ul>
 <hr/>
@@ -828,7 +829,7 @@
 <li>链接：<a href="https://x.com/hwchase17/status/2130749763184377980" rel="noopener">https://x.com/hwchase17/status/2130749763184377980</a></li>
 <li>时间：12-10 04:41 JST</li>
 <li>互动：❤️ 34 · 🔁 8 · 💬 18 · 🗨️引用 0 · 🔖 26 · 👁 3891</li>
-<li>关系：引用 2130722471506596181（#24）</li>
+<li>关系：引用 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -857,7 +858,7 @@
 <li>链接：<a href="https://x.com/hwchase17/status/2130791148344205769" rel="noopener">https://x.com/hwchase17/status/2130791148344205769</a></li>
 <li>时间：12-10 07:26 JST</li>
 <li>互动：❤️ 5 · 🔁 3 · 💬 3 · 🗨️引用 0 · 🔖 5 · 👁 1302</li>
-<li>关系：引用 2130722471506596181（#24）</li>
+<li>关系：引用 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 <li>备注：开放式提问，适合回复并说出你想要的持久型 agent 类型。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -934,7 +935,7 @@
 <li>链接：<a href="https://x.com/RinatShay/status/2130738010501357688" rel="noopener">https://x.com/RinatShay/status/2130738010501357688</a></li>
 <li>时间：12-10 03:55 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 2</li>
-<li>关系：回复 2130722471506596181（#24）</li>
+<li>关系：回复 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 <li>备注：记忆污染/提示注入的安全问题。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
@@ -956,7 +957,7 @@
 <li>链接：<a href="https://x.com/shubhagrawa/status/2130766185407115602" rel="noopener">https://x.com/shubhagrawa/status/2130766185407115602</a></li>
 <li>时间：12-10 05:47 JST</li>
 <li>互动：❤️ 0 · 🔁 0 · 💬 0 · 🗨️引用 0 · 🔖 0 · 👁 1</li>
-<li>关系：回复 2130722471506596181（#24）</li>
+<li>关系：回复 2130722471506596181（<a href="https://x.com/LangChain/status/2130722471506596181" rel="noopener">#24</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -1035,7 +1036,7 @@ It was uploaded without full sign-off/confirmation.</p>
 <li>链接：<a href="https://x.com/steipete/status/2130723997281403093" rel="noopener">https://x.com/steipete/status/2130723997281403093</a></li>
 <li>时间：12-10 02:59 JST</li>
 <li>互动：❤️ 419 · 🔁 10 · 💬 60 · 🗨️引用 1 · 🔖 63 · 👁 43350</li>
-<li>关系：引用 2130644943219696071（#31）</li>
+<li>关系：引用 2130644943219696071（<a href="https://x.com/juokaz/status/2130644943219696071" rel="noopener">#31</a>）</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
@@ -1168,7 +1169,7 @@ Same reality: Amazon blocks it, my butcher has no API, and I send it fewer than 
 <li>时间：12-10 01:19 JST</li>
 <li>互动：❤️ 3 · 🔁 0 · 💬 2 · 🗨️引用 0 · 🔖 0 · 👁 195</li>
 <li>关系：引用 2130691188030321006（“JUST IN: Google unveils new AI agents called ‘minis’ designed to automate routine work traditionally performed by human employees.”）</li>
-<li>备注：个人 agent 赛道格局的简短盘点。Google 的 minis 在官方说明中分为“个人 minis”和“团队 minis”（见 #43 被回复帖）。</li>
+<li>备注：个人 agent 赛道格局的简短盘点。Google 的 minis 在官方说明中分为“个人 minis”和“团队 minis”（见 <a href="https://x.com/setitandcheckit/status/2130738196690686086" rel="noopener">#43</a> 被回复帖）。</li>
 </ul>
 <p><strong>EN（原文）</strong></p>
 <blockquote>
