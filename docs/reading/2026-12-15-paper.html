@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-15</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-15-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-15</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-15">每日 AI 阅读清单 · 2026-12-15</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>电脑操作从“截一张图、做一步、再截一张图”变成实时协作，以及 Chat 和 Work 合成一个入口之后，推理深度由谁来选</strong>。</p>
+<p>对照已发清单，<strong>不重复</strong>。<strong>新</strong> = 上一份清单（东京时间 12-14 上午）发出之后才公开的材料。<strong>补读</strong> = 之前没发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS、GitHub release 或帖子时间为准。拿不准标 <strong>未确认</strong>。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 5.0 小时（约 297 分钟）</strong>
+其中 <strong>新 ≈ 47 分钟</strong>（3 条），<strong>补读 ≈ 4.2 小时</strong>（8 条）。昨天之后，OpenAI 同一天发了两件和交互直接相关的事：Skydive（实时电脑操作），以及 Chat 与 Work 合成一个对话。DeepSeek 同日更新了 V4.1-Flash，并强调长程电脑操作。补读用 DeepSeek Harness 里此前没发过的电脑操作、审批和工具呈现笔记，加上两集讲电脑操作和 Claude Code 产品取舍的播客，再用一集 Codex 用法把“计划写在哪”接回昨天的 spec 讨论。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://openai.com/index/meet-skydive" rel="noopener">OpenAI · Meet Skydive，以及系统卡附录里的 Skydive 一节</a></td>
+<td><strong>新</strong></td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt" rel="noopener">OpenAI 帮助中心 · Bringing Chat and Work together in ChatGPT</a></td>
+<td><strong>新</strong></td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://api-docs.deepseek.com/news/news261214" rel="noopener">DeepSeek · V4.1-Flash-1214 的电脑操作说明，加上 Harness v0.3.0-rc.2</a></td>
+<td><strong>新</strong></td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-09-12-computer-use-provider-registration.zh.md" rel="noopener">DeepSeek Harness Agent Note · Computer-use provider registration</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-09-17-experimental-cua-object-api.zh.md" rel="noopener">DeepSeek Harness Agent Note · 独立于执行器管理的原生 CUA 对象</a></td>
+<td>补读</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-07-06-approval-seam.zh.md" rel="noopener">DeepSeek Harness Agent Note · 审批 seam</a></td>
+<td>补读</td>
+<td>16 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-06-11-event-sourced-sessions.zh.md" rel="noopener">DeepSeek Harness Agent Note · 事件溯源的会话 + 每个 LLM 请求都可从会话日志重建</a></td>
+<td>补读</td>
+<td>16 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-07-10-parallel-tool-call-execution.zh.md" rel="noopener">DeepSeek Harness Agent Note · 并行工具调用 + PTC mode</a></td>
+<td>补读</td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-07-16-persistent-pty-sessions.zh.md" rel="noopener">DeepSeek Harness Agent Note · 持久化 PTY 会话</a></td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://latent.space/p/devday-2026/" rel="noopener">Latent Space · Why Dwarkesh is Wrong about Computer Use（Ari Weinstein、Nikunj Handa，OpenAI）</a></td>
+<td>补读</td>
+<td>39 min</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://latent.space/p/claude-code/" rel="noopener">Latent Space · Claude Code: Anthropic's Agent in Your Terminal（Cat Wu、Boris Cherny）</a></td>
+<td>补读</td>
+<td>72 min</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://www.lennysnewsletter.com/p/a-full-software-engineering-teammate" rel="noopener">How I AI · Alexander Embiricos（OpenAI，Codex 产品负责人）</a></td>
+<td>补读</td>
+<td>49 min</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：给电脑操作写一张“谁能打断、何时先问”的规则</td>
+<td>上手</td>
+<td>另计 40–50 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–12 合计 297 分钟，约 <strong>5.0 小时</strong>；加上手另计。
+桌前读 1–9。播客按你的习惯：<strong>先看下面每集的中文导读，再看视频版</strong>，不要当背景音。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-meet-skydive-openai">1. <a href="https://openai.com/index/meet-skydive" rel="noopener">Meet Skydive</a> — OpenAI</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI 官方产品页，未署个人作者。配套一手发言：Greg Brockman 称它是 “fast, realtime computer use”，并说这是一种 human-first 的用法；Sam Altman 说它很快，“when it works well you feel like a superhero”。</li>
+<li><strong>发布日期</strong>：2026-12-14（页面 December 14, 2026；官方 RSS 为 Mon, 14 Dec 2026 18:00:00 GMT，即东京时间 <strong>12-15 03:00</strong>）。</li>
+<li><strong>时长</strong>：产品页约 <strong>12 分钟</strong>。系统卡附录只读下面点名的交互和安全段，约 <strong>8 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>它是什么</strong>：ChatGPT macOS 桌面应用里的一种新界面。你用说话或打字告诉它要做什么，它看屏幕、点击、输入、在应用之间切换。页面写，速度比 ChatGPT 现有的电脑操作快 10 倍以上。目前面向 EEA、英国、瑞士以外的 Pro 用户，以及全球 Business Premium 用户。</li>
+<li><strong>和旧循环的差别</strong>：过去的电脑操作是截图、把截图交给模型、做完再截一张。Skydive 改为持续传送整个桌面的实时画面，动作进行中模型也能看见屏幕。语音直接以音频流进入模型。页面写，这些改动让模型能理解时间的经过，并打开实时音视频协作。</li>
+<li><strong>人可以中途接手</strong>：你可以看着它做、给反馈、改方向。它会在屏幕上叠加文字、简单图形或标注，例如圈出该点哪里。用户的鼠标输入优先于 agent 的输入，移动鼠标就可以接管。停止方式包括屏幕上的停止按钮、连按两次 Escape，或启动时用的同一个快捷键。</li>
+<li><strong>高风险动作会停一下</strong>：发送消息、永久删除文件这类动作之前，它会请你审阅，并暂停几秒。</li>
+<li><strong>速度可以调</strong>：可以放慢鼠标，方便跟上光标和点击；也可以加快。页面还写，它常常在你还没说完整件事时，就开始做第一步。</li>
+<li><strong>安全检查跟着变快</strong>：因为动作很快，安全系统改成实时检查它将要说或做的事，不安全就拦住回复或在动作发生前停下。附录写，这是一套更快的两级系统，同步运行，并在发现有害或不符合用户意图时介入。附录还把同一个 GPT-6.1 Terra 放在 Codex harness 和 Skydive harness 里比较，用来看“模型去操作电脑”时有没有回退。</li>
+<li><strong>对你的意义</strong>：这是“模型能力改变交互”的一个具体产品：电脑操作不再是后台跑完再汇报，而是你边看边改。值得记下的产品决定有三条。第一，观察从离散截图变成连续画面。第二，人和 agent 同时能碰鼠标时，<strong>人的输入优先</strong>。第三，少数不可逆动作前面留几秒给人看。你可以对照自己的个人 agent：打断是停掉任务，还是把控制权交回给人，同时保留它已经做到的位置。</li>
+<li><strong>跳到</strong>：产品页 How Skydive works → How we built this → A faster safety stack。附录：<a href="https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive" rel="noopener">Addendum … GPT-6.1 Terra</a> 的 <strong>10. Skydive</strong>，重点看 10.1 和 10.4。附录所在页面本身是 2026-10-26 发布的 GPT-6.1 Terra 系统卡；变更记录写明 <strong>December 14, 2026</strong> 加入 Skydive 附录。</li>
+<li><strong>官方 transcript</strong>：不适用（产品页）。页面提到 livestream，本次没有核到可回看的录像，不列入。</li>
+<li><strong>配套帖</strong>：<a href="https://x.com/gdb/status/2132558714838389209" rel="noopener">Greg Brockman</a>（2026-12-14T19:29:53Z，东京时间 12-15 04:29）；<a href="https://x.com/sama/status/2132570430586376613" rel="noopener">Sam Altman</a>（2026-12-14T20:16:26Z，东京时间 12-15 05:16）。</li>
+</ul>
+<h5 id="paper-2-bringing-chat-and-work-together-in-chatgpt-openai-help-center">2. <a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt" rel="noopener">Bringing Chat and Work together in ChatGPT</a> — OpenAI Help Center</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI 帮助中心说明，未署个人作者。配套一手发言：Tibo Sottiaux（OpenAI，Codex &amp; ChatGPT）写 “This week, Chat and Work are coming together”，并说 GPT-6.3 Astra 因此进入 chat。Greg Brockman 写 “No more work tab! The best UI is no UI.”</li>
+<li><strong>发布日期</strong>：@ChatGPT 发布帖为 2026-12-14T18:03:56Z，即东京时间 <strong>12-15 03:03</strong>。帮助中心页面本次只显示 “Updated: 2 hours ago”，<strong>没有写出日历日期</strong>，所以日期以发布帖为准。</li>
+<li><strong>时长</strong>：说明是问答体，只读交互和用量相关的问答，约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>两个标签去掉了</strong>：Work 的 agent 能力进入主 ChatGPT。你可以在同一段对话里从问一句，走到做网站、做幻灯片，或在网上把事情做完。单独的 Chat 和 Work 标签被移除。Codex 在桌面应用里仍是单独的体验。</li>
+<li><strong>不必先选推理深度</strong>：默认从 Instant 开始。更复杂的任务，ChatGPT 可以自动改用更高推理，也可以先建议、由你决定。例子是：你说 “Cancel my streaming subscription”，它可以用更高推理并打开内置浏览器；你问 “How do I cancel…”，它先讲步骤，并问要不要替你取消。</li>
+<li><strong>可以关掉自动升级</strong>：Settings → General 里关掉 Higher Intelligence 之后，它仍可以建议动作，但由你决定是否开始。帮助中心写明：关掉自动切换<strong>不会</strong>把 Work 标签带回来。</li>
+<li><strong>工具不再绑在某个模式上</strong>：在输入框选择模型名，打开滑杆。推理到 medium 或更高时，任何模型都可以做幻灯片、建网站、在云端创建或编辑文件，并用内置浏览器在网上操作。</li>
+<li><strong>用量合在一起</strong>：Plus、Pro、Business 上，ChatGPT 和 Codex 共用一份用量。Instant 上的文字聊天仍然不限量，也不计入这份用量。如果从 Instant 切到更高推理，或生成了图片，那一步会计入共用额度。</li>
+<li><strong>对你的意义</strong>：这是入口设计，不是模型发布。以前用户要先判断“这是聊天，还是一件要动手的工作”。现在这个判断交给系统：能自动升级，也能先问你。Greg 的 “The best UI is no UI” 是这个选择的产品口径。你可以想：个人 agent 要不要让用户先选模式，还是让系统提议、把最终决定留在用户手里。和昨天 Thariq 说的“开工前把要求问清楚”是同一类问题，只是这里问的是<strong>这次要不要动用更重的能力</strong>。</li>
+<li><strong>跳到</strong>：Overview 里 “How does the new unified experience work?” → “How do I use Work’s tools in a chat?” → Usage 里共用额度那几问。</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+<li><strong>配套帖</strong>：<a href="https://x.com/thsottiaux/status/2132540349994438860" rel="noopener">Tibo Sottiaux</a>（东京时间 12-15 03:16）；<a href="https://x.com/gdb/status/2132598117719851218" rel="noopener">Greg Brockman</a>（东京时间 12-15 07:06）；<a href="https://x.com/ChatGPT/status/2132537083780825269" rel="noopener">@ChatGPT 发布帖</a>。</li>
+</ul>
+<h5 id="paper-3-deepseek-v41-flash-1214-more-autonomy-less-effort-computer-use-harness-v030-rc2">3. <a href="https://api-docs.deepseek.com/news/news261214" rel="noopener">DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort</a> + <a href="https://api-docs.deepseek.com/guides/computer_use/" rel="noopener">Computer Use 指南</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2" rel="noopener">Harness v0.3.0-rc.2</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：DeepSeek 官方 API 文档与 DeepSeek Harness 发布说明。</li>
+<li><strong>发布日期</strong>：模型发布见 @deepseek_ai 帖，2026-12-14T12:28:35Z，即东京时间 <strong>12-14 21:28</strong>。文档页本身没有另标日期。rc.2 发布页为 2026-12-14T08:56:12Z，即东京时间 <strong>12-14 17:56</strong>。</li>
+<li><strong>时长</strong>：三处都短，合计约 <strong>12 分钟</strong>。模型页的榜单段落可以跳过。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>模型侧</strong>：官方写，V4.1-Flash-1214 通过并行工具调用，在输出长度相近的情况下缩短端到端任务时间。电脑操作一段写：在合适的 agent 框架、权限和清楚的指令下，它可以读屏幕、在后台操作电脑，并完成复杂任务。另一段写，它加强了自身训练所需的能力，包括 kernel 开发和框架设计；内部基准 Internal-RSI-Infra-Bench 覆盖分布式并行与通信、RL 基础设施、<strong>agent harness 开发</strong>、容错存储，以及大规模集群的故障诊断。这是模型发布里少见的、点名 harness 的能力项，但页面没有展开 harness 怎么做。</li>
+<li><strong>指南里的产品规则</strong>：DeepSeek-V4.1-Flash-1214 及之后的模型支持 Computer Use。DeepSeek Harness 内置这项能力，<strong>默认关闭</strong>。在插件页的内置插件设置里打开。macOS 还要授予辅助功能和屏幕录制。agent 只能控制你批准的应用。指南建议使用 PTC mode；若任务需要精确时序或快速输入，就关掉动画。为了少打断你，agent 尽量在后台模拟按键和点击。有些应用必须在前台，或需要直接控制鼠标和键盘；这时要在设置里打开“允许请求使用系统鼠标和键盘”，agent 才能在需要时向你申请。</li>
+<li><strong>rc.2</strong>：自动电脑操作可以在插件页的“内置插件配置”中开启；对经 NPM 发布的 Computer Use 辅助程序做了签名；并提供官方 cua-mcp 模板，可用 <code>dsh --profile cua-mcp</code> 启动。这是开关和分发，不是设计长文，所以只作为第 3 条的附注。</li>
+<li><strong>对你的意义</strong>：同一天，OpenAI 把电脑操作做成前台、实时、可看着改的协作；DeepSeek 的指南把默认放在<strong>后台操作、默认关闭、按应用批准</strong>。两者都把权限放在“哪个应用、要不要动你的鼠标”上，但一个强调看着它做，一个强调尽量不抢你的前台。自己做个人 agent 时，可以先决定电脑操作默认是前台可见，还是后台进行，以及什么情况下才允许它占用真实的鼠标和键盘。</li>
+<li><strong>跳到</strong>：模型页的 Computer Use Agent 一节 → 指南的 Enable Computer Use → Usage Tips → rc.2 的新增功能。</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<hr/>
+<h4 id="paper-deepseek-harness">补读 · DeepSeek Harness 设计笔记</h4>
+<h5 id="paper-4-computer-use-provider-registration">4. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-09-12-computer-use-provider-registration.zh.md" rel="noopener">Computer-use provider registration</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。状态 implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-09-12；页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>8 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li>桌面提供方暴露的操作、观测格式和平台设施并不一样。DSH 要防止一个组合里意外启用两个提供方，同时不承诺一套通用操作 API。</li>
+<li>服务 <code>ctx.computerUse</code> 只登记一个提供方名称。第二次注册无论名称如何都会失败。服务里没有提供方对象、共享操作类型、分派方法、Session 锁或运行时选择器。</li>
+<li>笔记明确考虑过统一操作 API，但认为通用的截图、输入和窗口术语需要转换各提供方自己的语义，而当时没有需要这种可移植性的消费者。所以工具由提供方拥有。</li>
+<li>并发 Session 由调用方协调，因为提供方注册不拥有观察、操作和验证这一整段流程。</li>
+<li><strong>对你的意义</strong>：第 3 条里的电脑操作，在 harness 里首先是“同一时间只允许一个提供方”，而不是先抽象出一套点击接口。可以对照 Skydive：那边是产品界面重做；这边是插件边界。</li>
+<li><strong>跳到</strong>：Problem → Decision → Alternatives considered 里的“统一操作 API”</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-5-cua">5. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-09-17-experimental-cua-object-api.zh.md" rel="noopener">独立于执行器管理的原生 CUA 对象</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。状态 implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-09-17；页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>10 分钟</strong>。后半的剪贴板细节可以略读，但失败码值得看。</li>
+<li><strong>为什么</strong>：</li>
+<li>电脑操作程序需要一致的应用和窗口操作。如果这些操作和专用解释器绑在一起，输入处理就会依赖变量持久化、导入和取消这些另一件事。</li>
+<li>共享的 <code>cua</code> 库负责应用与窗口对象、授权和已记录的派发。对象接口不定义持久化指令或求值器，执行器留在包外。</li>
+<li>应用句柄绑定进程身份和内核启动时间。进程或辅助进程被替换后，旧句柄不会重新有效。</li>
+<li>剪贴板粘贴和 Unicode 按键分开，因为 Return 和 Tab 可能触发动作，而不是插入内容。粘贴后如果在时限内没有读到数据，返回 <code>PASTE_NOT_CONSUMED</code>。笔记写明：这只说明这段时间里没有读取，不证明应用以后不会处理已排队的粘贴。调用方必须检查目标，<strong>不能自动重试</strong>。</li>
+<li><strong>对你的意义</strong>：电脑操作里，一次“成功发出的命令”不等于应用已经做成。和第 1 条的实时画面对照：画面能让人看见，但 harness 仍要规定失败之后能不能重试。粘贴这种动作，重试可能把内容贴到错误的地方。</li>
+<li><strong>跳到</strong>：问题 → 决策中关于句柄和应用快照的段落 → 剪贴板与 <code>PASTE_NOT_CONSUMED</code></li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-6-seam-waterfall">6. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-07-06-approval-seam.zh.md" rel="noopener">审批 seam——基于 waterfall 应答者的一次性权限决策</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。状态 implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-07-06；页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>16 分钟</strong>。部署配置一段可以略读。</li>
+<li><strong>为什么</strong>：</li>
+<li>两个调用方需要同一个封闭决定：“这个具体操作可以继续吗？”一个是工具执行前的 ask，另一个是沙箱被拒绝后的一次性升级重试。</li>
+<li>机制和策略分开。<code>ctx.approval</code> 定义词汇；谁来回答、这个会话要不要问，由拥有通道的插件决定。</li>
+<li>没有组合应答者时，每次 ask 都解析为 unavailable，发起的工具调用被拒绝。故障时默认拒绝。</li>
+<li><code>allowed-once</code> 只允许这一次调用继续。授权不会在这次调用结束后继续存在。拒绝、关闭和通道缺失是三种不同原因，模型可以区分。</li>
+<li><strong>对你的意义</strong>：第 1 条里，发送消息或永久删除前会停几秒请你看。第 3 条里，电脑操作按应用批准。这篇讲的是批准在 harness 里的形状：<strong>一次批准只覆盖这一次调用，而且没人能回答时就不能算同意</strong>。昨天的提问笔记区分过“提问是收集信息，权限是授权”；这篇是授权这一侧。</li>
+<li><strong>跳到</strong>：问题 → 决策 → “部署如何使用它”里默认拒绝的说明</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-7-llm">7. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-06-11-event-sourced-sessions.zh.md" rel="noopener">事件溯源的会话与派生消息历史</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-07-05-reconstructable-requests.zh.md" rel="noopener">每个 LLM 请求都可从会话日志重建</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）</li>
+<li><strong>发布日期</strong>：文件名日期 2026-06-11 / 2026-07-05；页面未另标发布日。</li>
+<li><strong>时长</strong>：第一篇很短，两篇合计约 <strong>16 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>日志是唯一真源</strong>：Session 是一份仅追加的类型化事件日志。给模型的消息历史从日志派生。回放或 fork，就是用已有日志初始化一个新会话。考虑过“可变消息数组 + 事件只作通知”，但那样状态和日志可能分歧。</li>
+<li><strong>模型可见的内容必须能重建</strong>：第二篇的原则是，凡到达模型请求的内容，都必须能从会话日志及其引用的对象重建。前缀缓存稳定是推论，不是标题：仅追加的日志，在 header 不变时，自然得到上一次请求的追加扩展。</li>
+<li><strong>对照 Manus</strong>：笔记把 MiniCode 那种“只追加、不重建”的有状态客户端当作参考形态，但坚持事件日志仍是真源，避免日志之外再有一份运行时真相。</li>
+<li><strong>对你的意义</strong>：你已经读过 Manus 的 context engineering。这两篇是 DeepSeek 对同一件事的写法：稳定前缀不是靠小心维护一份对话副本，而是让请求成为日志的函数。自己写最小 loop 时，可以检查：换一个插件之后，还能不能从日志逐字节重建模型当时看到的请求。</li>
+<li><strong>跳到</strong>：第一篇的决策 → 第二篇的“原则” → “曾考虑的替代方案”里“客户端作为真源”</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-8-ptc-mode-typescript">8. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-07-10-parallel-tool-call-execution.zh.md" rel="noopener">按单次调用安全性并行执行工具调用</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-06-15-ptc.zh.md" rel="noopener">PTC mode——模型针对工具注册表编写 TypeScript</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）</li>
+<li><strong>发布日期</strong>：文件名日期 2026-07-10 / 2026-06-15；页面未另标发布日。</li>
+<li><strong>时长</strong>：合计约 <strong>25 分钟</strong>。PTC 较长，先读问题和三项决策。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>并行</strong>：一条 assistant 消息可以同时请求多个工具。并发属于宿主调度，不是写给模型看的工具元数据。工具可以提供 <code>isConcurrencySafe(args)</code>。只有显式返回 true 才并行；缺失、参数无效、抛错或其他返回值，都按独占执行。连续的并行调用组成一组；每个独占调用是一道顺序屏障。无论完成顺序如何，模型看到的结果仍按原始调用顺序排列。</li>
+<li><strong>PTC</strong>：原生方式下，每个中间工具结果都会在下一次请求时回到上下文。多步操作因此又贵又串行。PTC 让模型针对工具生成的 API 写一段 TypeScript，在沙箱里执行，只把程序打印或返回的内容交回模型。注册表在 <code>native</code> 和 <code>ptc</code> 两种呈现之间选择。失败的程序不会隐式重放，因为先前的效果可能已经提交。</li>
+<li><strong>和第 3 条的关系</strong>：今天的模型发布把“并行工具调用”写成缩短端到端时间的原因。这两篇是 harness 怎样允许并行、以及怎样让模型用一段程序组合多次调用。</li>
+<li><strong>对你的意义</strong>：第 3 条的电脑操作指南建议使用 PTC mode。读完这两篇，你能分清三件事：模型一次提出多个调用、宿主决定哪些能重叠、以及模型用代码组合工具而不是一步一次往返。</li>
+<li><strong>跳到</strong>：并行篇的决策 → 调度与顺序里的例子；PTC 篇的问题 → 三项决策</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<h5 id="paper-9-pty">9. <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-07-16-persistent-pty-sessions.zh.md" rel="noopener">持久化 PTY 会话</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）</li>
+<li><strong>发布日期</strong>：文件名日期 2026-07-16；页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>15 分钟</strong>。生命周期清理的细节可以略读。</li>
+<li><strong>为什么</strong>：</li>
+<li>每次前台 <code>bash</code> 都会启动一个新 shell，于是工作目录、导出变量、虚拟环境、交互式子进程都随这次调用结束。调试器、REPL、行式编辑器这类状态在终端里、不在文件里的工作，因此做不了。</li>
+<li>可选的终端能力提供由 agent 拥有、可延续的行式 PTY 会话。它和现有命令、文件工具并存，不修改 agent loop。全屏终端应用、按键序列、进程丢失后的恢复，当时明确推迟。</li>
+<li>每个会话由发起工具调用的那个 Agent 拥有。别人的 list、read、signal、kill 会被拒绝。</li>
+<li>沙箱在启动 shell 之前施加。只要这个 owner 还有打开的 PTY，会改变生效沙箱模式的写入会被拒绝，避免出现权限更宽的终端。</li>
+<li><strong>对你的意义</strong>：电脑操作之外，agent 还有一种“持续占用一个环境”的方式：一个不会在两次调用之间被清掉的终端。和第 7 条一起看：会话日志负责可重建，PTY 负责那些不能只靠文件保存的中间状态。</li>
+<li><strong>跳到</strong>：问题 → 决策 → agent 所有权与身份 → 安全与进程边界</li>
+<li><strong>官方 transcript</strong>：不适用</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读 · 播客</h4>
+<h5 id="paper-10-why-dwarkesh-is-wrong-about-computer-use-how-openai-shipped-its-jev-competitor-in-1-week">10. <a href="https://latent.space/p/devday-2026/" rel="noopener">Why Dwarkesh is Wrong about Computer Use + How OpenAI shipped its Jev competitor in 1 Week</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=z9OkBD2-MDU" rel="noopener">YouTube</a>。视频标题是 “OpenAI’s New Agent Stack: Computer Use, Decisions API, UltraFast, Dots—Ari Weinstein &amp; Nikunj Handa”。</li>
+<li><strong>谁</strong>：Ari Weinstein — <strong>OpenAI</strong>，页面写 Product &amp; Engineering, Computer Use；介绍里写他是 Sky 的联合创始人。Nikunj Handa — <strong>OpenAI</strong>，页面写 Product, API。</li>
+<li><strong>发布日期</strong>：2026-09-30（页面 Sep 30；<code>datePublished</code> 2026-09-30T15:23:40-07:00，即东京时间 2026-10-01 07:23）</li>
+<li><strong>时长</strong>：页面标 <strong>39 min</strong>。</li>
+<li><strong>官方 transcript</strong>：<strong>有</strong>。页面有 Read transcript 和 Captions (VTT)。</li>
+<li><strong>中文导读（页面章节）</strong>：</li>
+<li>00:00:00 OpenAI DevDay: Dots, GPT-6.1, Agents API, and Decisions API</li>
+<li>00:02:52 Dots and Personal Cloud Computers</li>
+<li>00:04:59 Why Computer Use Is “180 Degrees Different”</li>
+<li>00:06:04 From Sky to Self-Debugging Computer Use Agents</li>
+<li>00:09:24 How Computer Use Sees and Operates Software</li>
+<li>00:12:09 From Faster Than Humans to Superhuman Computer Use</li>
+<li>00:16:03 Agents API: Trust, Permissions, and Safety</li>
+<li>00:17:31 Computer Use for Coding, Testing, and QA</li>
+<li>00:19:14 之后进入 API、Decisions API、缓存和压缩，时间紧可以只听和电脑操作、权限有关的前半</li>
+<li><strong>为什么</strong>：这是 Skydive 之前约两个半月，OpenAI 电脑操作负责人自己讲的判断。页面列出的讨论点包括：电脑操作为什么和几个月前“180 度不同”；agent 怎样调试并从失败中恢复；截图、无障碍树、DOM、Playwright 和生成的代码怎样一起改变速度；以及从快过普通人，到“literally superhuman”。后半讲异步工具调用、中途引导，以及什么该放进 Agents API、什么该留在开发者自己的 harness 里。</li>
+<li><strong>对你的意义</strong>：第 1 条是产品发布。这一集补的是同一团队在发布前怎么描述电脑操作的变化。听的时候对照今天的 Skydive：当时说的速度和恢复，后来有没有变成“连续画面 + 人可以随时接管”。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=z9OkBD2-MDU&amp;t=299s" rel="noopener">00:04:59</a> → <a href="https://www.youtube.com/watch?v=z9OkBD2-MDU&amp;t=564s" rel="noopener">00:09:24</a> → <a href="https://www.youtube.com/watch?v=z9OkBD2-MDU&amp;t=729s" rel="noopener">00:12:09</a> → <a href="https://www.youtube.com/watch?v=z9OkBD2-MDU&amp;t=963s" rel="noopener">00:16:03</a></li>
+<li><strong>官方 transcript</strong>：有</li>
+</ul>
+<h5 id="paper-11-claude-code-anthropics-agent-in-your-terminal">11. <a href="https://latent.space/p/claude-code/" rel="noopener">Claude Code: Anthropic's Agent in Your Terminal</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=zDmW5hJPsvQ" rel="noopener">YouTube</a>。视频标题是 “Claude Code: Anthropic's CLI Agent”。</li>
+<li><strong>谁</strong>：Cat Wu、Boris Cherny — 录制时为 <strong>Anthropic</strong> Claude Code 团队。页面写 “Cat Wu and Boris Cherny from the Claude Code team”。</li>
+<li><strong>发布日期</strong>：2025-05-07（页面 May 7, 2025；<code>datePublished</code> 2025-05-07T15:08:00-07:00）</li>
+<li><strong>时长</strong>：页面标 <strong>72 min</strong>。这是 2025 年 5 月的访谈，产品后来变了很多，适合看他们当时怎样决定什么该放进终端 agent，不要把具体功能当成现状。</li>
+<li><strong>官方 transcript</strong>：<strong>有</strong>。页面有 Transcript。</li>
+<li><strong>中文导读（页面章节）</strong>：</li>
+<li>00:01:59 Origins of Claude Code</li>
+<li>00:04:32 Anthropic’s Product Philosophy</li>
+<li>00:07:38 What should go into Claude Code?</li>
+<li>00:09:26 Claude.md and Memory Simplification</li>
+<li>00:11:23 Parallel Workflows and Unix Utility Philosophy</li>
+<li>00:16:28 Claude Code writes 80% of Claude Code</li>
+<li>00:21:08 Terminal UX and Technical Stack</li>
+<li>00:28:33 Non-Interactive Mode and Automation</li>
+<li>00:41:59 Memory and the Future of Context</li>
+<li>00:50:10 Sandboxing, Branching, and Agent Planning</li>
+<li>01:01:43 Future roadmap</li>
+<li><strong>为什么</strong>：这是目标团队里较早、仍然一手的产品讨论：什么该进入 Claude Code，终端这种界面为什么成立，并行工作流，以及沙箱、分支和计划。和今天的两条新材料对照：一边是把聊天和工作合成一个入口，一边是早期把 agent 放进终端。</li>
+<li><strong>对你的意义</strong>：你要形成对 harness 和产品交互的判断，需要知道这些团队一开始把哪些东西留在产品里、哪些不做。听的时候记两列：当时认为重要的，和后来公开材料里被拿掉或改掉的。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=zDmW5hJPsvQ&amp;t=458s" rel="noopener">00:07:38</a> → <a href="https://www.youtube.com/watch?v=zDmW5hJPsvQ&amp;t=683s" rel="noopener">00:11:23</a> → <a href="https://www.youtube.com/watch?v=zDmW5hJPsvQ&amp;t=1268s" rel="noopener">00:21:08</a> → <a href="https://www.youtube.com/watch?v=zDmW5hJPsvQ&amp;t=3010s" rel="noopener">00:50:10</a></li>
+<li><strong>官方 transcript</strong>：有</li>
+</ul>
+<h5 id="paper-12-a-full-software-engineering-teammate-openai-product-lead-on-getting-the-most-out-of-codex-alexander-embiricos">12. <a href="https://www.lennysnewsletter.com/p/a-full-software-engineering-teammate" rel="noopener">“A full software engineering teammate”: OpenAI product lead on getting the most out of Codex — Alexander Embiricos</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Alexander Embiricos — <strong>OpenAI</strong>，Codex 产品负责人。主持 Claire Vo，节目是 How I AI。这和 12-11 发过的 Lenny 那集 “Why humans are AI's biggest bottleneck” 不是同一集。</li>
+<li><strong>发布日期</strong>：2026-01-12（页面 Jan 12, 2026）</li>
+<li><strong>时长</strong>：页面章节最后一条是 49:09，按约 <strong>49 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口。是否免费可读全文，本次 <strong>未确认</strong>。以视频和双语字幕为准。</li>
+<li><strong>中文导读（页面章节）</strong>：</li>
+<li>00:00 Introduction to Alex and Codex</li>
+<li>04:54 Using Codex for parallel tasks</li>
+<li>07:34 Understanding Git worktrees</li>
+<li>12:16 How OpenAI built the Sora Android app with Codex</li>
+<li>15:37 Using PLANS.md for problem solving</li>
+<li>22:22 Deciding between what needs a plan and what doesn’t</li>
+<li>28:08 Implementing automated code review with GitHub</li>
+<li>36:38 Recap and the Codex harness</li>
+<li>43:49 Atlas and personalized AI interactions</li>
+<li><strong>为什么</strong>：这集偏用法，但有两段和你最近的主线接得上。一段是 PLANS.md，以及什么任务需要先写计划、什么不需要。另一段章节名就是 Codex harness。并行任务用 Git worktree 隔开，也可以和昨天 Thariq 区分的“拆开几条独立工作线”对照。</li>
+<li><strong>对你的意义</strong>：昨天的新帖讲复杂新项目先写 spec、让模型采访你。这集补一个更早的做法：把计划写成文件。可以比较计划文件、采访和可交互 mockup，各自适合什么任务。</li>
+<li><strong>跳到</strong>：15:37 → 22:22 → 36:38</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript；免费全文 <strong>未确认</strong></li>
+</ul>
+<hr/>
+<h4 id="paper-4050">今天的上手（另计，约 40–50 分钟）</h4>
+<p><strong>给自己的个人 agent 写一张电脑操作规则，只写交互，不接真实桌面。</strong></p>
+<ol>
+<li>列出四类动作：只读屏幕、在后台点击或输入、占用你正在用的鼠标和键盘、发送消息或永久删除。</li>
+<li>每一类写三件事：默认允不允许；要不要先问你；你中途动鼠标或按停止时，它是结束任务，还是暂停并把控制权交回给你。</li>
+<li>对照今天的材料各写一句：Skydive 把人的输入放在 agent 前面；DeepSeek 指南默认后台、默认关闭、按应用批准；审批笔记规定一次批准只覆盖这一次调用，没人回答就不算同意。</li>
+<li>最后写你自己的选择：个人 agent 的电脑操作，默认应该让你看着，还是尽量不打扰你。</li>
+</ol>
+<p>带走的是一张能拿去实现的表，不是一段演示。</p>
+<hr/>
+<h4 id="paper-_3">查过但未纳入</h4>
+<ul>
+<li><strong>OpenAI · Preserving human understanding in the age of superintelligence</strong>（2026-12-14，Kai Chen）：新，但是对齐与人的主体性论述，不是 harness / 产品交互。</li>
+<li><strong>OpenAI · MIXI、CodeRabbit 的 Codex 客户案例</strong>（2026-12-14）：使用故事，设计细节少。</li>
+<li><strong>OpenAI · NORAD Tracks Santa</strong>（2026-12-14）：活动稿，不收。</li>
+<li><strong>Claude · Home Screen widgets beta</strong>（@claudeai，东京时间 12-15 02:52）：产品发布帖，没有 harness 设计说明。</li>
+<li><strong>claude.dev 博客</strong>：列表最新仍是已发过的 12-08 条目。</li>
+<li><strong>Anthropic Engineering</strong>：列表最新仍是已发过的 11-25。</li>
+<li><strong>Manus</strong>：博客列表最新仍是 12-08 的客户故事，以及更早的条目；没有 12-14 之后的新设计长文。</li>
+<li><strong>Latent Space</strong>：最新仍是 12-12 的 AINews，不是目标团队的一手访谈。</li>
+<li><strong>Lenny's</strong>：12-14 的 How I AI 回顾包含已在 12-12 排除过的 GPT-6.3 Astra 上手评测，作者不是目标团队的一手材料。</li>
+<li><strong>DeepSeek Harness rc.2</strong>：内容短，已并入第 3 条，不单列。</li>
+<li><strong>Thariq 直播</strong>：昨天已说明没有核到可回看的录像，今天仍不列入。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-15（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub / X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
