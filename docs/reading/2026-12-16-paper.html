@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-16</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-16-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-16</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-16">每日 AI 阅读清单 · 2026-12-16</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>agent 团队放大之后，多出来的 agent 到底买到了什么，以及协调、审批和状态由谁负责</strong>。</p>
+<p>对照已发清单，<strong>不重复</strong>。<strong>新</strong> = 上一份清单（东京时间 12-15 上午）发出之后才公开的材料。<strong>补读</strong> = 之前没发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS 或帖子时间为准。拿不准标 <strong>未确认</strong>。</p>
+<p>按你 12-14 的要求，这份只作为内部记录；给你的是聊天里可以直接打开的链接。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 5.0 小时（约 299 分钟）</strong>
+其中 <strong>新 ≈ 45 分钟</strong>（1 条），<strong>补读 ≈ 4.2 小时</strong>（10 条）。昨天之后，最值得读的新材料是 Anthropic Institute 的《Evidence from scaling agents at Anthropic》：它直接对着你关心的多 agent 扩展问题，给出了团队规模、速度和协调成本的内部数据。其余用之前没发过的材料补足：Anthropic 的模型路由（和昨天 OpenAI 合并 Chat / Work 是同一类入口问题）、Claude Code auto mode 的审批分类器、Anthropic 多 agent 研究系统的工程复盘、DeepSeek Harness 里关于会话状态归属、定时消息来源和无人值守审批的设计笔记、Manus 定时任务 2.0，以及三集一手播客。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener">Anthropic Institute · Evidence from scaling agents at Anthropic</a></td>
+<td><strong>新</strong></td>
+<td>45 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://claude.com/resources/articles/auto-model-router" rel="noopener">Claude · Introducing a model router for Claude Enterprise</a></td>
+<td>补读</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://www.anthropic.com/engineering/claude-code-auto-mode" rel="noopener">Anthropic Engineering · How we built Claude Code auto mode</a></td>
+<td>补读</td>
+<td>22 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://www.anthropic.com/engineering/multi-agent-research-system" rel="noopener">Anthropic Engineering · How we built our multi-agent research system</a></td>
+<td>补读</td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-01-session-data-service.zh.md" rel="noopener">DeepSeek Harness Agent Note · 会话数据是一项服务 + Session 状态归属</a></td>
+<td>补读</td>
+<td>28 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-09-24-scheduled-message-framing.zh.md" rel="noopener">DeepSeek Harness Agent Note · 定时消息的来源措辞 + Headless 调用者对 Auto review 的授权</a></td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://manus.im/blog/manus-schedules" rel="noopener">Manus · Introducing Scheduled Tasks 2.0</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://www.lennysnewsletter.com/p/html-is-the-new-markdown-how-anthropic" rel="noopener">How I AI · HTML is the new Markdown（Thariq Shihipar，录制时在 Anthropic Claude Code，现 OpenAI）</a></td>
+<td>补读</td>
+<td>36 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://www.lennysnewsletter.com/p/how-the-engineer-behind-claude-cowork" rel="noopener">How I AI · How the engineer behind Claude Cowork actually uses Claude（Felix Rieseberg，Anthropic）</a></td>
+<td>补读</td>
+<td>59 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://www.lennysnewsletter.com/p/how-openai-uses-chatgpt-sites-live" rel="noopener">How I AI · How OpenAI uses ChatGPT Sites（Kath Korevec，OpenAI Codex 产品）</a></td>
+<td>补读</td>
+<td>36 min</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/simplification/2026-10-05-native-or-ptc-presentation.zh.md" rel="noopener">DeepSeek Harness Agent Note · 每个 agent 使用一种工具调用形式</a></td>
+<td>补读</td>
+<td>4 min</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：用同一个任务比较 1 个 agent 和 3 个 agent，记下时间、重复劳动和协调开销</td>
+<td>上手</td>
+<td>另计 45–60 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–11 合计 295 分钟，约 <strong>4.9 小时</strong>；加上前后对照昨天的合并入口，按 <strong>约 5.0 小时</strong> 安排。上手另计。
+桌前读 1–7 和 11。播客按你的习惯：<strong>先看下面每集的中文导读，再看视频版</strong>，不要当背景音。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-evidence-from-scaling-agents-at-anthropic-anthropic-institute">1. <a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener">Evidence from scaling agents at Anthropic</a> — Anthropic Institute</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Anthropic Institute。页面署名作者 Zhengdong Wang，研究方向来自 Marina Favaro 和 Jack Clark。Anthropic 官方账号在 X 上发布：<a href="https://x.com/AnthropicAI/status/2132907661876142081" rel="noopener">How teams of agents are changing the nature of research at Anthropic</a>。</li>
+<li><strong>发布日期</strong>：2026-12-15（页面 Published Dec 15, 2026）。官方帖时间 2026-12-15T18:36:28Z，即东京时间 <strong>12-16 03:36</strong>。</li>
+<li><strong>时长</strong>：正文约 6,100 词，含图表，约 <strong>45 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：不适用（报告）。</li>
+<li><strong>为什么</strong>：</li>
+<li><strong>规模</strong>：到 2026 年 10 月，Anthropic 最常用的内部 agent 平台上，任一时刻约有 <strong>43,000</strong> 个 agent 在运行，同期员工约 <strong>5,300</strong> 人。研究团队里，员工一天同时使用的 agent 峰值，中位数从 3 月的约 3 个升到 10 月的约 10 个；前 10% 的峰值至少 50 个。</li>
+<li><strong>团队变大</strong>：在同一项目、同一时间工作的 agent 算一个团队。团队规模 ≥10 的 agent 占比，从 3 月的 1% 升到 10 月的 72%。官方帖另写，38% 的 agent 在 100 个以上的团队里。</li>
+<li><strong>沟通</strong>：3 月，公开频道消息的 97% 由人或发给人；10 月，超过 99% 由 agent 发出或发给 agent。人通常只对一个负责协调团队的 agent 说话。agent 之间的消息放在单独的工作会话里，所以人与人之间的公开消息数量基本没变。</li>
+<li><strong>工作变难</strong>：按 Claude 估计“这件事要一个人做多久”，需要一个人一周以上的工作，从 3 月约占 agent 输出 token 的 4%，升到 10 月的约 70%。在有人参与且成功的会话里，开放式任务从 5% 升到 41%。</li>
+<li><strong>多出来的 agent 买到的是时间</strong>：他们定义了 team scaling factor。0 表示加 agent 没用；1 表示 agent 翻倍、同样的工作快一倍。训练单步加速的测试里，20 个 agent 比 5 个快约一倍，对应约 0.5。14 个内部测试里，这个系数从 0.38 到 0.91 不等，取决于任务能不能拆成相对独立的部分。</li>
+<li><strong>给够时间，小团队能追上</strong>：在总 agent 时长相同的比较里，100 个 agent 的团队达到最终分数的 50%，比 10 个 agent 的团队快约 4 倍；达到 95% 则快约 10 倍。到 95% 时，它多用的输出 token 只有约 1.14 倍。他们的解释是任务开头有一段准备期：读题、分工、铺垫，这段时间加人也快不了多少。准备期过后，大团队才能并行。</li>
+<li><strong>协调会自己长出来</strong>：一个做数学证明的 agent 团队，自己建了一个“缺失引理”的共享队列，agent 把需要的东西放进去，别人来领，避免重复。另一个反例：一个 agent 团队给每条简单命令都配了脚本、版本号、计划备忘、试运行和后续报告，一天之内向另一个 agent 请求许可 <strong>61,435</strong> 次，还加了 11 个 agent 处理这些手续。报告明确说，消息量和新代码量几乎肯定高估了 agent 的实际产出。</li>
+<li><strong>物理世界有上限</strong>：操作显微镜时，16 个 agent 用 10 分钟完成了 4 个 agent 用 24 分钟的观察量。但只有一台显微镜时，从 8 个加到 32 个只多了约 20% 的观察；两台显微镜时，16 个 agent 的观察量比一台时多三分之二。瓶颈在设备，不在 agent 数量。</li>
+<li><strong>监督</strong>：2026 年 5 月，一名工程师要读完自己的 agent 一周写出的东西，需要 10 个工作周以上。10 月，约三分之一的 agent 输出 token 用于自检和互检，约三分之二的 agent 会话里 agent 纠正过自己。分歧里，事实问题多靠证据解决，做法问题多靠推理解决。报告也写到，很多 agent 一起工作时会过度谨慎，把指令用到超出本意的范围。</li>
+<li><strong>对你的意义</strong>：这是目前最直接的一份内部证据，回答“大量 agent 会不会绕开人的团队所面对的协调成本”。它的答案是有条件的：并行主要缩短<strong>到达结果的时间</strong>，不是同等算力下做得更好；收益取决于任务能否拆开、准备期长短，以及共享资源（数据库、显微镜）是否成为瓶颈。报告把 agent 相对人的优势写成：启动和停止几乎没有成本，同一模型的 agent 能力相同，可以互相接手而不用重新培训。这和 Brooks 定律里“加人要培训、沟通路径变多”正好对照。值得记下的反例是那 61,435 次许可请求：协调规则本身可以变成新的开销。</li>
+<li><strong>跳到</strong>：Agents at work at Anthropic → Agents are working alongside people（含过度流程化的反例）→ How agent teams scale in controlled settings of AI R&amp;D and science（team scaling factor、图 10 和 11）→ Agent teams in sciences beyond AI（显微镜）→ Preparing for many more agent teams。</li>
+<li><strong>配套</strong>：12-10 发过的 <a href="https://www.anthropic.com/research/multi-agent-governance" rel="noopener">The political economy of multi-agent governance</a> 可以在读完后回看，不必重读全文。</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读</h4>
+<h5 id="paper-2-introducing-a-model-router-for-claude-enterprise-claudeanthropic">2. <a href="https://claude.com/resources/articles/auto-model-router" rel="noopener">Introducing a model router for Claude Enterprise</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读（发布于 2026-12-14，此前清单没有收录）</li>
+<li><strong>谁</strong>：Claude 官方文章，未署个人作者。</li>
+<li><strong>发布日期</strong>：2026-12-14（页面 datePublished 2026-12-14）。</li>
+<li><strong>时长</strong>：约 <strong>10 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li>面向把 chat 和 Cowork 合在一起的 unified Claude。管理员打开后，模型选择器默认变成 <strong>Auto</strong>。</li>
+<li>Auto 读每段新对话的<strong>第一条消息</strong>，选择 Haiku 5.5、Sonnet 5.5 或 Opus 5.5，以及 effort level。短而简单的任务给 Haiku；日常写作为主的给 Sonnet；多步骤或高风险的分析、策略给 Opus。</li>
+<li>如果开头只是打招呼或泛泛的问题，通常先用 Sonnet 5.5，等到出现具体任务再匹配。</li>
+<li>一旦选定，这段对话<strong>一般不再换模型</strong>，为的是保住 prompt cache。文章写，缓存命中时，复用前文的成本大约是标准输入价格的 5–10%；每个模型有自己的缓存，中途换模型就要按更高成本重算整段对话。</li>
+<li>用户仍可改选其他可用模型。Anthropic 自己的测试里，Auto 总体上大致不改变成本，但原来默认用小模型的组织往往会略贵一点。</li>
+<li><strong>对你的意义</strong>：和昨天 OpenAI 把 Chat 与 Work 合成一个入口是同一类产品决定：用户不再先选“这是简单聊天还是重活”。差别在时机和约束。OpenAI 的说明是默认从 Instant 开始，复杂任务可以自动提高推理，也可以先建议、由你决定。Claude 这边是看第一条消息选一次，然后为了缓存尽量不换。可以对照：自动选择发生在对话开始时，还是任务变复杂时；选错了谁来改。</li>
+<li><strong>跳到</strong>：Matching the model to the task → Managing cost。</li>
+</ul>
+<h5 id="paper-3-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions-anthropic-engineering">3. <a href="https://www.anthropic.com/engineering/claude-code-auto-mode" rel="noopener">How we built Claude Code auto mode: a safer way to skip permissions</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Anthropic Engineering，页面未署个人作者。</li>
+<li><strong>发布日期</strong>：2026-03-25（页面 Published Mar 25, 2026）。</li>
+<li><strong>时长</strong>：约 3,600 词，约 <strong>22 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li>问题是审批疲劳：默认每次运行命令或改文件都要人批准，久了人不再细看。文章写，实际使用中用户会批准 <strong>93%</strong> 的请求。另一端是 <code>--dangerously-skip-permissions</code>，省事但没有防护。</li>
+<li>Auto mode 把批准交给基于模型的分类器，目标是拦住不符合用户意图的危险动作，其余不弹窗。</li>
+<li>两层防御：输入侧有服务端的 prompt injection 探测，检查工具输出；动作侧由分类器判断将要执行的操作。</li>
+<li>分类器<strong>看不到</strong>助手自己的解释，也看不到工具结果。原因是 agent 可能说服分类器，例如“用户之前已经默许”。它只看用户消息和将要执行的调用。代价是来源信息变少：如果用户从没提过某个对象，分类器分不清它是查出来的还是编出来的。</li>
+<li>分类分两阶段。第一阶段被要求偏向拦截，只给是否拦截，不写理由；第二阶段再仔细判断。拒绝之后不是直接停掉，而是 deny-and-continue，让 agent 换一种做法。</li>
+<li><strong>对你的意义</strong>：这是 harness 里“谁来批准”的具体设计：审批从人移到一个<strong>故意看不到 agent 自我辩护</strong>的检查者。可以和 12-11 发过的 DeepSeek Auto review 笔记对照，看两家分别让审查者看到什么、拒绝之后是停还是继续。</li>
+<li><strong>跳到</strong>：How it works → Design decisions（Why we strip assistant text and tool results → Two-stage classification → Deny-and-continue）。</li>
+</ul>
+<h5 id="paper-4-how-we-built-our-multi-agent-research-system-anthropic-engineering">4. <a href="https://www.anthropic.com/engineering/multi-agent-research-system" rel="noopener">How we built our multi-agent research system</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Anthropic Engineering。</li>
+<li><strong>发布日期</strong>：2025-06-13（页面 Published Jun 13, 2025）。</li>
+<li><strong>时长</strong>：约 3,800 词，约 <strong>25 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li>Research 功能用 orchestrator-worker：主 agent 分析问题、制定策略，再派出多个子 agent 并行搜索，子 agent 把结果交回主 agent 汇总。</li>
+<li>早期失败很具体：简单问题派出 50 个子 agent；为不存在的来源一直搜网页；子 agent 之间用过多的更新互相干扰。</li>
+<li>他们的主要改进手段是提示词，前提是先看懂 agent 实际在做什么：用同一套提示词和工具做模拟，逐步回放。</li>
+<li>生产上，agent 有状态，错误会累积。失败后不能从头重来，所以做了从出错处恢复；也会把工具失败告诉模型，让它自己调整。</li>
+<li><strong>对你的意义</strong>：这是今天第 1 条的前史。2025 年的问题是“一个主 agent 怎么派出并收回多个子 agent”；2026 年 12 月的报告已经在量上百个 agent 的团队。读的时候记下：哪些协调问题靠提示词解决，哪些后来变成了共享队列、权限和监督机制。</li>
+<li><strong>跳到</strong>：Architecture overview for Research → Prompt engineering and evaluations for research agents → Production reliability and engineering challenges。</li>
+</ul>
+<h5 id="paper-5-deepseek-harness-agent-note-session-sessiondata-event-log-state-mapprojection">5. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-01-session-data-service.zh.md" rel="noopener">会话数据是一项服务，请求态是在它之上定义的状态</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-07-session-state-ownership.zh.md" rel="noopener">Session 状态归属：SessionData 持有 Event Log 与 State Map，Projection 只产出视图</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-12-01 与 2026-12-07；页面未另标发布日。</li>
+<li><strong>时长</strong>：两篇合计约 <strong>28 分钟</strong>。先读 12-01，再读 12-07。</li>
+<li><strong>为什么</strong>：</li>
+<li>12-01：一个 Session 的数据被拆成独立服务。以前同一个类同时拥有持久日志、折叠消息，并维护请求状态的两份手写缓存。拆开之后，数据对象可以在任何 Session 被构造之前就存在，存储也可以替换。</li>
+<li>12-07：从日志派生的状态，当时仍在三个互不知情的地方计算和保存。投影注册表同时负责状态、视图和检查点持久化，存储层反过来依赖计算层。</li>
+<li>决定是：<strong>SessionData 持有事件日志和状态表</strong>；投影只把状态映射成视图并推送；缓存只负责存储和何时写出。</li>
+<li><strong>对你的意义</strong>：这是 harness 内部的归属问题，接在 12-15 发过的“事件溯源的会话”和“每个请求都可从日志重建”后面。界面上看到的待办、目标、会话列表，都是从日志派生出来的状态。谁拥有这份状态，决定了刷新、多标签页和恢复时会不会各算各的。</li>
+<li><strong>跳到</strong>：12-01 的“决定”和“会话数据对象”；12-07 的 Problem 末段和 Decision 里的分层表。</li>
+</ul>
+<h5 id="paper-6-deepseek-harness-agent-note-headless-auto-review">6. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-09-24-scheduled-message-framing.zh.md" rel="noopener">投递的提醒以「用户安排的定时消息」为固定文本</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-10-18-headless-auto-review.zh.md" rel="noopener">Headless 调用者对 Auto review 的授权</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-09-24 与 2026-10-18；页面未另标发布日。</li>
+<li><strong>时长</strong>：合计约 <strong>18 分钟</strong>。</li>
+<li><strong>为什么</strong>：</li>
+<li>定时消息：到期提醒以 user 角色进入会话。旧措辞要求模型把内容当作不可信的提醒，却没说明它从哪来。新措辞改成固定一行 “This is a scheduled message from the user”。</li>
+<li>笔记写明了代价：模型自己也可以通过 <code>schedule_create</code> 写入提示词，提示词里可能带着它从网页或文件读到的文字。所以“来自用户”这一行并不能证明文字是用户键入的。他们接受这个残留风险，并写下再引入限制的条件：一旦出现借模型写入提示词完成注入的实例，就恢复一句限定。</li>
+<li>Headless 审批：命令行、SDK 调用进来的任务，也以 user 来源被接纳。审查者把这类文本当作指令，但注入的上下文即使也是 user 角色，只要声明了自己的来源，就不获得指令权威。无人值守时可以显式选择 Auto，并且不依赖有人在旁边回答审批。</li>
+<li><strong>对你的意义</strong>：两条都在回答同一个 harness 问题：<strong>一条进入会话的消息，凭什么被当成用户的意思</strong>。定时任务、后台唤醒、无人值守运行都会遇到它。可以对照第 3 条：Anthropic 的分类器选择不看工具结果，DeepSeek 这里选择用来源字段区分用户输入和注入内容。</li>
+<li><strong>跳到</strong>：定时消息笔记的 Decision；Headless 笔记的 Decision 前两段。</li>
+</ul>
+<h5 id="paper-7-introducing-scheduled-tasks-20-manus">7. <a href="https://manus.im/blog/manus-schedules" rel="noopener">Introducing Scheduled Tasks 2.0</a> — Manus</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Manus 官方产品博客。</li>
+<li><strong>发布日期</strong>：Monday, May 18。页面没写年份，按页面资源路径中的 2026/05/18，应为 <strong>2026-05-18</strong>。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么</strong>：第一版定时任务解决的是“到点再跑一次”。2.0 把问题改成：定时工作<strong>在哪里运行、带着什么上下文、继续更新哪个产物</strong>。有时要每天更新一个网页应用的数据；有时不要新建任务，而是回到同一段对话，在已有上下文里发下一条消息。</li>
+<li><strong>对你的意义</strong>：个人 agent 的定时能力，不只是时钟。它决定下一次运行是新会话，还是接着上次的上下文。可以和第 6 条 DeepSeek 的定时消息来源放在一起看：一个讲产品上“回到哪里”，一个讲模型看到的“这是谁安排的”。</li>
+<li><strong>跳到</strong>：Scheduled Tasks Works Better With the Right Context → Continue Inside the Same Task → Choose How Each Schedule Runs。</li>
+</ul>
+<h5 id="paper-8-html-is-the-new-markdown-how-anthropic-engineers-are-building-with-claude-code-how-i-ai">8. <a href="https://www.lennysnewsletter.com/p/html-is-the-new-markdown-how-anthropic" rel="noopener">HTML is the new Markdown: How Anthropic engineers are building with Claude Code</a> — How I AI</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Thariq Shihipar。录制时是 Anthropic Claude Code 团队工程师；他后来加入 OpenAI。主持 Claire Vo。</li>
+<li><strong>发布日期</strong>：2026-05-18（页面 May 18, 2026）。</li>
+<li><strong>时长</strong>：约 <strong>36 分钟</strong>（页面播放时长约 2158 秒）。</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=Qrpm7E80wQ0" rel="noopener">YouTube</a></li>
+<li><strong>官方 transcript</strong>：页面有 Transcript，帖子对所有人开放。</li>
+<li><strong>中文导读（页面列出的讨论点，不是逐字稿）</strong>：</li>
+<li>为什么他认为 HTML 取代 Markdown，成为 agent 沟通和做计划时更合适的格式</li>
+<li>用 HTML 头脑风暴，得到的是视觉稿和可交互演示，而不是文字列表</li>
+<li>为修改计划中的某一部分，做一个用完即弃的小界面</li>
+<li>把设计系统做成放在仓库里、跟着项目走的 HTML</li>
+<li>“complexity has to earn its keep”：怎样留在回路里，又不把 Claude 限制死</li>
+<li>他认为大部分 AI 生成的 token 应该花在计划、界面和沟通上，而不是生产代码</li>
+<li><strong>为什么</strong>：这是计划、spec 和人如何审阅 agent 产出的交互问题。和 12-14 发过的“计划审阅是一次决定”可以对照，但那条讲的是审阅动作，这集讲的是计划用什么形式呈现才让人愿意看。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=Qrpm7E80wQ0&amp;t=159s" rel="noopener">02:39 HTML as the new Markdown</a> → <a href="https://www.youtube.com/watch?v=Qrpm7E80wQ0&amp;t=351s" rel="noopener">05:51 How HTML makes specs more engaging</a> → <a href="https://www.youtube.com/watch?v=Qrpm7E80wQ0&amp;t=830s" rel="noopener">13:50 The future of PRDs and tech specs</a> → <a href="https://www.youtube.com/watch?v=Qrpm7E80wQ0&amp;t=1096s" rel="noopener">18:16 Making HTML specs editable</a>。</li>
+</ul>
+<h5 id="paper-9-how-the-engineer-behind-claude-cowork-actually-uses-claude-how-i-ai">9. <a href="https://www.lennysnewsletter.com/p/how-the-engineer-behind-claude-cowork" rel="noopener">How the engineer behind Claude Cowork actually uses Claude</a> — How I AI</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Felix Rieseberg — <strong>Anthropic</strong>，Claude Cowork 与 Claude Code Desktop 的工程负责人。主持 Claire Vo。</li>
+<li><strong>发布日期</strong>：2026-05-25（页面 May 25, 2026）。</li>
+<li><strong>时长</strong>：约 <strong>59 分钟</strong>（页面播放时长约 3565 秒）。</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=-tdNsYi8AXs" rel="noopener">YouTube</a></li>
+<li><strong>官方 transcript</strong>：页面有 Transcript，帖子对所有人开放。</li>
+<li><strong>中文导读（页面列出的讨论点，不是逐字稿）</strong>：</li>
+<li>Claude 里为什么有多个标签</li>
+<li>用 Cowork 把户型图做成可以挪动家具的 3D 漫游</li>
+<li>什么时候用 Opus、什么时候用 Sonnet：他说关键是你能不能把问题界定清楚，而不是技术难不难</li>
+<li>“往上走一层抽象”：不要手工录入 Claude 自己能找到的数据</li>
+<li>live artifacts：接上连接器、会刷新的仪表盘</li>
+<li>怎样让等待不那么难受</li>
+<li>他自己做了一个约 20 美元的硬件按钮，用来批准 Claude 的动作</li>
+<li>他说自己不读 Claude 写的代码，只看产出</li>
+<li><strong>为什么</strong>：12-12 发过 Felix 在 Latent Space 讲“AI 应该有自己的电脑”。这集换成他本人怎么用，里面有两个产品细节：多个标签为什么存在，以及用物理按钮做批准。后者可以和第 3 条的 auto mode 对照：批准这件事，界面上可以是弹窗、分类器，也可以是一个按钮。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=-tdNsYi8AXs&amp;t=205s" rel="noopener">03:25 The multiple tabs in Claude and why they exist</a> → <a href="https://www.youtube.com/watch?v=-tdNsYi8AXs&amp;t=592s" rel="noopener">09:52 When to use Opus versus Sonnet 4.6</a> → <a href="https://www.youtube.com/watch?v=-tdNsYi8AXs&amp;t=2550s" rel="noopener">42:30 Making latency delightful</a> → <a href="https://www.youtube.com/watch?v=-tdNsYi8AXs&amp;t=2804s" rel="noopener">46:44 Building a $20 hardware Claude buddy</a>。</li>
+</ul>
+<h5 id="paper-10-how-openai-uses-chatgpt-sites-live-at-devday-how-i-ai">10. <a href="https://www.lennysnewsletter.com/p/how-openai-uses-chatgpt-sites-live" rel="noopener">How OpenAI uses ChatGPT Sites (live at DevDay!)</a> — How I AI</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Kath Korevec — <strong>OpenAI</strong>，Codex 产品人员。页面写她在公开发布前，内部使用 ChatGPT Sites 一年多。主持 Claire Vo。</li>
+<li><strong>发布日期</strong>：2026-10-05（页面 Oct 05, 2026）。</li>
+<li><strong>时长</strong>：约 <strong>36 分钟</strong>（页面播放时长约 2141 秒）。</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=kz5Cpomk3HA" rel="noopener">YouTube</a></li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口。</li>
+<li><strong>中文导读（页面列出的讨论点，不是逐字稿）</strong>：</li>
+<li>Plugin Insights 做什么，以及它怎样改变谁能使用一个 site</li>
+<li>她给 OpenAI 团队做的事故指挥 site，怎样使用实时的 Slack 和 Notion 连接器</li>
+<li>Sites 里多数人还没碰到的基础设施层</li>
+<li>她在哪里划线：不让 AI 以她的名义行动</li>
+<li>她认为模型速度决定了人会有多敢尝试</li>
+<li><strong>为什么</strong>：补产品交互的另一面：agent 的产出变成一个可以给团队用的 site，而不只是一段对话。最后那条“不以我的名义行动”可以和昨天的电脑操作规则放在一起。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=kz5Cpomk3HA&amp;t=60s" rel="noopener">01:00 Sites: internal testing and use cases</a> → <a href="https://www.youtube.com/watch?v=kz5Cpomk3HA&amp;t=353s" rel="noopener">05:53 Sites infrastructure</a> → <a href="https://www.youtube.com/watch?v=kz5Cpomk3HA&amp;t=1542s" rel="noopener">25:42 Bringing inference into Sites</a>。</li>
+</ul>
+<h5 id="paper-11-deepseek-harness-agent-note-agent">11. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/simplification/2026-10-05-native-or-ptc-presentation.zh.md" rel="noopener">每个 agent 使用一种工具调用形式</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-05；页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>4 分钟</strong>。</li>
+<li><strong>为什么</strong>：以前可以同时给模型直接函数 schema 和程序 SDK。这个决定改成每个 agent 只选一种：native 公开工具 schema，PTC 只公开 <code>run_code</code> 和生成的 SDK。配置里写 both 会被拒绝。理由是混合呈现增加了组合和测试，却没有带来新的执行能力。</li>
+<li><strong>对你的意义</strong>：12-15 发过 PTC mode。这篇很短，说明他们后来不允许同一个 agent 在两种调用形式之间切换。适合当作收尾，看一个 harness 怎样删掉一种“看起来更灵活”的选项。</li>
+<li><strong>跳到</strong>：全文很短，读 Decision 和 Alternatives considered。</li>
+</ul>
+<hr/>
+<h4 id="paper-4560">今天的上手（另计，约 45–60 分钟）</h4>
+<p>对照第 1 条的 team scaling factor，做一个很小的对照实验，不追求统计显著。</p>
+<ol>
+<li>选一个能拆开的任务，例如“在一个你熟悉的仓库里找出某一类问题并各写一句修复建议”。</li>
+<li>先用 <strong>1 个 agent</strong> 做完，记下从开始到得到可用结果的时间，以及它有没有回头重做。</li>
+<li>再用 <strong>3 个 agent</strong> 做同一任务，事先写清怎么分工、结果交到哪里。记下总时间、重复劳动，以及你花在协调上的时间。</li>
+<li>再选一个<strong>不容易拆开</strong>的任务，例如“给同一个功能写一份取舍说明”，重复上面两步。</li>
+<li>写半页：哪种任务加 agent 明显更快，哪种只是多了协调；开头的分工花了多久。这对应报告里“准备期加人也快不了多少”的说法。</li>
+</ol>
+<hr/>
+<h4 id="paper-_3">查过但未纳入</h4>
+<ul>
+<li><strong>OpenAI · The judgement bubble</strong>（2026-12-15，Hemanth Asirvatham、Elliott Mokski）：新，讨论建议的传递成本如何限制别人替你做判断。作者注明是个人观点。偏经济与人的主体性，不是 harness 或产品交互的设计材料。</li>
+<li><strong>OpenAI · Dynamic Weird Machine Programming</strong>（2026-12-15）：安全研究，讲模型如何针对实时目标调整利用方式。不收。</li>
+<li><strong>OpenAI · AI use is accelerating. So is the gap between companies.</strong>（2026-12-15）：企业用量报告，不是设计材料。</li>
+<li><strong>OpenAI · Meesho 用 AI 处理低风险 PR</strong>（2026-12-15）：客户案例。</li>
+<li><strong>Anthropic · Economic Index</strong>（X 帖，东京时间 12-16 08:43）：AI 与生产率，偏经济。</li>
+<li><strong>Anthropic Institute 之外的政策帖</strong>：嵌入式评估者的立法原则，偏政策。</li>
+<li><strong>Claude · Salesforce in Claude、Claude Science、用户名和主页</strong>：产品发布，没有 harness 设计说明。</li>
+<li><strong>Claude · Don't let infrastructure slow down your agent build</strong>（2026-12-14）：企业部署里数据权限和基础设施拖慢项目，偏交付经验，今天不单列。</li>
+<li><strong>Tibo · “Skydive + GPT-6.3 Astra in persistent mode”</strong>（东京时间 12-16 05:57）：短帖，昨天已发 Skydive。</li>
+<li><strong>DeepSeek Harness</strong>：releases 最新仍是 12-15 已发的 v0.3.0-rc.2。</li>
+<li><strong>Manus</strong>：博客没有 12-14 之后的新设计长文。X 上是视频模型接入和积分活动。</li>
+<li><strong>claude.dev</strong>：列表最新仍是已发过的 12-08 条目。</li>
+<li><strong>Anthropic Engineering</strong>：列表最新仍是已发过的 11-25。</li>
+<li><strong>Latent Space</strong>：12-15 的 Harbor 一集讲 agent eval，嘉宾不是目标团队；另一篇是 Skydive 的新闻汇总。</li>
+<li><strong>Lenny's</strong>：12-15 的 DeepMind 一期不在范围内。</li>
+<li><strong>Dwarkesh</strong>：最新仍是 12-02，不是新一期目标团队访谈。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-16（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub / X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
