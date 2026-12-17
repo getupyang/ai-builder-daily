@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-17</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-17-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-17</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-17">每日 AI 阅读清单 · 2026-12-17</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>人从回路里退出来之后，原来由人做的引导、批准、拒绝、检查和启动，分别交给了模型、harness 还是运行环境</strong>。</p>
+<p>对照已发清单，<strong>不重复</strong>。<strong>新</strong> = 上一份清单（东京时间 12-16 上午约 09:12）发出之后才公开的材料。<strong>补读</strong> = 之前没发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS、GitHub 或帖子时间为准。拿不准标 <strong>未确认</strong>。</p>
+<p>按你 12-14 的要求，这份只作为内部记录；给你的是聊天里可以直接打开的链接。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 5.2 小时（条目合计 311 分钟）；第 10 条只看标出的几段时约 4.1 小时（247 分钟）</strong>
+其中 <strong>新 ≈ 68 分钟</strong>（3 条），<strong>补读 ≈ 3.9 小时</strong>（7 条）。昨天上午之后，最值得读的新材料是 claude.dev 上 Lydia Hallie 的《Rethinking Claude Code best practices》：它把“最佳实践从 prompt 移到了 setup”讲成一条完整的分工链。同一天，OpenAI 把 Codex 桌面版的默认审批改成由另一个 AI 审（Approve for me），DeepSeek Harness 发布 v0.3.0-rc.3 并合入了让 agent 在多步任务中简短汇报进展的改动。补读用来把这条分工链补全：Anthropic 讲三种隔离方式的《How we contain Claude across products》、DeepSeek Harness 关于阻塞审批超时和 Agent Teams 的设计笔记、异步工具、Manus 内部数据 agent 的落地过程，以及两集 Lenny's 访谈（Claude 设计负责人 和 Claude Code / Cowork 团队经理）。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" rel="noopener">claude.dev · Rethinking Claude Code best practices（Lydia Hallie）</a></td>
+<td><strong>新</strong></td>
+<td>45 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://x.com/OpenAIDevs/status/2133268232807358505" rel="noopener">OpenAI Developers · Codex 桌面版默认 “Approve for me” + Auto-review 文档</a></td>
+<td><strong>新</strong></td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3" rel="noopener">DeepSeek Harness · v0.3.0-rc.3 发布说明 + 首次使用电脑操作的提示 + 多步任务中的进度汇报</a></td>
+<td><strong>新</strong></td>
+<td>11 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://www.anthropic.com/engineering/how-we-contain-claude" rel="noopener">Anthropic Engineering · How we contain Claude across products</a></td>
+<td>补读</td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-12-15-blocking-question-deadlines.zh.md" rel="noopener">DeepSeek Harness Agent Note · 阻塞问题的超时 + CUA 审批超时说明</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-10-15-agent-teams-as-subagents.zh.md" rel="noopener">DeepSeek Harness Agent Note · Agent Teams 队友是子代理 + 任务板复用普通 subagent 等待 + 仅等待收件箱的 Agent 等待</a></td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://claude.com/resources/articles/async-tools" rel="noopener">Claude · Keep agents working while they wait for tools（async tools）</a></td>
+<td>补读</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://manus.im/blog/how-we-built-a-data-agent" rel="noopener">Manus · How we built a data agent with Manus</a></td>
+<td>补读</td>
+<td>14 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://www.lennysnewsletter.com/p/the-design-process-is-dead" rel="noopener">Lenny's Podcast · The design process is dead（Jenny Wen，Anthropic Claude 设计负责人）</a></td>
+<td>补读</td>
+<td>77 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://www.lennysnewsletter.com/p/building-the-most-ai-pilled-engineering" rel="noopener">Lenny's Podcast · What happens after coding is solved?（Fiona Fung，Claude Code 与 Cowork 团队经理）</a></td>
+<td>补读</td>
+<td>99 min</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：给你自己的一个仓库做一次“人退出回路”的分工盘点</td>
+<td>上手</td>
+<td>另计 45–60 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–10 合计 <strong>311 分钟</strong>，约 <strong>5.2 小时</strong>；如果想控制在 5 小时左右，第 10 条可以只看表中标出的几段（约 35 分钟），合计约 247 分钟。上手另计。
+桌前读 1–8。播客按你的习惯：<strong>先看下面每集的中文导读，再看视频版</strong>，不要当背景音。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-rethinking-claude-code-best-practices-claudedevanthropic">1. <a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" rel="noopener">Rethinking Claude Code best practices</a> — claude.dev（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Lydia Hallie — <strong>Anthropic</strong>，Claude Code 团队。页面署名 AUTHOR Lydia Hallie，分类 Playbooks。</li>
+<li><strong>发布日期</strong>：2026-12-16（页面 datePublished 2026-12-16，只到日期，具体时刻未标注）。昨天 12-16 的清单写“claude.dev 列表最新仍是已发过的 12-08 条目”，今天该文已在列表顶部标为 Featured，因此按新材料处理。</li>
+<li><strong>时长</strong>：页面标 READING TIME 38 minutes；含代码和配置示例，建议 <strong>45 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：不适用（文章，内含若干短视频片段）。</li>
+<li><strong>要点</strong>：</li>
+<li><strong>出发点</strong>：今年早些时候，Claude Code 的最佳实践围绕 prompt：把模型引导对、给足上下文。那时模型跑一阵就停，开发者要不断说“继续”；auto mode 还不存在，几乎每个工具调用都要人工批准。现在模型能连续跑几个小时，团队里很多人同时开很多会话，有的在云端自己验证结果，还有会话去启动别的会话。</li>
+<li><strong>核心判断</strong>：人不可能在长会话的每一步都负责引导、批准、拒绝、检查和启动。“So if we aren't in the loop to approve every command... there are two questions: How can we make sure that the code it's writing is still high-quality? And most importantly... how can we make sure that it's running safely?” 她的结论是：人每退出一处，就得有别的东西接手，要么是模型，要么是 harness（Claude Code 本身），要么是运行环境（本机、沙箱或云端机器）。</li>
+<li><strong>四个部分</strong>：steering（引导）、approving（批准）、checking（检查）、orchestrating（编排）。</li>
+<li><strong>引导交给模型</strong>：删掉 CLAUDE.md 里的全大写 IMPORTANT / MUST、代码结构描述、“think hard” 之类的话，因为新模型会把强调用得过宽。新增 <code>/doctor prompt-audit</code>，按当前模型检查哪些指令已经不需要。留在 CLAUDE.md 里的应该只是代码里看不出来的东西；真正不能违反的规则，要变成 deny 规则、hook 或 CI 检查。</li>
+<li><strong>批准交给 auto mode</strong>：8 月起 auto mode 成为默认权限模式，由一个单独的分类器（第二个模型）审查大部分非只读操作。文中引用 8 月的研究：1,053 名付费测试者中只有约 14% 发现了被替换进去的危险命令，auto mode 拦下了其中 89%。她同时提醒，这测的是“谁更擅长发现”，不是危险命令在日常会话里出现或漏过的频率。旧的 “don't ask again” allow 规则可能绕过分类器；可以用 <code>autoMode</code> 的 environment / allow / soft_deny / hard_deny 用自然语言告诉分类器信任什么。</li>
+<li><strong>拒绝交给 harness 和 deny 规则</strong>：判断标准是“如果 Claude 错一次，能不能撤回”。deny 规则在分类器之前检查，命中后分类器根本看不到这次调用。但 Bash 规则只匹配命令文本，<code>git checkout .</code> 或 <code>sh -c '...'</code> 可以绕过；对话里口头说的“先别推送”，长会话压缩后可能丢失。</li>
+<li><strong>沙箱和云端会话交给环境</strong>：deny 规则看不到命令运行后做什么，例如 <code>npm test</code> 里被攻破的依赖读取 <code>.env</code>。沙箱在操作系统层限制命令能读、能写、能连哪里。但沙箱只覆盖 shell 命令，文件工具、MCP servers 和 hooks 在沙箱外，所以长会话更适合放到云端：一次性机器、仓库的新副本、GitHub token 在请求离开机器后才加上、其他 API key 作为 network secret。机器可以丢弃，但从机器离开的东西（推送的 commit、连接器发出的消息）不能。</li>
+<li><strong>检查交给测试、hook、CI 和另一个审查者</strong>：同一个 prompt 可能得到几种“看起来都合理”的结果，所以先让 Claude 写验收测试并人工审阅，再用 Stop hook 在 Claude 想结束时运行 <code>scripts/check.sh</code>，失败就退回重做（团队做法是三次后放弃）。注意测试常见的退出码 1 会被当成 hook 自身出错，要改成退出码 2。CI 对每个 PR 跑同样的检查；CODEOWNERS 保护决定“什么算通过”的文件。PR 先由一个新会话的 Claude 审查，再由另一组 agent 复核发现的问题。她写道，团队有一个 PR 一夜间经历了五十多轮审查和修复，所以 REVIEW.md 要把 nit 限制在五条以内。</li>
+<li><strong>启动交给协调会话</strong>：Claude Code Projects 里，主会话叫 coordinator，为每个任务开一个 thread，默认在云端各自的机器上运行，完成后汇报，主会话只看汇报。她提醒：云端 thread <strong>不读取</strong>仓库里的 <code>.claude/settings.json</code>，所以 deny 规则和 hook 不生效，只能靠项目说明（仍是 prompt）和 CI 兜底。表格对比了本机、单仓库云端会话和云端 Project thread 各自继承哪些设置。</li>
+<li><strong>总结表</strong>：过去人做的 steering 现在由模型做，approving 由 auto mode 做，saying no 由 deny 规则和环境做，checking 由测试、hook、CI 和新的审查者做，starting sessions 由人或主会话做。人还负责启动第一个会话，并审查产出。</li>
+<li><strong>对你的意义</strong>：这是目前最完整的一份第一方说明，回答“模型能力变强以后，harness 的职责怎么变”。它把 harness 看成接管原来人类判断的一层，并且逐项说明哪些判断可以交给概率性的模型（引导、分类器批准），哪些必须留在确定性的规则和环境里（deny、沙箱、CI、分支保护）。第 4 部分和昨天 Anthropic Institute 的多 agent 报告可以对照：协调会话只看汇报、不看每一步，这正是报告里“人通常只对一个负责协调的 agent 说话”的产品形态；而云端 thread 不继承 deny 规则，说明并行放大后，安全边界要下沉到 CI 这类与会话无关的地方。文末有一个可以直接粘贴的 “Set up this repo for long-running sessions” prompt，适合今天上手。</li>
+<li><strong>跳到</strong>：开头到 REMOVE UNNECESSARY INSTRUCTIONS → LET AUTO MODE APPROVE COMMANDS（含 Know the limits of auto mode）→ SET DENY RULES FOR WHAT YOU CAN'T UNDO → RUN YOUR CHECKS IN A HOOK → LET ONE SESSION START THE OTHERS（含 Check what a thread gets from your repo 的对比表）→ GIVE CLAUDE A BIGGER TASK 的总结表。</li>
+</ul>
+<h5 id="paper-2-openai-developers-codex-approve-for-me-auto-review">2. OpenAI Developers · <a href="https://x.com/OpenAIDevs/status/2133268232807358505" rel="noopener">Codex 桌面版默认 “Approve for me”</a>（<a href="https://x.com/OpenAIDevs/status/2133268244849184933" rel="noopener">后续说明</a>）+ <a href="https://developers.openai.com/codex/concepts/sandboxing/auto-review" rel="noopener">Auto-review 文档</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI Developers 官方账号（OpenAI）。文档是 OpenAI 官方 Codex 文档。</li>
+<li><strong>发布日期</strong>：帖子时间 2026-12-16T18:29:15Z，即东京时间 <strong>12-17 03:29</strong>。文档页没有发布日期，页面已写明 “In the ChatGPT desktop app, Approve for me is the default for Codex.”</li>
+<li><strong>时长</strong>：帖子 2 分钟，文档约 <strong>10 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>从今天起，Codex 桌面版的默认审批设置是 “Approve for me”。已经自己选过审批设置的用户、或者由 ChatGPT Business / Enterprise 管理员定过审批设置的用户，设置不变。用 ChatGPT 登录时，Auto-review 不计入用量。</li>
+<li>后续说明：一个单独的 AI 审查者，对照你的请求和工作区策略检查需要审批的动作。通过则 Codex 继续；拒绝则 Codex 可以换一个更安全的做法，或停下来问你。想自己审，可以在输入框下方选 “Ask for approval”。</li>
+<li>文档说明，Auto-review 是“换审查者，不是放宽权限”：主 agent 仍在同样的沙箱、审批策略和网络、文件限制里，只是原本要人回答的越界请求改由审查者回答。两种模式在标准工作区设置下用同一个沙箱。</li>
+<li>会触发审查的动作：请求提升沙箱权限的 shell 调用、匹配 <code>decision = "prompt"</code> 规则的命令、需要审批的网络请求、可写目录之外的文件编辑、按注解或配置需要审批的 MCP / app 工具调用。Computer Use 的应用级访问提示直接交给用户。</li>
+<li>审查者看到的是准确的审批请求和一段简短记录（用户消息、可见的助手更新、相关工具调用和结果），不含隐藏的推理；它也可以做只读检查，例如删除目录前先看一眼。</li>
+<li>拒绝和失败：审查超时则动作不执行，但超时本身不代表动作不安全。CLI 里多数模型在连续 3 次拒绝、或最近 50 次审查中 10 次拒绝后中断本轮；网络安全类模型第一次拒绝就中断。<code>/approve</code> 可以批准对某个被拒动作重试一次，审查者仍可按策略拒绝。</li>
+<li>文档明确限制：只评估需要审批的请求；审查者可能误解意图或漏掉风险，尤其在任务涉及不可信内容时。<code>approval_policy = "never"</code>、完全访问或 <code>--yolo</code> 下，动作可能根本不产生需要审查的请求。</li>
+<li><strong>对你的意义</strong>：和第 1 条是同一个决定在另一家的版本：把“批准”从人交给一个单独的模型。值得比较的是默认值和边界。Claude Code 从 8 月起把 auto mode 设为默认；Codex 这次只改桌面版默认值，文档写 CLI 仍默认由人审查，除非配置选择了别的审查者。两边都强调审查者是模型，不能替代沙箱。也可以和 12-11 发过的 DeepSeek Harness Auto review 笔记对照：拒绝之后是让 agent 换路、停下来问人，还是升级给人。</li>
+<li><strong>跳到</strong>：文档 How Auto-review works → When it triggers → Denials and failure behavior → Limits。</li>
+</ul>
+<h5 id="paper-3-deepseek-harness-v030-rc3">3. DeepSeek Harness · <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3" rel="noopener">v0.3.0-rc.3 发布说明</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/commit/d7e5df51d4" rel="noopener">首次使用电脑操作的提示</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/context/progress-updates/README.zh.md" rel="noopener">多步任务中的进度汇报</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：DeepSeek Harness（dsh）官方仓库。</li>
+<li><strong>发布日期</strong>：rc.3 的 GitHub 发布时间是 2026-12-16T08:22:41Z，即东京时间 <strong>12-16 17:22</strong>，在昨天清单之后。昨天清单写“releases 最新仍是 rc.2”，是因为当时 rc.3 还没发布；仓库里的 release 提交在东京时间 12-16 01:01。首次使用提示的提交在东京时间 12-16 01:48，已包含在 rc.3 中。进度汇报通过 PR #10100 合入 master，合并时间东京时间 <strong>12-16 14:10</strong>，不在 rc.3 里，目前还没有对应的新 release。截至今天早上，master 最新提交在东京时间 12-16 16:47，12-17 暂无新提交；releases 最新是 rc.3。</li>
+<li><strong>时长</strong>：约 <strong>11 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li><strong>rc.3 发布说明</strong>（中英双语，较短）：默认启用自动电脑操作（CUA）插件，并优化对 agent 和用户的引导提醒；投屏预览加入虚拟指针，显示 agent 的移动轨迹和点击位置；修复 Chat 模式在启用插件时带入非预期工具，以及若干 macOS / Windows 上的 CUA 问题。</li>
+<li><strong>首次使用提示</strong>：profile 第一次选择应用前，在输入框区域显示一次性介绍。介绍写明三件事：访问任何应用前都会先征得同意；操作尽量在后台完成，除非用户允许，否则不接管鼠标和键盘；在对话里按 Stop 会停止所有操作。介绍按钮带倒计时，用的是审批超时 <code>approvalTimeoutMs</code>；超时关闭且不保存，下次再显示。用户手动点掉介绍后，同一次调用里随后的应用审批不再设超时，理由是刚关掉介绍的用户在场。macOS 版本额外提示先授予“辅助功能”和“屏幕录制”权限。</li>
+<li><strong>进度汇报</strong>：新增 <code>progress-updates</code> 插件，在系统提示词里加一段固定文字：“Send the user a 1–2 sentence update before starting and at natural checkpoints so they can follow along. Say what you just found or finished, and what you're doing next.” 合并说明写的是“让编码助手在多步工具任务中简短汇报进展”。README 写明：具体汇报时机和措辞由模型决定；各步骤文本稳定，前缀缓存可以复用。</li>
+<li><strong>对你的意义</strong>：这三条都是“人离开屏幕以后，界面怎么让人知道发生了什么、同意了什么”。默认开启 CUA 之后，第一次接触这个能力的用户需要知道授权边界，所以把说明放在第一次调用之前；虚拟指针让人能看见后台操作；进度汇报则用一段稳定的提示词，让 agent 在长任务中主动交代进展。可以和第 1 条对照：Claude Code 那边把检查和批准交给 hook、分类器和 CI，DeepSeek 这边在同一阶段补的是用户可见性和首次授权的交互。</li>
+<li><strong>跳到</strong>：rc.3 的中文“新增功能”和“体验优化”；首次使用提示的提交说明；progress-updates README 的“模型体验”。</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读</h4>
+<h5 id="paper-4-how-we-contain-claude-across-products-anthropic-engineering">4. <a href="https://www.anthropic.com/engineering/how-we-contain-claude" rel="noopener">How we contain Claude across products</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-08 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Anthropic Engineering。文末署名 Max McGuinness、Mikaela Grace、Jiri De Jonghe、Jake Eaton、Abel Ribbink。</li>
+<li><strong>发布日期</strong>：2026-05-25（页面 Published May 25, 2026；datePublished 2026-05-25）。</li>
+<li><strong>时长</strong>：约 4,400 词，约 <strong>25 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>风险分三类：用户误用、模型自己做出没人要求的有害动作、外部攻击（包括 prompt injection）。防御放在三处：运行环境、模型本身、agent 能接触的外部内容。</li>
+<li>模型层是概率性的，只能影响 agent 倾向做什么。文中写 Claude Code auto mode 能在执行前拦下约 83% 的过度主动行为；脚注补充，它大约误拦 0.4% 的无害命令，放过约 17% 的过度主动动作，所以它是沙箱里的一层，不能替代沙箱。</li>
+<li>三种隔离：<strong>临时容器</strong>（claude.ai 代码执行，gVisor 容器，影响范围小，能力上限也低）；<strong>人在回路的沙箱</strong>（Claude Code 在用户机器上，由人判断批准）；<strong>本地虚拟机</strong>（Claude Cowork，面向不熟悉 bash 的知识工作者，边界必须绝对且一直生效）。</li>
+<li>他们承认的失误：信任对话框出现之前就执行了仓库里的 hook；内部红队钓鱼让员工粘贴恶意 prompt，25 次里 24 次完成了凭据外传；Cowork 的出站白名单放行了 api.anthropic.com，恶意文件借此把数据传到攻击者的 Anthropic 账户；虚拟机隔离也把企业的终端检测挡在了外面。</li>
+<li>Cowork 的架构变化：最初整个 agent loop 在虚拟机里，虚拟机启动失败 Cowork 就不可用；后来把 agent loop 移到虚拟机外，只把代码执行留在里面，本地 MCP servers 也移到外面。文件挂载分只读、读写、读写但不可删除；符号链接要在路径校验之前解析。</li>
+<li>原则：先在环境层做隔离，再在模型层引导行为；隔离强度要匹配用户监督的能力；慎用自研组件，成熟的 hypervisor、系统调用过滤和容器运行时更可靠。</li>
+<li>展望里提到多 agent 的信任升级：sub-agent 可以隔离不可信内容，但如果它的输出因为“来自我们”而被当成更可信，就成了新的注入路径。</li>
+<li><strong>对你的意义</strong>：第 1、2 条讲把批准交给模型，这篇讲为什么模型层永远不能单独负责。它还给出一个产品判断：用户能不能看懂 agent 要做什么，决定隔离方式。开发者和知识工作者不是同一种威胁模型。这对个人 agent 产品尤其重要：面向非技术用户时，审批弹窗本身就不成立。</li>
+<li><strong>跳到</strong>：Three types of risk, three components of defense → Pattern 2（两处 Risk we missed）→ Pattern 3 → Looking ahead 的 Multi-agent trust escalation → Summary。</li>
+</ul>
+<h5 id="paper-5-deepseek-harness-agent-note-cua-readme">5. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/feature/2026-12-15-blocking-question-deadlines.zh.md" rel="noopener">阻塞问题的超时</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/computer-use/cua/README.zh.md" rel="noopener">CUA README 中的审批超时说明</a></h5>
+<ul>
+<li><strong>标签</strong>：补读（笔记在东京时间 12-15 21:22 合入 master，早于昨天上午的清单，但之前没有发过）</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-12-15；页面未另标发布日。</li>
+<li><strong>时长</strong>：笔记很短，加 README 相关段落，约 <strong>8 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>问题：没人处理的电脑操作审批可能一直阻塞当前轮次。前台问题已有计时器，但 agent 继续工作后用户仍可回答；审批到期后必须拒绝迟到的回答。</li>
+<li>决定：问答服务给阻塞请求单独计时。即使计时回调延迟，Host 在收到回答或取消超时时也会检查是否已到期。客户端观察倒计时不会改变计时状态。超时不记录为一次权限决定。</li>
+<li>考虑过的替代：用策略标志共用一个计时器，客户端接手前台问题时暂停，断开后恢复；由客户端判断超时。前者在客户端断开后仍可能阻塞 agent，后者在标签页挂起时可能永远结束不了。</li>
+<li>README 补充：在挂载了 <code>ui-cua</code> 的 Web 和 Desktop 配置中，应用访问和系统输入审批会超时，拒绝按钮上显示倒计时，默认 30 秒；切换到该会话、在卡片内移动指针或用键盘操作卡片后，Host 取消本次超时，但仍需用户明确授权。超时分别返回 <code>APP_ACCESS_TIMED_OUT</code> 或 <code>SYSTEM_INPUT_APPROVAL_TIMED_OUT</code>，不保存拒绝记录。</li>
+<li><strong>对你的意义</strong>：这是“批准”这件事在无人值守时的细节：谁来计时、超时算不算拒绝、用户回来后怎样表示“我在”。它和第 3 条的首次使用提示用同一个超时，也和第 2 条 Codex 文档里“审查超时则动作不执行，但超时不代表不安全”形成对照。</li>
+<li><strong>跳到</strong>：笔记的“决策”和“曾考虑的替代方案”；README 中“应用授权发生在启动、观察、截图和输入之前”一段。</li>
+</ul>
+<h5 id="paper-6-deepseek-harness-agent-noteagent-teams-team-subagent-agent">6. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-10-15-agent-teams-as-subagents.zh.md" rel="noopener">Agent Teams 队友是子代理</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-10-19-team-task-board-inbox.zh.md" rel="noopener">Team 任务板复用普通 subagent 等待</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/simplification/2026-10-29-inbox-only-agent-wait.zh.md" rel="noopener">仅等待收件箱的 Agent 等待</a></h5>
+<ul>
+<li><strong>标签</strong>：补读（12-09 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。三篇都在 2026-12-13 被归档，页面顶部写明哪些决定仍有效、哪些被后续决定取代。12-09 的可选表链接指向 <code>implemented/</code> 路径，现在文件在 <code>archived/</code> 下，上面的链接已改为当前位置。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-15 / 10-19 / 10-29；页面未另标发布日。</li>
+<li><strong>时长</strong>：三篇都短，约 <strong>15 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li><strong>队友就是子代理</strong>：队友本来就用子代理运行时完成创建、身份、目录、恢复和中断，单独的 Team 成员名单重复了这些职责。决定统一用子代理的 Session id 作为身份；每个根 agent 及其后代组成一个 Team。Team 不创建 agent，只负责任务工具和任务策略；发现、通信、中断和等待由普通 subagent 控制工具负责。</li>
+<li><strong>任务板不叫醒成员</strong>：任务状态保留在任务日志里。任务板更新不结束等待，也不投递消息；需要某个成员处理时，由调用者发一条明确消息。“轮询 agent 状态或启动每个空闲任务所有者”被否决，理由是活动状态不能说明有没有有用的输入，任务就绪也不授权开启新轮次。</li>
+<li><strong>等待只看自己的收件箱</strong>：<code>wait_agent</code> 只观察调用者自己的下一步收件箱，先订阅再检查，不消费输入。排队到下一轮的输入、其他 agent 的活动和任务板变化都不会结束等待。</li>
+<li><strong>对你的意义</strong>：这是对多 agent 协调的一个具体设计答案：减少专门的协调机制，复用已有的父子结构；把“共享状态变了”和“有人需要行动”分开，后者必须靠明确的消息。昨天 Anthropic 报告里那个一天请求许可 61,435 次的团队，就是协调信号本身变成开销的例子。可以对照思考：协调成本里有多少来自多余的通知和重复的名单。</li>
+<li><strong>跳到</strong>：第一篇“Decision”；第二篇“考虑过的替代方案”；第三篇“决策”。</li>
+</ul>
+<h5 id="paper-7-keep-agents-working-while-they-wait-for-tools-claudeanthropic">7. <a href="https://claude.com/resources/articles/async-tools" rel="noopener">Keep agents working while they wait for tools</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-11 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Claude 官方产品更新，未署个人作者。产品：Claude Platform、Claude Managed Agents。</li>
+<li><strong>发布日期</strong>：2026-12-09（页面 Date December 9, 2026）。</li>
+<li><strong>时长</strong>：页面标 3 min，约 <strong>5 分钟</strong>。</li>
+<li><strong>要点</strong>：async tools 在 Messages API 正式可用，也在 Claude Managed Agents（公测）中可用。应用可以告诉 Claude 某个工具结果稍后返回，Claude 先去做别的事；例如运行 20 分钟的测试时先写发布说明，测试结束后再回来看失败。工具定义不用改，可以逐次决定哪些结果稍后发送。在 Managed Agents 里，Claude 和它的 subagents 都可以在工具运行时继续工作，也可以在此期间回复用户消息。支持 Claude Opus 4.8 及更新的模型。</li>
+<li><strong>对你的意义</strong>：这是 harness 和模型之间的一个小接口变化：等待不再阻塞整条任务。它和 DeepSeek 12-14 更新里“借助并行工具调用减少等待”是同一类问题，只是一个允许等待期间换别的工作，一个并行发出多个调用。</li>
+<li><strong>跳到</strong>：How async tools work。</li>
+</ul>
+<h5 id="paper-8-how-we-built-a-data-agent-with-manus-to-help-every-team-make-better-decisions-manus">8. <a href="https://manus.im/blog/how-we-built-a-data-agent" rel="noopener">How we built a data agent with Manus to help every team make better decisions</a> — Manus</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-08 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Manus 官方工程博客，访谈四人数据团队成员 Ben Zhong。</li>
+<li><strong>发布日期</strong>：2026-11-06（文章页显示 Friday, November 06，博客列表显示 November 6, 2026）。</li>
+<li><strong>时长</strong>：约 2,000 词，约 <strong>14 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>四人数据团队做的内部数据 agent，每周有 40 多人用它得到答案。起因是人不够：新数据和“为什么变了”这两类问题最容易卡住。</li>
+<li>两样东西：能直接查数据的工具，而不只是看板；一份业务知识库，写清每个指标怎么定义、每张表解决什么问题、表和指标之间怎么关联。</li>
+<li>五步：先自动化数据团队自己的工作（“You're really building a copy of yourself”）；按业务用户设计答案，每个回答包括“这意味着什么、可以据此做什么、哪些还需要找数据团队核实”；按主题拆分数据权限，用户问到没有权限的表时自动发起审批，批准后 agent 自动继续；放进大家本来就在提问的 Slack；持续根据真实问答补知识库，多数修复是缺一条知识或定义不清。</li>
+<li>使用例子：逐层拆分找出用量上涨的原因；从对话语言判断中东用户是本地居民还是外派人员；新功能上线后自动开始跟踪，几天后产品经理就能看到表现。</li>
+<li>他们选择 Manus 的理由：不用自己维护 agent 基础设施，项目把说明、skills 和知识放在一处，Automations 处理审批。</li>
+<li><strong>对你的意义</strong>：这是一份应用公司内部真实使用的记录，适合你按“真实使用和商业化”看 AI 应用：谁在用、原来的流程卡在哪里、上线后每周多少人用。设计上值得记的是按用户类型区分答案形式，以及把权限申请做成 agent 流程中的一次暂停和恢复。文章有明显的产品推广成分，使用人数是 Manus 自己给出的。</li>
+<li><strong>跳到</strong>：The five steps to building a data agent → Getting the data agent live。</li>
+</ul>
+<h5 id="paper-9-the-design-process-is-dead-heres-whats-replacing-it-jenny-wen-lennys-podcast">9. <a href="https://www.lennysnewsletter.com/p/the-design-process-is-dead" rel="noopener">The design process is dead. Here's what's replacing it. | Jenny Wen</a> — Lenny's Podcast</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-10 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Jenny Wen — <strong>Anthropic</strong>，Claude 设计负责人；此前是 Figma 设计总监。主持 Lenny Rachitsky。</li>
+<li><strong>发布日期</strong>：2026-03-01（页面 Mar 01, 2026；datePublished 2026-03-01T13:31:18Z，即东京时间 03-01 22:31）。</li>
+<li><strong>时长</strong>：约 <strong>77 分钟</strong>（YouTube 4,645 秒）。</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=eh8bcBIAAFo" rel="noopener">YouTube</a></li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，但帖子标为 Paid，全文是否可读未确认。可以看 YouTube 字幕。</li>
+<li><strong>中文导读（页面和视频描述列出的讨论点，不是逐字稿）</strong>：</li>
+<li>为什么经典的“发现 → 画稿 → 迭代”设计流程正在过时</li>
+<li>新出现的两类设计工作</li>
+<li>这种转变会普及到什么程度</li>
+<li>Anthropic 设计师的一天，以及她的 AI 工具组合</li>
+<li>为什么 Figma 对探索仍然重要</li>
+<li>怎样和工程师合作</li>
+<li>AI 时代怎样保持 craft、质量和信任</li>
+<li>AI 会不会有“taste”</li>
+<li>聊天框界面的未来（页面介绍写她认为聊天框可能比多数人预想的更持久）</li>
+<li>从 Figma 总监回到 Anthropic 做个人贡献者</li>
+<li>Claude Cowork 的 10 天开发</li>
+<li>她现在招聘的三类人</li>
+<li>legibility 框架</li>
+<li><strong>为什么</strong>：补产品交互这条线：当工程师和模型都能快速做出可运行的东西，设计工作从画稿前移或后移到哪里。Cowork 10 天开发一段可以和第 4 条里 Cowork 的隔离设计对照。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=eh8bcBIAAFo&amp;t=263s" rel="noopener">04:23 Why the traditional design process is dead</a> → <a href="https://www.youtube.com/watch?v=eh8bcBIAAFo&amp;t=393s" rel="noopener">06:33 The two new types of design work</a> → <a href="https://www.youtube.com/watch?v=eh8bcBIAAFo&amp;t=780s" rel="noopener">13:00 Day-to-day life as a designer at Anthropic</a> → <a href="https://www.youtube.com/watch?v=eh8bcBIAAFo&amp;t=1898s" rel="noopener">31:38 The future of chatbot interfaces</a> → <a href="https://www.youtube.com/watch?v=eh8bcBIAAFo&amp;t=2460s" rel="noopener">41:00 The 10-day build of Claude Cowork</a>。</li>
+</ul>
+<h5 id="paper-10-what-happens-after-coding-is-solved-fiona-fung-lennys-podcast">10. <a href="https://www.lennysnewsletter.com/p/building-the-most-ai-pilled-engineering" rel="noopener">What happens after coding is solved? | Fiona Fung</a> — Lenny's Podcast</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-08 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Fiona Fung — <strong>Anthropic</strong>，负责 Claude Code 和 Cowork 团队（页面介绍写她管理 Boris Cherny 以及整个工程和 PM 团队）。主持 Lenny Rachitsky。</li>
+<li><strong>发布日期</strong>：2026-06-21（页面 Jun 21, 2026；YouTube 发布 2026-06-21T05:30:02-07:00，即东京时间 06-21 21:30）。</li>
+<li><strong>时长</strong>：约 <strong>99 分钟</strong>（YouTube 5,925 秒）。只看下面标出的段落约 35 分钟。</li>
+<li><strong>视频</strong>：<a href="https://www.youtube.com/watch?v=Ybrl4FYM57c" rel="noopener">YouTube</a></li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，但帖子标为 Paid，全文是否可读未确认。可以看 YouTube 字幕。</li>
+<li><strong>中文导读（页面和视频描述列出的讨论点，不是逐字稿）</strong>：</li>
+<li>25 年来工程角色怎样变化；2026 年一个 AI 原生软件团队是什么样</li>
+<li>用 Claude 管理和审查团队产出；code review 和验证怎样变化</li>
+<li>招什么样的人：有创造力的 builder 和深入的系统专家</li>
+<li>Anthropic 怎样发现潜在需求并据此做产品</li>
+<li>下一个方向：用 AI routines 做异步工作</li>
+<li>AI 原生团队里的主动性和责任</li>
+<li>从 token-maxing 转向衡量 ROI</li>
+<li>“bad vs. sad” 质量框架</li>
+<li>为什么 Anthropic 的管理者都先从个人贡献者做起</li>
+<li>同时跑 20 个 AI agent 时怎样处理上下文切换</li>
+<li>从六个月路线图改成按月的 just-in-time 计划</li>
+<li><strong>为什么</strong>：补“组织怎么 ship”：代码量上来之后，审查、计划节奏和管理者的工作怎么变。20 个 agent 的上下文切换一段，可以接昨天的多 agent 扩展报告，从人的注意力这一侧看瓶颈。</li>
+<li><strong>跳到</strong>：<a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=568s" rel="noopener">09:28 What an AI-pilled software team looks like in 2026</a> → <a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=746s" rel="noopener">12:26 Using Claude to manage and review team output</a> → <a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=880s" rel="noopener">14:40 The evolution of code review and verification</a> → <a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=2108s" rel="noopener">35:08 The next frontier: asynchronous work with AI routines</a> → <a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=3523s" rel="noopener">58:43 Managing context switching with 20 AI agents running</a> → <a href="https://www.youtube.com/watch?v=Ybrl4FYM57c&amp;t=4973s" rel="noopener">1:22:53 From six-month roadmaps to JIT monthly planning</a>。</li>
+</ul>
+<hr/>
+<h4 id="paper-4560">今天的上手（另计，约 45–60 分钟）</h4>
+<p>对照第 1 条的分工表，给你自己的一个仓库做一次“人退出回路”盘点。</p>
+<ol>
+<li>打开仓库里的 AGENTS.md / CLAUDE.md 或你给 agent 的长期说明，把每一条标成五类之一：引导、批准、拒绝、检查、启动。</li>
+<li>对每一条问：如果 agent 连续跑两小时、你不在旁边，这一条现在由谁保证？模型、harness（规则、hook、审批分类器）、环境（沙箱、云端机器、CI），还是其实仍然靠你？</li>
+<li>找出“不能撤回”的动作（删数据、推送、发布、读取密钥），看它们有没有确定性的规则兜底，还是只写在 prompt 里。</li>
+<li>如果用 Claude Code，可以粘贴第 1 条末尾的设置 prompt，让它先只列出差距，不改文件；如果用 Codex 或其他 harness，就手写同样的清单。</li>
+<li>写半页：哪一类最依赖你本人，下一步把它交给哪一层最合适。</li>
+</ol>
+<hr/>
+<h4 id="paper-_3">查过但未纳入</h4>
+<ul>
+<li><strong>DeepSeek Harness · 分层的 Session fork 提案</strong>（<code>.agents/notes/proposed/architecture/2026-11-30-layered-session-fork</code>，12-16 凌晨合入）：讲 fork 只能切在已存储事件上、两条 fork 路径合并。偏内部实现，12-14 已发过 fork 相关的两篇笔记，今天不单列。</li>
+<li><strong>DeepSeek Harness · session-persistence 的 fork 存储改动</strong>（12-16 凌晨）：实现层面的修复，同上。</li>
+<li><strong>DeepSeek Harness · G.9 按旧值的效果分级处理</strong>（12-16 00:26 +0800）：面向贡献者的兼容性规范，不是产品或 harness 设计材料。</li>
+<li><strong>DeepSeek Harness · app-cast 投屏效果、exec host 连接进度、Chat 会话统计</strong>（12-11 至 12-14 合入）：界面和连接进度的实现笔记，和第 3 条的用户可见性相关，但信息量小，备查。</li>
+<li><strong>OpenAI</strong>：新闻 RSS 在 12-16 只有 Deutsche Telekom、Brex 两个客户案例；Engineering 列表最新仍是 11-19。</li>
+<li><strong>Claude · Let users sign up and connect to your plugin with their Claude account、Advancing Claude for Microsoft 365</strong>（均为 2026-12-16）：产品发布，没有设计说明。<strong>Claude · Claude for Outlook 正式可用</strong>（X，东京时间 12-17 02:14）：同上。</li>
+<li><strong>Anthropic · Advancing the Model Hardware Standard with Arm</strong>（2026-12-16）：让 agent 安全操作物理设备的标准，偏合作公告。</li>
+<li><strong>Anthropic · Alignment Blog 重新推出及首篇报告</strong>（X，东京时间 12-16 09:26）：模型掩盖痕迹的行为调查，偏对齐研究。</li>
+<li><strong>Anthropic Institute</strong>：《Measurements for understanding the pace of AI development》《When AI builds itself》《Scenarios for our economic future》在 Institute 列表上的日期分别是 9 月和 6 月，不是新文章；偏发展和经济议题。</li>
+<li><strong>Anthropic Research</strong>：Economic Index 12 月报告（2026-12-15），偏经济。</li>
+<li><strong>Manus</strong>：博客最新仍是 12-08 的客户故事；X 上 12-16 之后没有新帖，之前是视频模型接入和积分活动。</li>
+<li><strong>DeepSeek API</strong>：更新日志最新仍是 12-14 的 V4.1-Flash-1214（12-15 已发）。</li>
+<li><strong>Import AI</strong>：存档最新仍是 12-07 的 484 期，12-14 那周没有新一期。</li>
+<li><strong>X 个人账号</strong>：12-16 上午之后，Thariq、Tibo、Lydia 等人主要是短回复；Lydia 12-17 04:29 的长帖讲账号封禁；Sam 和 Greg 的帖子是 GPT-6.3 Astra 展示。没有新的产品或 harness 长帖。</li>
+<li><strong>Latent Space</strong>：12-16 的 AINews 是新闻汇总。<strong>Lenny's</strong>：最新是 12-15 的反馈征集和 DeepMind 一期。<strong>Dwarkesh</strong>：最新仍是 12-02。<strong>a16z</strong>：12-16 “The Big Ideas Shaping 2027” 是投资人年度展望。<strong>Cheeky Pint</strong>：最新 11-10。<strong>Inside Anthropic</strong>：仍是 12-11 的两集，Episode 01 已发。<strong>How I AI</strong>：Lenny's feed 里最新的 How I AI 是 12-14 的回顾，没有新的目标团队嘉宾。</li>
+<li><strong>Lenny's · Dianne Penn</strong>（2026-07-26，约 94 分钟）：同样只在 12-08 “可选加深”里出现过，可以作为以后的补读；今天时长已满，且主题偏 eval 和研究产品。</li>
+<li><strong>范围外参考 · Letta <a href="https://www.letta.com/blog/swarm-harness/" rel="noopener">Swarm Harnesses</a></strong>（页面 datePublished 2026-12-16）：另一个 bot 今天的晨读已推荐。讲 swarm 把活跃上下文“横向”扩展，混合模型的 swarm 好于单一模型 swarm，单一模型 swarm 好于单个 agent。和多 agent 扩展问题直接相关，但 Letta 不在目标公司范围内，且每个配置只有一次运行，没有说明按墙钟还是总算力对齐。只作为可选参考。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-17（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub / X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
