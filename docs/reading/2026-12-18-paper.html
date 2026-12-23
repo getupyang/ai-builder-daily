@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-18</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-18-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-18</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-18">每日 AI 阅读清单 · 2026-12-18</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>agent 跑着的时候，人怎么插话、怎么加要求，以及一个 Session 被允许在哪些机器上干活</strong>。</p>
+<p>对照已发清单，<strong>不重复</strong>。<strong>新</strong> = 上一份清单（东京时间 12-17 上午约 09:27）发出之后才公开、或才进入公开仓库主干的材料。<strong>补读</strong> = 之前没作为条目发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS、GitHub 提交或帖子时间为准，统一换成东京时间。拿不准标 <strong>未确认</strong>。</p>
+<p>按你 12-14 的要求，这份只作为内部记录；给你的是聊天里可以直接打开的链接。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 4.7 小时（条目合计 280 分钟）；第 14 条只看标出的几段时约 3.9 小时（231 分钟）</strong>
+其中 <strong>新 ≈ 49 分钟</strong>（4 条），<strong>补读 ≈ 3.9 小时</strong>（10 条）。今天之前没发过、又够分量的材料加起来不到 5 小时，没有为了凑时长加入偏离主题的内容。昨天上午之后的新材料不多，但有两条直接关系到交互：Claude Code 桌面版开始能在任务进行中回答你的消息、接收追加要求，而不打断正在做的事；Boris Cherny 提出“Tech Credit”，说工程师开始把今天能做的事推给未来更强的模型。DeepSeek Harness 在 12-17 下午把“一个 Session 允许在哪些执行主机上运行”的设计合入主干。补读围绕同一条线展开：DeepSeek Harness 怎样把“新一轮、中途引导、注入上下文”收成一个投递原语；Claude Code 团队怎样区分一次性产物和长期维护的产物；Anthropic Applied AI 讲什么时候该把子 agent 收回主循环；再加上两篇 Anthropic 早期 harness / 上下文工程文章、压缩后的系统指令重建、Manus 让 Project 从对话里学习、OpenAI 的 Performance Factory、FDE 讲企业 agent 落地卡在哪，以及 Lenny's 对 Anthropic 第一位技术 PM Dianne Penn 的访谈。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://x.com/ClaudeDevs/status/2133656801111679125" rel="noopener">ClaudeDevs · Claude Code 桌面版在任务进行中回答消息</a></td>
+<td><strong>新</strong></td>
+<td>6 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-07-22-unified-send-and-coalesced-user-messages.zh.md" rel="noopener">DeepSeek Harness Agent Note · 把 agent 投递统一到 send(target × wakeup) + follow-up 入队</a></td>
+<td>补读</td>
+<td>14 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://x.com/bcherny/status/2133385146942529738" rel="noopener">Boris Cherny · Tech Credit</a></td>
+<td><strong>新</strong></td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-10-session-allowed-execution-hosts.zh.md" rel="noopener">DeepSeek Harness Agent Note · Session 允许使用的执行主机 + worktree 拒绝选择执行主机</a></td>
+<td><strong>新</strong></td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts" rel="noopener">Claude · How the Claude Code team uses Artifacts（Kevin Martin）</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop" rel="noopener">Claude · When to fold subagents into your main agent loop（Diane Sarkis）</a></td>
+<td>补读</td>
+<td>22 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start" rel="noopener">Claude · The path to an AI-native SDLC（Louis Claxton 等）</a></td>
+<td><strong>新</strong></td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents" rel="noopener">Anthropic Engineering · Effective harnesses for long-running agents</a></td>
+<td>补读</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" rel="noopener">Anthropic Engineering · Effective context engineering for AI agents</a></td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-09-deferred-system-compaction.zh.md" rel="noopener">DeepSeek Harness Agent Note · 压缩后延迟重建系统指令</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://manus.im/blog/manus-projects-self-updating" rel="noopener">Manus · New: Projects That Learn From Every Task</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" rel="noopener">OpenAI Engineering · How OpenAI's Performance Factory keeps ChatGPT fast</a></td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build" rel="noopener">Claude · Don't let infrastructure slow down your agent build（Alexander Bricken）</a></td>
+<td>补读</td>
+<td>22 min</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://www.lennysnewsletter.com/p/anthropics-first-technical-pm-on" rel="noopener">Lenny's Podcast · Anthropic's first technical PM（Dianne Penn）</a></td>
+<td>补读</td>
+<td>94 min（只看标出的几段约 45 min）</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：给自己的 agent 画一张“运行中收到消息”的处理表</td>
+<td>上手</td>
+<td>另计 40–50 min</td>
+</tr>
+</tbody>
+</table>
+<p>1–14 合计 <strong>280 分钟</strong>，约 <strong>4.7 小时</strong>；如果时间紧，第 14 条只看标出的几段，合计约 231 分钟。上手另计。
+桌前读 1–13。播客按你的习惯：<strong>先看第 14 条的中文导读，再看视频版</strong>，不要当背景音。</p>
+<hr/>
+<h4 id="paper-_1">新</h4>
+<h5 id="paper-1-claudedevs-claude-code-x">1. <a href="https://x.com/ClaudeDevs/status/2133656801111679125" rel="noopener">ClaudeDevs · Claude Code 桌面版可以在仍在工作时回答你的消息</a> — X</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：ClaudeDevs — <strong>Anthropic</strong> Claude Code 官方开发者账号。</li>
+<li><strong>发布日期</strong>：东京时间 2026-12-18 05:13（帖子时间 2026-12-17T20:13:17Z）。</li>
+<li><strong>时长</strong>：帖子本身很短，附 15 秒演示视频，约 <strong>6 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：不适用。</li>
+<li><strong>原文</strong>：“Claude Code on desktop can now answer your messages while it's still working. Ask how it's going or add a request, and Claude replies quickly without interrupting the task. Rolling out now, make sure to update the app.”</li>
+<li><strong>为什么值得看</strong>：这是“运行中的 agent 怎么和人说话”的一个具体产品决定。以前要么等它停下，要么打断它；现在分成两种输入：问进度，和追加要求。官方帖子没有说明追加的要求是立刻改变方向，还是等当前任务做完再处理，评论区也有人问这一点，<strong>未确认</strong>。桌面版文档里原本就有“输入纠正并回车，不停止当前动作，Claude 在当前动作结束后读取纠正”，以及侧边聊天；这次桌面版的“回答消息”和这些已有机制是什么关系，帖子没有写，<strong>未确认</strong>。可以和第 2 条 DeepSeek Harness 对投递方式的拆分对照。</li>
+<li><strong>跳到</strong>：直接打开帖子看演示视频。</li>
+</ul>
+<h5 id="paper-3-boris-cherny-tech-credit-x">3. <a href="https://x.com/bcherny/status/2133385146942529738" rel="noopener">Boris Cherny · Tech Credit</a> — X</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Boris Cherny（<code>@bcherny</code>）— <strong>Anthropic</strong>，Claude Code 负责人。</li>
+<li><strong>发布日期</strong>：东京时间 2026-12-17 11:13（帖子时间 2026-12-17T02:13:50Z），在昨天清单之后。</li>
+<li><strong>时长</strong>：约 <strong>5 分钟</strong>。</li>
+<li><strong>原文要点</strong>：他说模型变强后，团队里有人把工作推到以后，等更新的模型能更容易完成。“Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.” 他给出两种解释：一是进步加速、人的时间机会成本上升，“an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of”；二是不那么宽容的解释，工程师变懒，越来越不愿做模型不能自主完成的工作。他把这个现象叫 Tech Credit，“kind of the opposite of tech debt”。</li>
+<li><strong>为什么值得看</strong>：这是一线负责人对“模型能力变化怎样改变团队怎么排活”的观察。对你关心的组织怎么交付有用：哪些活值得现在做，哪些值得等，判断依据是什么。</li>
+<li><strong>跳到</strong>：整帖很短，直接读。</li>
+</ul>
+<h5 id="paper-4-deepseek-harness-agent-notesession-worktree-checkout-session">4. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-10-session-allowed-execution-hosts.zh.md" rel="noopener">Session 允许使用的执行主机</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-16-worktree-owns-execution-host-refusal.zh.md" rel="noopener">worktree 插件拒绝为 checkout 中的 Session 选择执行主机</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库内的设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期分别是 2026-12-10 和 2026-12-16。相关改动在东京时间 <strong>2026-12-17 13:50</strong>（允许主机的执行规则）和 <strong>17:22</strong>（远程工作区、worktree 拒绝）合入 master，都在昨天清单之后。尚未看到它们进入某个 release，<strong>未确认</strong>。</li>
+<li><strong>时长</strong>：两篇合计约 <strong>18 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：不适用。</li>
+<li><strong>要点</strong>：</li>
+<li><strong>原来的问题</strong>：每个 Session 都能访问每一台已注册的执行主机。SSH 配置里的每个别名都会注册成主机，所以即使用户为一个 Session 选了一台机器，它仍可能被切到别的机器。人也没法指定一个 Session 能用哪些机器。</li>
+<li><strong>做法</strong>：Session 带一份列表，列出它的工具调用可以在哪些机器上运行。列表是一条插件记录，写进会话日志；恢复和 fork 时从日志读回。只有 Host 插件能代人写列表，<strong>没有任何模型工具能写这份列表</strong>。“列表记录人允许了什么；模型的 change_host 只改变当前主机。”</li>
+<li><strong>检查位置</strong>：在调用解析出主机的地方检查，早于审批和策略。不在列表里的机器上报 <code>HOST_NOT_ALLOWED</code>。</li>
+<li><strong>列表长度决定模型能不能切换</strong>：列表只有一台机器时，模型拿不到 <code>list_host</code> 和 <code>change_host</code>，不需要额外配置开关。</li>
+<li><strong>子 agent</strong>：本地子级复制父级的列表和当前主机，所以子 agent 不会从一台人没允许的机器开始。</li>
+<li><strong>worktree 那篇</strong>：在 worktree 里工作的 Session 应该在本机运行。之前的拒绝规则放在 exec-host-policy 里，按名字匹配另一个插件的记录，而且 Session 离开 worktree 后仍然一直被拒绝。改法是让拥有 checkout 的 worktree 插件自己拒绝，并且只在 Session 仍在 worktree 里时拒绝。</li>
+<li><strong>为什么值得看</strong>：这是权限设计的一个清楚例子：把“人允许了什么”和“模型现在选了什么”分开存，模型只能在人给的范围内选。也展示了规则应该由谁来执行：由拥有那个资源的插件来拒绝。</li>
+<li><strong>上手关联</strong>：见文末上手第 4 步。</li>
+</ul>
+<h5 id="paper-7-the-path-to-an-ai-native-sdlc-where-and-how-to-start-claudeanthropic">7. <a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start" rel="noopener">The path to an AI-native SDLC: where and how to start</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Louis Claxton、Reshmi Krishna、Bernard Park — <strong>Anthropic</strong>。分类 Best practices，产品 Claude Code。</li>
+<li><strong>发布日期</strong>：2026-12-17（页面 Date December 17, 2026，只到日期）。</li>
+<li><strong>时长</strong>：页面标 Reading time 16 min，建议 <strong>20 分钟</strong>。</li>
+<li><strong>官方 transcript</strong>：不适用。</li>
+<li><strong>要点</strong>：</li>
+<li>接着他们之前的 AI-native SDLC playbook，回答企业最常问的“怎么开始”。核心建议：“Find the stage where work waits the longest, fix it with one team, then move to the next one.”</li>
+<li><strong>前提</strong>：至少一个团队每周在真实工作中用 Claude Code；agent 能读代码库和工单系统；会话遥测进入已有监控；在给更多自主权之前先限制 agent 能接触什么。文中说内部使用沙箱后权限提示减少了 84%，Anthropic 工程师在远程虚拟机上写代码，agent 只能访问批准的目的地。</li>
+<li><strong>第一步，统一目标</strong>：选一个速度指标和一个质量指标。例子是 30 天内从工单到部署的中位数从 20 天降到 15 天，回退率不上升。</li>
+<li><strong>风险分级</strong>：把改动分成探索、常规、关键三类，让评审集中在风险最高的改动上。先加强防护、用 AI 减轻评审负担，再减少人工批准。</li>
+<li><strong>为什么值得看</strong>：讲组织怎么一步步把 agent 放进交付流程，和昨天 Lydia Hallie 那篇“人退出回路后由谁接手”是同一问题的组织版本。</li>
+</ul>
+<hr/>
+<h4 id="paper-_2">补读</h4>
+<h5 id="paper-2-deepseek-harness-agent-note-agent-sendtarget-wakeup-follow-up">2. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-07-22-unified-send-and-coalesced-user-messages.zh.md" rel="noopener">将 agent 投递统一到 send(target × wakeup)</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-07-30-followup-enqueue-and-owned-runs.zh.md" rel="noopener">follow-up 入队与自有运行边界</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-07-22 和 2026-07-30；前者标注 Archived 2026-09-04，后者标注 Archived 2026-12-13。页面未另标发布日。</li>
+<li><strong>时长</strong>：约 <strong>14 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>原来有三个几乎平行的动词：<code>send</code>、<code>steer</code>、<code>inject</code>。它们其实只沿两条轴变化：消息进入哪个队列（新的一轮，还是当前活跃的轮次），以及是否让模型开始运行。</li>
+<li>改成一个原语 <code>send(message, target, wakeup)</code>，三个预设别名：<code>followup</code>（下一轮，唤醒）、<code>steer</code>（下一步，唤醒）、<code>inject</code>（下一步，不唤醒）。“排入一个轮次但不唤醒”也可以表达。</li>
+<li>判断“这是不是一条人类提示词”改为看消息来源 <code>source.kind === 'user'</code>，而不是事件类型。</li>
+<li>第二篇：一次 follow-up 并不拥有之后发生的活动，中途引导、注入上下文、工具续行都可能参与。所以 <code>followup()</code> 只负责入队；只有明确拥有一段从开始到 agent 空闲的活动区间时，才返回结果。</li>
+<li><strong>为什么值得看</strong>：第 1 条里“问进度”和“追加要求”在 harness 里就是不同的投递方式：要不要打断、要不要唤醒、进入当前步骤还是下一轮。这两篇把这些选择拆得很清楚。</li>
+</ul>
+<h5 id="paper-5-how-the-claude-code-team-uses-artifacts-claudeanthropic">5. <a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts" rel="noopener">How the Claude Code team uses Artifacts</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读（2026-12-16 发布，之前的清单没有收录）</li>
+<li><strong>谁</strong>：Kevin Martin — <strong>Anthropic</strong>。文末致谢里有 Lydia Hallie 等参与审阅。</li>
+<li><strong>发布日期</strong>：2026-12-16（页面 Date December 16, 2026）。</li>
+<li><strong>时长</strong>：页面标 9 min，建议 <strong>12 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>团队把 Claude 做的产物分成两类：<strong>一次性产物</strong>（会议简报、评审说明、原型）和<strong>长期产物</strong>（项目跟踪表、常驻仪表盘、个人评审队列）。判断方法是问“这个产物会保持多久的相关性？”</li>
+<li>长期产物需要负责人和维护，常用定时任务或实时数据保持更新。同一个链接每次发布都是新版本。</li>
+<li>用户研究团队把输入和输出之间的半成品叫 “midputs”。一次性产物丢弃前，看看它的 prompt 或布局值不值得留成 skill。</li>
+<li><strong>为什么值得看</strong>：这是 agent 输出形态的产品设计：产物不只是回答，还可能变成团队长期使用的工具，而它需要维护机制。</li>
+</ul>
+<h5 id="paper-6-building-agents-when-to-fold-subagents-into-your-main-agent-loop-claudeanthropic">6. <a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop" rel="noopener">Building agents: When to fold subagents into your main agent loop</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Diane Sarkis — <strong>Anthropic</strong>，Claude Platform。</li>
+<li><strong>发布日期</strong>：2026-10-22（页面 datePublished 2026-10-22）。</li>
+<li><strong>时长</strong>：页面标 18 min，建议 <strong>22 分钟</strong>。</li>
+<li><strong>要点</strong>：</li>
+<li>Applied AI 团队发现，不少企业部署把路由、规划、领域子 agent 收回主循环后效果更好：一个带 skills 的单 agent 常常在质量上超过“一个大 prompt”和子 agent 设计，成本和延迟也往往更低。</li>
+<li>大组织常见问题：上下文在 agent 之间传递时丢失细节；子 agent 泛滥；各团队往系统提示词里加句子造成冲突；没人负责整体 eval；延迟上升。有客户比较后，单 agent 循环大约快 2 倍。</li>
+<li>仍然该用子 agent 的情况：上下文膨胀导致明显退化；多个任务可以并行且用完即弃；单 agent 选不对工具或系统提示词里有冲突指令。</li>
+<li>单循环设计：一个模型、一个上下文窗口、开放式工具循环，轮次和成本预算、写入关卡由 harness 设定。写计划的模型和执行计划的是同一个，所以能中途改计划。</li>
+<li><strong>为什么值得看</strong>：直接关系到你关心的多 agent 扩展：什么时候拆 agent 有收益，什么时候拆分只是把组织架构复制进了系统。</li>
+</ul>
+<h5 id="paper-8-effective-harnesses-for-long-running-agents-anthropic-engineering">8. <a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents" rel="noopener">Effective harnesses for long-running agents</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-07 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Anthropic Engineering。</li>
+<li><strong>发布日期</strong>：2025-11-26（页面 Published Nov 26, 2025）。</li>
+<li><strong>时长</strong>：约 <strong>15 分钟</strong>。</li>
+<li><strong>要点</strong>：长程 agent 的困难是每个新会话开始时都不记得之前的事。文章的办法是两部分：第一次运行由 initializer agent 搭好环境，之后由 coding agent 每次做一点增量进展。它是后来《Harness design for long-running application development》的前篇。</li>
+<li><strong>为什么值得看</strong>：harness 设计的基础读物，适合补上早期思路，再和后来的文章比较哪些做法变了。</li>
+</ul>
+<h5 id="paper-9-effective-context-engineering-for-ai-agents-anthropic-engineering">9. <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" rel="noopener">Effective context engineering for AI agents</a> — Anthropic Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-08 只在“可选加深”里列过）</li>
+<li><strong>谁</strong>：Anthropic Engineering。</li>
+<li><strong>发布日期</strong>：2025-09-29（页面 Published Sep 29, 2025）。</li>
+<li><strong>时长</strong>：约 <strong>18 分钟</strong>。</li>
+<li><strong>要点</strong>：从 prompt engineering 转向 context engineering；讲有效上下文的构成、上下文检索和 agentic search。</li>
+<li><strong>为什么值得看</strong>：可以和 12-07 发过的 Manus《Context Engineering for AI Agents》对照，看两家怎么定义上下文。</li>
+</ul>
+<h5 id="paper-10-deepseek-harness-agent-note">10. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-11-09-deferred-system-compaction.zh.md" rel="noopener">压缩后延迟重建系统指令</a></h5>
+<ul>
+<li><strong>标签</strong>：补读（12-11 只在“可选加深”里列过）</li>
+<li><strong>谁</strong>：DeepSeek Harness 设计决策记录（中文）。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-11-09。</li>
+<li><strong>时长</strong>：约 <strong>8 分钟</strong>。</li>
+<li><strong>要点</strong>：压缩之后不立刻重建系统指令，而是标记为待处理，留到下一次模型尝试时按当前来源重建。文中写了考虑过的替代方案，包括历史端点快照和单独的原子重建事件。</li>
+<li><strong>为什么值得看</strong>：上下文压缩是长会话 harness 的核心环节，这篇把“恢复时用历史指令还是当前指令”的取舍写得很具体。</li>
+</ul>
+<h5 id="paper-11-new-projects-that-learn-from-every-task-manus">11. <a href="https://manus.im/blog/manus-projects-self-updating" rel="noopener">New: Projects That Learn From Every Task</a> — Manus</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Manus 官方博客。</li>
+<li><strong>发布日期</strong>：页面标 “Product · Wednesday, May 06”，没有写年份。5 月 6 日是星期三的年份是 2026，所以按 <strong>2026-05-06</strong> 处理。</li>
+<li><strong>时长</strong>：约 <strong>8 分钟</strong>。</li>
+<li><strong>要点</strong>：Manus 可以回顾一次任务，找出值得带到以后的指令、文件、术语或流程，提议更新 Project 的说明或文件；<strong>只有用户批准后才更新</strong>。</li>
+<li><strong>为什么值得看</strong>：记忆和项目上下文怎么更新，是个人 agent 的交互问题：谁提议、谁批准、什么时候生效。</li>
+</ul>
+<h5 id="paper-12-how-openais-performance-factory-keeps-chatgpt-fast-openai-engineering">12. <a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" rel="noopener">How OpenAI's Performance Factory keeps ChatGPT fast</a> — OpenAI Engineering</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-07 只在“可选加深”里列过）</li>
+<li><strong>谁</strong>：Okay Zed、Cyrus Forbes — <strong>OpenAI</strong> Members of Technical Staff。</li>
+<li><strong>发布日期</strong>：2026-11-19（页面 November 19, 2026）。</li>
+<li><strong>时长</strong>：约 <strong>18 分钟</strong>。</li>
+<li><strong>要点</strong>：Performance Factory 用 Codex 自动发现和修复性能回归。四个部分：可配置工作流的任务服务、分配工作的调度循环、云端 Codex、在情况变化时唤醒 agent 的订阅。流程从告警到恢复，中间有对抗式审查来加强诊断。经验包括保护工程师的注意力、评估对 agent 的改动、把反复出现的故障变成自我修复。</li>
+<li><strong>为什么值得看</strong>：看 OpenAI 内部怎样把 agent 接进值班和修复流程，属于组织怎么交付。</li>
+</ul>
+<h5 id="paper-13-dont-let-infrastructure-slow-down-your-agent-build-claudeanthropic">13. <a href="https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build" rel="noopener">Don't let infrastructure slow down your agent build</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Alexander Bricken — <strong>Anthropic</strong>，Notes from the Field 系列，来自 forward deployed engineers 的经验。</li>
+<li><strong>发布日期</strong>：2026-12-14（页面 datePublished 2026-12-14）。</li>
+<li><strong>时长</strong>：页面标 20 min，建议 <strong>22 分钟</strong>。</li>
+<li><strong>要点</strong>：他们问了 15 位 FDE，14 位说项目开始时 agent 需要的基础设施还没就绪。一个项目的数据访问花了约五个月，另一个的生产 MCP 服务器花了约两个月。文章定义生产可用的 agent：通过一条受治理的路径访问系统、记录每次运行的完整记录、在真实业务数据上有质量 eval 结果。</li>
+<li><strong>为什么值得看</strong>：和 OpenAI 新加坡的 FDE 岗位相关，能看到企业落地时真正卡住的地方。</li>
+</ul>
+<h5 id="paper-14-anthropics-first-technical-pm-on-token-maxing-the-jagged-edge-and-living-in-the-future-dianne-penn-lennys-podcast">14. <a href="https://www.lennysnewsletter.com/p/anthropics-first-technical-pm-on" rel="noopener">Anthropic's first technical PM on token maxing, the jagged edge, and living in the future | Dianne Penn</a> — Lenny's Podcast</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-08 只在“可选加深”里列过）</li>
+<li><strong>谁</strong>：Dianne Penn — <strong>Anthropic</strong>，AI Research 和 Labs 团队的产品负责人，2023 年作为 Anthropic 第一位技术 PM 加入。</li>
+<li><strong>发布日期</strong>：2026-07-26（页面 datePublished 2026-07-26）。</li>
+<li><strong>时长</strong>：约 <strong>94 分钟</strong>（播客 RSS 5630 秒）。</li>
+<li><strong>官方 transcript</strong>：页面有 Transcript 入口，但帖子标为付费，全文能否读<strong>未确认</strong>；可以看 <a href="https://www.youtube.com/watch?v=me4BZBsHwZs" rel="noopener">YouTube 视频</a> 的字幕。</li>
+<li><strong>建议看的段落</strong>（章节来自播客 RSS）：<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=1410s" rel="noopener">23:30 Anthropic Labs 与孵化模式</a>、<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=2656s" rel="noopener">44:16 构建 eval 集</a>、<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=2868s" rel="noopener">47:48 Evals 与 PRD</a>、<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=2995s" rel="noopener">49:55 动手型领导的重要性</a>、<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=3490s" rel="noopener">58:10 Dianne 怎么用 Claude</a>、<a href="https://www.youtube.com/watch?v=me4BZBsHwZs&amp;t=4586s" rel="noopener">1:16:26 对齐、PM 角色的未来与倦怠</a>。只看这些段约 45 分钟。</li>
+<li><strong>为什么值得看</strong>：Anthropic 早期产品团队怎么运作、怎么用 eval 驱动开发、PM 角色怎么变，和你准备面试 harness 与个人 agent 团队有关。</li>
+</ul>
+<hr/>
+<h4 id="paper-4050">今天的上手（另计，约 40–50 分钟）</h4>
+<p>给自己的 agent 画一张“运行中收到消息”的处理表，对照第 1、2 条。</p>
+<ol>
+<li>列出 agent 正在工作时你可能发出的四种消息：问进度、追加要求、纠正方向、要求停止。</li>
+<li>对每一种写清楚：它应该打断当前动作吗？应该进入当前步骤还是排到下一轮？需要马上唤醒模型吗？回答要不要写进主对话历史？</li>
+<li>用 DeepSeek Harness 的两条轴来标注：目标是 next-step 还是 next-turn，是否 wakeup。</li>
+<li>再加上第 4 条的思路：哪些决定只能由人写（比如允许使用哪些机器），模型只能在这个范围内选择。</li>
+<li>写半页：你现在用的工具在这四种消息上分别怎么处理，哪里让你觉得别扭。</li>
+</ol>
+<hr/>
+<h4 id="paper-_3">查过但未纳入</h4>
+<ul>
+<li><strong>DeepSeek Harness v0.3.0-rc.4</strong>（东京时间 2026-12-17 20:52）：只改了 Bash 工具的参数兼容性，执行时可以省略 description。信息量小。</li>
+<li><strong>DeepSeek Harness · 执行主机连接进度、投屏效果</strong>（12-11、12-14 的笔记）：昨天已列为备查，仍不单列。</li>
+<li><strong>Claude · Talk instead of type（quick write、live translation）</strong>（2026-12-17）：语音输入和翻译的产品更新，没有设计说明。</li>
+<li><strong>Claude · How six teams evaluate new models</strong>（2026-12-17）：讲客户团队怎么做 eval，benchmark 和 eval 不是默认主题。</li>
+<li><strong>Inside Anthropic Episode 03 · The latest from our biology team</strong>（2026-12-17，约 10 分钟）：生物团队进展，偏离 harness 和产品交互。</li>
+<li><strong>Anthropic · Claude Conjectures 与分子生物学资助</strong>（X，东京时间 12-18 02:21）：科研资助公告。</li>
+<li><strong>OpenAI · Global post-election report</strong>（东京时间 12-18 02:00）、<strong>Public Benefit Impact Report</strong>：政策和公益报告。</li>
+<li><strong>OpenAI · Dynamic Weird Machine Programming、The judgement bubble</strong>（2026-12-15）：分别是安全研究和经济随笔，之前清单未收，但和今天主线关系弱。</li>
+<li><strong>Manus</strong>：X 上 12-17 的帖子是 Creative Studio 和视频积分活动，博客没有新的设计文章。</li>
+<li><strong>DeepSeek API</strong>：更新日志最新仍是 12-14。<strong>Import AI</strong>：最新仍是 12-07 的 484 期。</li>
+<li><strong>X 其他</strong>：Thariq 12-17 10:04 的帖子讲 agent 与创作；Greg 是一句回忆手写代码；Sam 是 GPT-6.3 Astra 展示。都不是 harness 或产品设计长帖。</li>
+<li><strong>Latent Space</strong>：12-17 的 LangChain agent engineering 一期，嘉宾不在目标公司。<strong>Lenny's</strong>：最新仍是 12-15。<strong>Dwarkesh</strong>：最新仍是 12-02。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-18（Asia/Tokyo）。条目均打开过页面或 RSS / GitHub / X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
