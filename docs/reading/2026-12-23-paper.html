@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-23</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-23-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-23</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-23">每日 AI 阅读清单 · 2026-12-23</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>会话之间开始互相说话，一个回合可以跨多次请求接着写；以及人和 agent 之间的分工，正在从“一起做”变成“人来管”。</strong></p>
+<p>对照已发清单（上一份是 2026-12-22），<strong>不重复</strong>。<strong>新</strong> = 东京时间 12-22 上午那份清单之后才公开的材料。<strong>补读</strong> = 之前没作为条目发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS 或帖子时间为准。拿不准标 <strong>未确认</strong>。</p>
+<p>按你 12-14 的要求，这份只作为内部记录；给你的是聊天里可以直接打开的链接。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 4.6 小时（条目合计 273 分钟）。</strong> 如果 Latent Space 的 Ode 那一期只看标出的几段（约 40 分钟），全天约 4.0 小时（238 分钟）。上手另计 40–50 分钟。</p>
+<p>其中 <strong>新 ≈ 47 分钟</strong>（3 条），<strong>补读 ≈ 226 分钟</strong>（11 条）。昨天之后新材料不多：Claude 让一个 Project 可以给另一个 Project 发消息，Messages API 出了可恢复消息，OpenAI 更新了 safety case 的做法，里面有一段讲他们暂停过大规模 agent 协作实验。补读用 Anthropic 12-21 的内部研究数据、一条关于撤掉实验性 advisor 的更新，以及几篇此前没发过的 DeepSeek Harness 设计笔记，接上 Session 的进行中工作怎么显示、归档会不会把还在跑的工作藏起来、压缩之后模型能不能回到被遮住的历史，以及通知唤醒的一轮会不会把上一轮提前折起来。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://claude.com/changelog/projects-can-message-each-other" rel="noopener">Claude · Projects can now message each other + 文档 “Message another project”</a></td>
+<td><strong>新</strong></td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://platform.claude.com/docs/en/build-with-claude/resumption" rel="noopener">Claude Platform · Resumable Messages</a></td>
+<td><strong>新</strong></td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-10-20-session-team-mode.zh.md" rel="noopener">DeepSeek Harness · 按 Session 选择 Team 能力</a></td>
+<td>补读</td>
+<td>6 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">OpenAI · An update on OpenAI’s approach to safety cases（重点 “Pausing experiments with large teams of agents”）</a></td>
+<td><strong>新</strong></td>
+<td>22 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://www.anthropic.com/research/ai-changing-ai-research" rel="noopener">Anthropic · How AI is changing AI research</a></td>
+<td>补读</td>
+<td>40 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://claude.com/changelog/claude-code-advisor-turns-off-by-default" rel="noopener">Claude · The experimental advisor in Claude Code turns off in January</a></td>
+<td>补读</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-11-27-session-island.zh.md" rel="noopener">DeepSeek Harness · 会话活动与会话岛</a></td>
+<td>补读</td>
+<td>14 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-09-21-archive-stops-running-session-work.zh.md" rel="noopener">DeepSeek Harness · 归档仍有工作在跑的 Session</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-10-23-session-reading-memory.zh.md" rel="noopener">DeepSeek Harness · 宿主内存中的会话阅读状态</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-07-06-recallable-compaction.zh.md" rel="noopener">DeepSeek Harness · 可回溯压缩</a></td>
+<td>补读</td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-10-29-event-triggered-automation-tasks.zh.md" rel="noopener">DeepSeek Harness · 事件触发的自动化任务</a></td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-10-11-chat-group-tree-exchanges.zh.md" rel="noopener">DeepSeek Harness · Chat 分组树位置与交互段</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-11-06-chat-history-consumption.zh.md" rel="noopener">DeepSeek Harness · Chat 历史预取与安全消费</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" rel="noopener">Latent Space · Inside Ode with Anthropic’s $1.5B AI Services Bet</a></td>
+<td>补读</td>
+<td>75 min（只看标出的几段约 40 min）</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：让两个分开的会话互相交接一次，看权限和上下文停在哪里</td>
+<td>上手</td>
+<td>另计 40–50 min</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h4 id="paper-_1">条目</h4>
+<h5 id="paper-1-projects-can-now-message-each-other-message-another-project-claudeanthropic">1. <a href="https://claude.com/changelog/projects-can-message-each-other" rel="noopener">Projects can now message each other</a> + 文档 <a href="https://code.claude.com/docs/en/claude-projects#message-another-project" rel="noopener">Message another project</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Claude 官方 changelog 与 Claude Code 文档。</li>
+<li><strong>发布日期</strong>：changelog 页写 <strong>Dec 22, 2026</strong>，标 Beta。文档页没有为这一节单独标日期。</li>
+<li><strong>时长</strong>：约 <strong>10 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：一个 Project 里的 Claude 可以给另一个 Project 里的 Claude 发消息，用来传递一个决定、问一个问题，或把工作交过去。第一次发之前，界面会把要发的消息给人看，并给出 Allow once、Always allow、Deny。Always allow 之后，这两个 Project 可以互相发消息。对方如果回复，回复出现在发出消息的那个对话里。可以在 Project settings 里关掉，关掉也会清掉 Always allow。这是把“项目”当成可以互相通信的单位，而不是只当一个会话容器。</li>
+<li><strong>和你的目标</strong>：你关心 Session 该不该由用户自己管。这里用户仍然要决定两个项目能不能互相说话，而且第一次必须看过消息。可以对照 DeepSeek 那篇“按 Session 选择 Team 能力”：协作能力挂在 Session 上，还是挂在项目之间的许可上。</li>
+<li><strong>跳到</strong>：changelog 正文很短，接着读文档的 Message another project → Stop messages between projects。同一页的 Give a project standing context 说明项目记忆、项目说明和仓库怎样跨 thread 保留上下文，可以顺带看。</li>
+</ul>
+<h5 id="paper-2-resumable-messages-claude-platform-docsanthropic">2. <a href="https://platform.claude.com/docs/en/build-with-claude/resumption" rel="noopener">Resumable Messages</a> — Claude Platform Docs（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Claude Platform 官方文档。发布由 <a href="https://x.com/ClaudeDevs/status/2135465622318596371" rel="noopener">ClaudeDevs</a> 宣布。</li>
+<li><strong>发布日期</strong>：Platform release notes 记在 <strong>December 22, 2026</strong>。ClaudeDevs 帖子时间是 2026-12-22T20:00:54Z，即东京时间 <strong>12-23 05:00</strong>。</li>
+<li><strong>时长</strong>：约 <strong>15 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：文档开头的例子是：让 Claude 写一份三万字的指南，回复在句子中间碰到长度上限。用户要的是这份指南的后半，不是重新写一份。可恢复消息让一个 assistant turn 跨多个请求。响应停在 max_tokens、服务端超时或 pause_turn 时，API 可以暂停这个回合，并返回一个 resumption token。客户端把已经完整的 block 和这个 token 发回去，Claude 从停下的地方继续。不完整的 block 由 API 在恢复时重放，客户端不用发回去。一次恢复请求自己也可能再暂停。SDK 可以代为恢复，并把多次请求的输出合成一个响应；流里不会重复暂停前已经给出的内容。每次恢复都是一次新请求，之前的 prompt 和输出按输入计费。</li>
+<li><strong>和你的目标</strong>：回合和请求不再是一一对应。harness 要保存的是“这个回合停在哪”，而不是把中断当成失败再重来。这和 Session 作为系统细节是同一类问题：连续性由系统接上，用户不必知道中间断过几次。</li>
+<li><strong>跳到</strong>：How Resumable Messages work → Resume automatically。请求和限制的细节在 <a href="https://platform.claude.com/docs/en/build-with-claude/resumption-requests" rel="noopener">Resumable Messages requests and limits</a>。</li>
+</ul>
+<h5 id="paper-3-deepseek-harness-agent-note-session-team">3. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-10-20-session-team-mode.zh.md" rel="noopener">按 Session 选择 Team 能力</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 仓库里的设计笔记。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-20。这是笔记标题里的日期，不是单独的博客发布日。</li>
+<li><strong>时长</strong>：约 <strong>6 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：以前要为一个会话打开协作，得先改共享的 profile 开关。这可能关掉另一个 Session 的能力，也在会话选项之外多出一个控件。现在根 Session 保存的选择，控制整棵树的任务工具和 Team 指引，以及根会话里的共享任务板。新 Session 默认关闭。关掉 Team 会保留日志和子智能体，再打开会恢复任务板。他们否决了“保留两个开关”，理由是用户必须为 Session 的决定去管理共享 profile 状态。</li>
+<li><strong>和你的目标</strong>：和第 1 条放在一起看。一个把协作做成 Session 自己的选择，一个让项目之间的通信先经过人的许可。</li>
+<li><strong>跳到</strong>：Problem → Decision → Alternatives considered。</li>
+</ul>
+<h5 id="paper-4-an-update-on-openais-approach-to-safety-cases-openai">4. <a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">An update on OpenAI’s approach to safety cases</a> — OpenAI</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI Safety and Alignment。</li>
+<li><strong>发布日期</strong>：页面写 <strong>December 22, 2026</strong>。OpenAI RSS 为 2026-12-22 12:00 GMT，即东京时间 <strong>12-22 21:00</strong>，在 12-22 上午那份清单之后。</li>
+<li><strong>时长</strong>：全文约 <strong>22 分钟</strong>。如果只看大规模 agent 那一节，约 8 分钟，但前后的流程也值得看。</li>
+<li><strong>为什么值得读</strong>：现在 OpenAI 每一项涉及推理的研究任务，运行前都必须有一份已批准的 safety case，并由追踪研究任务的 Control Room 自动执行。每份 case 回答三个问题：所用 checkpoint 的对齐情况、是否守住了任务边界以限制模型离开、运行中能否监控到不想要的行为。文章写明，铺开 safety case 明显拖慢了研究速度，早期有的研究者要等好几份 case 批准才能跑一个实验。</li>
+<li><strong>和你关心的多 agent</strong>：中间一节 Pausing experiments with large teams of agents 写到，9 月 8 日公布的 Navier–Stokes 结果，是让大约 10,000 个 agent 在一块共享留言板上交换想法得到的。两天后，他们暂停了这类 agent fleet 的后续研究，直到有专门的 safety case。暂停从 9 月 10 日到 10 月 20 日，将近六周。10 月 20 日恢复时先限制为 64 个并发 agent，10 月 28 日在更严的监控要求下提高到 2,048 个。文章还写，在一次用更早模型做的评估里，协作的 agent 达到了大约两倍数量、各自独立工作的 agent 相近的成功率。他们事后认为这些临时限制可能比严格必要的更保守。</li>
+<li><strong>跳到</strong>：<a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">Pausing experiments with large teams of agents</a>。脱敏的训练 safety case 是另附的 <a href="https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf" rel="noopener">PDF</a>，偏训练数据和隔离，今天可以不读。</li>
+</ul>
+<h5 id="paper-5-how-ai-is-changing-ai-research-anthropic-research">5. <a href="https://www.anthropic.com/research/ai-changing-ai-research" rel="noopener">How AI is changing AI research</a> — Anthropic Research</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Anthropic。页面没有列出个人作者。</li>
+<li><strong>发布日期</strong>：页面写 <strong>Published Dec 21, 2026</strong>。</li>
+<li><strong>时长</strong>：正文约 <strong>40 分钟</strong>。附录可以不读。</li>
+<li><strong>为什么值得读</strong>：中位研究者在 AI agent 上的花费，按 API 标价计，约为 1 月的 100 倍。花费越来越集中在重度用户：90 分位研究者的花费，从今年上半年约为中位数的 4 到 5 倍，到 11 月底变为 11 倍。到 11 月底，约一半 AI 研发工作处在 AL4：人给出高层方向并监督，AI 把任务推进到完成。没有任何领域已经完全自动化。10 月，分析和构建类任务约 75% 在 AL4 及以上，而“决定下一步做什么”这类任务只有 14%。按任务类型拆开，10 月在 AL4 及以上的比例是：分析 78%、构建 74%、沟通 70%、运行 64%、设计 32%、决定 14%。目标清楚的工作更容易被自动化：10 月，定义最清楚的工作有 78% 在 AL4 及以上，最模糊的只有 14%。人仍然决定多数 agent 的产出能否进入生产，也会在 agent 卡住时介入，但比 1 月更少介入、更多把决定交出去。</li>
+<li><strong>和你的目标</strong>：这是目标公司内部、关于人和 agent 怎么分工的一手数据。对产品判断有用的不是花费倍数，而是“决定下一步”和“目标模糊的工作”自动化得慢。harness 如果要帮人，帮的可能正是这两处。</li>
+<li><strong>跳到</strong>：<a href="https://www.anthropic.com/research/ai-changing-ai-research#humans-are-increasingly-acting-as-managers-of-agents-and-no-area-is-fully-automated" rel="noopener">Humans are increasingly acting as managers of agents</a> → <a href="https://www.anthropic.com/research/ai-changing-ai-research#automation-by-rd-task-type" rel="noopener">Automation by R&amp;D task type</a> → <a href="https://www.anthropic.com/research/ai-changing-ai-research#humans-direct-at-a-high-level-and-are-shifting-away-from-the-crispest-work" rel="noopener">Humans direct at a high level</a>。附录 A 讲 agent 能独自完成多长的任务，有时间再看。</li>
+</ul>
+<h5 id="paper-6-the-experimental-advisor-in-claude-code-turns-off-in-january-claudeanthropic">6. <a href="https://claude.com/changelog/claude-code-advisor-turns-off-by-default" rel="noopener">The experimental advisor in Claude Code turns off in January</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Claude 官方 changelog。</li>
+<li><strong>发布日期</strong>：页面写 <strong>Dec 21, 2026</strong>，标 Deprecated。</li>
+<li><strong>时长</strong>：约 <strong>5 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：从 2027 年 1 月 5 日起，通过 Anthropic 自己的 API 和应用使用 Claude Code 时，实验性的 advisor 会关闭，暂时还能用环境变量打开。理由是：自引入 advisor 以来模型能力强了很多，多数任务不再需要第二个模型的意见。如果仍想要更强模型的第二意见，可以让 Claude 用那个模型开一个 subagent。</li>
+<li><strong>和你的目标</strong>：这是 harness 里的一层辅助，因为模型变强而被默认拿掉。可以和 12-22 发过的 prompt-audit / harness-audit 对照：那些审计找的就是新模型已经不需要的指示和变通。</li>
+<li><strong>跳到</strong>：全文很短，读完即可。</li>
+</ul>
+<h5 id="paper-7-deepseek-harness-agent-note">7. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-11-27-session-island.zh.md" rel="noopener">会话活动与会话岛</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-11-27。</li>
+<li><strong>时长</strong>：约 <strong>14 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：会话面板标题栏上的开关，以前只能表示“有东西在运行”。每个分栏画一个小圆点，人必须打开面板，才知道哪个分栏忙、有多少工作在跑。子智能体和后台任务又各自用自己的数据画自己的行，面板之外没有统一的办法列出这些工作。现在会话面板插件提供 sessionPanelActivities 服务，每一类工作注册一项活动。会话岛显示在标题栏开关上，只留下此刻正在进行的工作，已经结束的结果和空闲条目不在上面。名字取自灵动岛。</li>
+<li><strong>和你的目标</strong>：Session 里同时有子智能体和后台任务时，人怎么知道现在还有什么在跑，而不必自己打开每一栏去看。这是把运行状态收成一个系统投影。</li>
+<li><strong>跳到</strong>：问题 → 决定。后面关于宽度过渡和样式的段落可以略读。</li>
+</ul>
+<h5 id="paper-8-deepseek-harness-agent-note-session">8. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-09-21-archive-stops-running-session-work.zh.md" rel="noopener">归档仍有工作在跑的 Session</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-09-21。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：归档原本只改可见性。回合中途被归档的 Session 会在看不见的地方继续跑，而归档行又不画状态点。现在的规则是：归档绝不隐藏正在运行的工作。没有要求停止工作的归档，遇到仍有活动的 Session 会被拒绝。调用方要求停止时，先写入归档，再停止，这样停止引起的唤醒也会被已归档状态拦住。停止走和停止按钮同一条取消路径。已归档的 Session 不再跑模型步骤。</li>
+<li><strong>和你的目标</strong>：用户做了一个“收起来”的动作，系统不能因此把还在跑的工作藏掉。这是交互语义和运行状态必须对齐的例子。</li>
+<li><strong>跳到</strong>：问题 → 决策。</li>
+</ul>
+<h5 id="paper-9-deepseek-harness-agent-note">9. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-10-23-session-reading-memory.zh.md" rel="noopener">宿主内存中的会话阅读状态</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-23。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：连到同一宿主的多个前端，需要一致的阅读提醒，包括所有前端都离线时结束的轮次。自动确认已读，不能清掉还没看到的完成提醒，也不能清掉手动标的未读。阅读行为不能改变模型历史。宿主在内存里为每个会话保存一条阅读记录，自己从 turn/end 取得最近结束的轮次。他们否决了把阅读事件写进会话日志，因为那会把使用者的意图混进模型历史。也否决了只放在前端内存或本地存储，因为浏览器和 Desktop 前端需要共同的权威状态。当前实现不跨宿主重启保留，重启后已有历史视为已读。</li>
+<li><strong>和你的目标</strong>：已读、未读是人的状态，不是模型上下文。放在哪里，决定了多个界面能不能看到同一件事。</li>
+<li><strong>跳到</strong>：问题 → 宿主记录 → 自动确认 → 考虑过的替代方案。包结构和前端依赖规则可以略读。</li>
+</ul>
+<h5 id="paper-10-deepseek-harness-agent-note">10. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-07-06-recallable-compaction.zh.md" rel="noopener">可回溯压缩：索引检查点、状态检查点与会话内历史回溯</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: proposed，是提案，不是已实现说明。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-07-06。</li>
+<li><strong>时长</strong>：约 <strong>20 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：压缩对模型当前看到的上下文是不可逆的。摘要没有指向被它遮住的原文，模型也没有工具能把那段重新读出来，尽管只追加的日志里原文还在。笔记认为，一份摘要同时承担了两个冲突的角色：索引需要冻结、按时间排序、成本低；工作记忆需要全局视图、能重新排优先级、可以改。提案把检查点拆成两类。冻结的索引检查点用两三行说明发生了什么，再用一行关键词留下确切的错误字符串、值和配置键，页脚由代码写上被遮住的区间和取回方式，模型不写这些指针。另有一份可变的状态检查点，作为工作记忆。模型可以通过 history_read 和 history_search 回到被遮住的区段。他们否决了“什么都不做，靠恢复或 fork 补救”，因为那会把恢复变成人工操作。风险里写明：回溯是学来的行为，没训练过的模型会很少用它。</li>
+<li><strong>和你的目标</strong>：智能 Session 如果要把历史留在系统里，模型丢掉的细节应该还能被系统找回来，而不是让用户重新开一段对话。这篇把“摘要”和“还能回去读”分开了。</li>
+<li><strong>跳到</strong>：问题 → 提案（冻结的索引检查点、状态检查点）→ 考虑过的替代方案里“由模型编写指针”和“什么都不做”两条 → 风险。验收标准可以略读。</li>
+</ul>
+<h5 id="paper-11-deepseek-harness-agent-note">11. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-10-29-event-triggered-automation-tasks.zh.md" rel="noopener">事件触发的自动化任务</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: proposed。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-29。</li>
+<li><strong>时长</strong>：约 <strong>18 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：自动化任务以前只能按时间运行。改成响应变化之后，有两个新问题。多数观察里没有值得花一个模型轮次的内容；如果每次都交给模型，并指望模型自己保持安静，每次轮询都要花一轮。事件内容又是别人写的，比如评论、评审、消息，这类内容启动的轮次仍按所在会话的权限运行，所以必须和用户的指令分开交给模型。提案把任务拆成指令、带来源参数的来源、会话模式。时间只是来源之一。观察经过三层，只有最后一层调用模型：来源提供方报告发生了什么，事件触发器用代码判断这次变化和本任务是否相关，只有候选事件才交给 agent。任务可以投递到指定会话、每次触发新建会话，或首次新建之后复用。</li>
+<li><strong>和你的目标</strong>：个人 agent 要长期自己跑，关键之一是“什么时候值得叫醒模型”，以及外来内容不能直接变成用户指令。这篇把过滤放在模型之前。</li>
+<li><strong>跳到</strong>：问题 → 提案里的三层表 → 会话。后面的细节可以略读。</li>
+</ul>
+<h5 id="paper-12-deepseek-harness-agent-notechat">12. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-10-11-chat-group-tree-exchanges.zh.md" rel="noopener">Chat 分组树位置与交互段</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-10-11。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：「下次发送时收起」原本只让已加载时间线的最后一个 Turn 保持展开。由通知唤醒的 Turn，比如子 agent 完成、定时任务、后台作业，不是这个客户端提交的。它一出现，上一轮就被当成历史折叠。现在通知不算正文，也不算用户消息。底部从“最后一个 Turn”改成“最新交互段”。只有被认领的真人输入才开启一个交互段。结果是：通知唤醒的 Turn 不再折叠前面的 Turn；真人下一次普通输入时，整个交互段才一起折叠。</li>
+<li><strong>和你的目标</strong>：agent 自己醒来继续做事时，界面不该把人正在看的上一轮收起来。这是系统区分“人开始了新的一段”和“系统自己推进了一轮”。</li>
+<li><strong>跳到</strong>：Problem → Decision → 为什么标开头而不是标通知。</li>
+</ul>
+<h5 id="paper-13-deepseek-harness-agent-notechat">13. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/proposed/feature/2026-11-06-chat-history-consumption.zh.md" rel="noopener">Chat 历史预取与安全消费</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: proposed。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-11-06。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么值得读</strong>：只有“加载更早”按钮时，读者必须先到已加载历史的开头再点。提前请求能少打断，但请求发出时适合加载，返回时不一定适合把历史插到前面：读者可能正在拖动、切换目标，或碰上折叠动画。提案把历史请求和消费分开。客户端 Session 最多保留一页还没消费的数据，由 Chat 决定何时发布。数据存成新页，而不是旧窗口的快照，所以等待期间不挡住末尾的流式输出。自动加载在冲突时退回按钮，不假装所有状态都能自动接上。</li>
+<li><strong>和你的目标</strong>：长 Session 的阅读位置是界面问题，不该变成用户反复点“加载更早”。这篇把“先取回来”和“什么时候插进去”分开。</li>
+<li><strong>跳到</strong>：Problem → Proposal → 手动与自动加载。技术细节另有一篇，今天不必读。</li>
+</ul>
+<h5 id="paper-14-inside-ode-with-anthropics-15b-ai-services-bet-eddie-siegel-hugh-wimberly-latent-space">14. <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" rel="noopener">Inside Ode with Anthropic’s $1.5B AI Services Bet — Eddie Siegel &amp; Hugh Wimberly</a> — Latent Space</h5>
+<ul>
+<li><strong>标签</strong>：补读（12-07 只在“可选加深”里列过，没有作为条目发过）</li>
+<li><strong>谁</strong>：Eddie Siegel，Ode 的 CTO 和联合创始人；Hugh Wimberly，Ode 的 staff software engineer。页面介绍说，Anthropic 在 5 月选择 Fractional AI 作为其新服务业务所围绕的团队，Ode 在 7 月成立。嘉宾不是 Anthropic 员工，但是 Anthropic 参与组建的服务公司。</li>
+<li><strong>发布日期</strong>：页面写 Dec 4，结构化数据为 2026-12-04。</li>
+<li><strong>时长</strong>：页面标 <strong>75 min</strong>。<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo" rel="noopener">视频</a>。</li>
+<li><strong>官方 transcript</strong>：有。页面写 Read transcript，并注明是根据修订后的音频自动转录。</li>
+<li><strong>为什么值得读</strong>：这期讲的是代码变便宜之后，服务业务怎么接项目、怎么保持小团队、怎么定价。页面摘要里有几件具体的事：Ode 接手过一个原来有 30 多人的服务项目，交接源码时对方发来的是一份 Word 文档；他们不打算做平台，认为模型就是平台；按结果定价在实际中会变乱；按小时收费的公司有麻烦。对你关心的商业化和“发明怎样进入日常使用”，这比功能发布更接近组织怎么交付。</li>
+<li><strong>建议看的段落</strong>（时间来自页面跳转）：<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=1992s" rel="noopener">33:12 为什么和实验室合作</a>、<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2693s" rel="noopener">44:53 FDE 不是 Palantir 那种版本</a>、<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2977s" rel="noopener">49:37 小团队</a>、<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3031s" rel="noopener">50:31 按结果定价</a>、<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3749s" rel="noopener">1:02:29 模型就是平台</a>。</li>
+<li><strong>跳到</strong>：先看上面几段。起源和私募股权两段可以后补。</li>
+</ul>
+<hr/>
+<h4 id="paper-4050">今天的上手（另计 40–50 分钟）</h4>
+<p>开两个分开的会话或项目，各给一件相关但不同的小事。然后只做一件事：让其中一个把一个决定交给另一个，再让对方回一句。</p>
+<p>记下三件事：</p>
+<ol>
+<li>交接之前，有没有人被问到“要不要发”。</li>
+<li>对方收到的是你的原话，还是被压缩过的转述。</li>
+<li>回复出现在哪一边，你要不要自己去另一个会话里找。</li>
+</ol>
+<p>如果手边的工具不能让两个会话互相发消息，就自己把一边的结论复制到另一边，仍然记下第 2 和第 3 点。这对应第 1 条的项目互发消息，以及第 3 条里协作能力挂在哪个 Session 上。如果还有时间，把第 7 条的问题也记一笔：交接进行时，界面有没有告诉你另一边还在跑。</p>
+<hr/>
+<h4 id="paper-_2">看过但今天不收</h4>
+<ul>
+<li><strong>OpenAI · The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</strong>（RSS 为 2026-12-22 19:00 GMT，即东京时间 12-23 04:00）：垂直产品更新，没有 harness 或交互设计说明。同一时段的 Excel、Word、PowerPoint 加载项共享 ChatGPT 历史，是功能帖。</li>
+<li><strong>OpenAI · GPT-Ada 与游戏开发、Voyager 面向工作室开放</strong>：游戏和合作项目展示。</li>
+<li><strong>Claude · artifacts 可以使用摄像头和麦克风</strong>（ClaudeDevs，东京时间 12-23 06:08）：产品能力更新，没有设计说明。</li>
+<li><strong>Anthropic · METR 嵌入式评估的首批发现</strong>（Sam McCandlish 的长帖，东京时间 12-23 04:17）：监控和对齐评估，偏离今天的 harness / 交互主线。</li>
+<li><strong>Anthropic · Will Claude discover dark matter?</strong>（2026-12-22）：科研客座文章。</li>
+<li><strong>Anthropic · Piloting a speed limit on AI self-improvement</strong>：12-22 已看过，偏治理。今天补的是同日的研究数据文章。</li>
+<li><strong>Manus</strong>：博客列表最新仍是 12-08 的客户故事。X 上 12-22 是节日礼品和视频剪辑 benchmark，没有新的设计文章。</li>
+<li><strong>DeepSeek Harness</strong>：master 最新提交仍是东京时间 12-17 20:31；最新 release 仍是 v0.3.0-rc.4。</li>
+<li><strong>DeepSeek API</strong>：更新日志最新仍是 12-14。</li>
+<li><strong>Latent Space</strong>：12-22 的 AINews 是新闻汇总；12-21 的 YC 一期嘉宾不在目标公司。<strong>Lenny’s</strong>：12-22 是创作者经济，不在范围内。<strong>Dwarkesh</strong>：12-22 的 Sergey Levine 一期讲机器人。<strong>Lex Fridman</strong>：最新仍是 12-20 已发的 #507。</li>
+<li><strong>Dwarkesh · Ajeya Cotra 谈 OpenAI agent swarm</strong>（2026-09-01）：12-07 只在“可选加深”里列过。内容以一次安全事件的调查为主，今天不作为补读。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-23（Asia/Tokyo）。条目均打开过页面、RSS、GitHub 或 X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
