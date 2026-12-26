@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paper · 2026-12-24</title>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 3px solid #333; padding-bottom: 15px; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #e0e0e0; }
+        h3 { color: #34495e; margin-top: 25px; }
+        h4 { color: #34495e; margin-top: 20px; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+        td, th { padding: 10px; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f8fa; }
+        code { background: #f6f8fa; padding: 2px 6px; border-radius: 3px; font-family: monospace; }
+        blockquote { border-left: 4px solid #ddd; padding-left: 20px; color: #666; margin: 20px 0; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 30px 0; }
+        ul, ol { margin: 15px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+    
+        /* --- additions for the stitched reading homepage (base style = ai-builder-daily report) --- */
+        .muted { color: #57606a; }
+        .day-toc { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 18px; margin: 20px 0 30px; }
+        .day-toc ol { margin: 6px 0 0; padding-left: 24px; }
+        .day-toc li { margin: 4px 0; }
+        .source { margin-top: 50px; }
+        .source-label { background: #1a1a1a; color: #fff; border: none; padding: 12px 18px; border-radius: 6px; margin-top: 60px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+        .source-label .meta { font-size: 0.6em; font-weight: normal; color: #ddd; }
+        .source-label .meta a { color: #fff; text-decoration: underline; }
+        .source-body { overflow-wrap: anywhere; word-break: break-word; }
+        .source-body h3 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 8px; margin-top: 30px; font-size: 1.5em; }
+        .source-body h4 { color: #2c3e50; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; margin-top: 36px; font-size: 1.3em; }
+        .source-body blockquote > blockquote { margin: 10px 0; }
+        pre { background: #f6f8fa; padding: 12px; overflow-x: auto; border-radius: 4px; }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .back-top { position: fixed; right: 14px; bottom: 14px; background: #1a1a1a; color: #fff; padding: 8px 12px; border-radius: 20px; font-size: 0.85em; opacity: 0.85; }
+        .back-top:hover { text-decoration: none; opacity: 1; }
+        .past h2 { margin-top: 60px; }
+        @media (max-width: 600px) {
+            body { padding: 20px 14px; font-size: 16px; }
+            h1 { font-size: 1.6em; }
+            .source-label { padding: 10px 14px; }
+            td, th { padding: 6px; }
+            .back-top { right: 8px; bottom: 8px; }
+        }
+</style>
+</head>
+<body id="top">
+<p><a href="2026-12-24-index.html#src-paper">← 返回每日阅读首页</a></p>
+<h2 class="source-label">Paper · 2026-12-24</h2>
+<div class="source-body">
+<h3 id="paper-ai-2026-12-24">每日 AI 阅读清单 · 2026-12-24</h3>
+<blockquote>
+<p>给 getup：约 <strong>5 小时</strong>。范围仍是 <strong>OpenAI / Anthropic / Manus / DeepSeek / OpenAI 新加坡</strong> 的现职与校友一手材料。</p>
+<p>今天的主线：<strong>人怎么把活交给 agent，以及 agent 跑起来以后，人中途插话、停下、再接着推，界面和 harness 各自怎么接住。</strong></p>
+<p>对照已发清单（上一份是 2026-12-23），<strong>不重复</strong>。<strong>新</strong> = 东京时间 12-23 上午那份清单之后才公开的材料。<strong>补读</strong> = 之前没作为条目发过、但值得补的高质量旧材料。
+日期以页面可见日期、RSS、GitHub 提交时间或帖子时间为准。拿不准标 <strong>未确认</strong>。</p>
+<p>按你 12-14 的要求，这份只作为内部记录；给你的是聊天里可以直接打开的链接。</p>
+</blockquote>
+<p><strong>今日推荐路径 ≈ 4.9 小时（条目合计 292 分钟）。</strong> 如果 a16z 的 Ronnie Chatterji 那一期只听和 agent 组织方式有关的部分（约 40 分钟），全天约 4.2 小时。上手另计 40–50 分钟。</p>
+<p>其中 <strong>新 ≈ 79 分钟</strong>（4 条），<strong>补读 ≈ 213 分钟</strong>（9 条）。昨天之后的新材料：Boris Cherny 发了一条 12 点的长线程，讲他现在怎么用 Claude Code；OpenAI 把内部用来审 PR、查 CI 的 agent 做成 Agents API beta 里的三个预制 agent；DeepSeek Harness 在 12-17 之后恢复提交，发了 v0.3.0-rc.5 和 v0.4.0-alpha.1，里面有压缩检查点的形式变化，以及停止之后排队消息怎么继续。</p>
+<hr/>
+<h4 id="paper-5h">今日推荐路径（约 5h）</h4>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>材料</th>
+<th>标签</th>
+<th>建议用时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://x.com/bcherny/status/2135821781680509089" rel="noopener">Boris Cherny · 我现在怎么用 Claude Code（12 点线程）</a></td>
+<td><strong>新</strong></td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise" rel="noopener">Claude · Claude projects are now in beta on Team and Enterprise plans</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://x.com/OpenAIDevs/status/2135824420178682339" rel="noopener">OpenAI Developers · Agents API 三个预制 agent + 发布线程和视频</a></td>
+<td><strong>新</strong></td>
+<td>30 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1" rel="noopener">DeepSeek Harness · v0.4.0-alpha.1 发布说明（含停止后继续发送队列）</a></td>
+<td><strong>新</strong></td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.zh.md" rel="noopener">DeepSeek Harness · 压缩检查点改为引用近期对话 + 摘要请求的输出空间</a></td>
+<td><strong>新</strong></td>
+<td>14 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-20-auxiliary-models.zh.md" rel="noopener">DeepSeek Harness · 各项任务独立选用模型</a></td>
+<td>补读</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-06-18-session-surface.zh.md" rel="noopener">DeepSeek Harness · 会话 surface</a></td>
+<td>补读</td>
+<td>22 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-06-30-event-domain-semantics.zh.md" rel="noopener">DeepSeek Harness · 事件域语义</a></td>
+<td>补读</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-19-agent-request-finish-event.zh.md" rel="noopener">DeepSeek Harness · 每次结束的模型请求尝试都走同一个 loop 事件</a></td>
+<td>补读</td>
+<td>16 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td>DeepSeek Harness · 排队消息转为插话、transcript 标出来源、去掉 steer 入口</td>
+<td>补读</td>
+<td>40 min</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-09-17-persistent-plan-cards.zh.md" rel="noopener">DeepSeek Harness · 常驻计划卡片与侧边栏阅读</a></td>
+<td>补读</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://developers.openai.com/blog/codex-as-a-platform" rel="noopener">OpenAI Developers · Codex as a platform: build on the open agent harness</a></td>
+<td>补读</td>
+<td>18 min</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m" rel="noopener">a16z · The Path to AGI Runs Through the Enterprise（Ronnie Chatterji，OpenAI）</a></td>
+<td>补读</td>
+<td>79 min（只听相关部分约 40 min）</td>
+</tr>
+<tr>
+<td>—</td>
+<td>今天的上手：同一条运行中的任务，分别用“排队”和“插话”各发一次补充要求</td>
+<td>上手</td>
+<td>另计 40–50 min</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h4 id="paper-_1">条目</h4>
+<h5 id="paper-1-boris-cherny-claude-code-x">1. <a href="https://x.com/bcherny/status/2135821781680509089" rel="noopener">Boris Cherny · 我现在怎么用 Claude Code</a> — X 线程</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：Boris Cherny，Anthropic，Claude Code 的创建者。线程开头写 “I created Claude Code in 2024”。</li>
+<li><strong>发布日期</strong>：帖子时间 2026-12-23T19:36:09Z，即北京时间 <strong>12-24 03:36</strong>（东京时间 04:36）。</li>
+<li><strong>时长</strong>：线程正文 12 点，约 <strong>25 分钟</strong>。后面他回复读者的几条值得一起看，另加约 5 分钟。</li>
+<li><strong>为什么和你有关</strong>：这是 Claude Code 负责人自己描述的用法变化，直接对应 harness 和交互怎么随模型能力改。要点：</li>
+<li>1/：95% 的工作在 Projects，5% 在 Tag。以前是一堆终端标签页、同一仓库的多个 checkout，注意力被切碎。现在给 Project 一个大任务，Claude 自己编排 subagent，需要帮助时才上来找他。</li>
+<li>2/：大约六个月前把工作全部搬到云端，本地只留给只能在本机做的事。</li>
+<li>3/：全部用 auto mode，由第二个 Claude 判断工具调用能不能放行。</li>
+<li>4/：给 Claude 一个端到端检查自己工作的办法，最好写成叫 verify 的 skill。他说这是一年前就成立、现在仍然成立的一条。</li>
+<li>5/：大量用 routines 做维护类任务，比如删死代码、修 flaky tests、更新文档。</li>
+<li>6/：告诉 Claude 想要什么，但不要规定步骤。他给了同一个目标的坏提示和好提示。</li>
+<li>8/：把产品原则、设计原则和威胁模型写进仓库的 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md。他说没有威胁模型时，Claude 可能假设最坏情况而过于保守。</li>
+<li>9/：Anthropic 内部大部分 code review、stewarding 和 PR approval 由 Claude 完成。</li>
+<li>12/：去要那些你以为太难的事。</li>
+<li><strong>回复里的补充</strong>：<a href="https://x.com/bcherny/status/2135829829660647748" rel="noopener">不再使用单独的 agent，让 Claude 自己决定</a>；<a href="https://x.com/bcherny/status/2135852965693190250" rel="noopener">先删掉 CLAUDE.md 和其他脚手架，看最新模型自己能做到哪，再一点点加回来</a>；<a href="https://x.com/bcherny/status/2135825307089485913" rel="noopener">按产品建 Project，也会为某个工作流建临时 Project</a>。</li>
+<li><strong>跳转</strong>：从线程第 1 条顺序读到 12/。</li>
+<li><strong>上手</strong>：挑一个你自己的仓库，按 4/ 写一个 verify skill，再按 6/ 把一个维护任务改写成“高层次”的说法，比较结果。</li>
+</ul>
+<h5 id="paper-2-claude-projects-are-now-in-beta-on-team-and-enterprise-plans-claudeanthropic">2. <a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise" rel="noopener">Claude projects are now in beta on Team and Enterprise plans</a> — Claude（Anthropic）</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Claude 官方文章。</li>
+<li><strong>发布日期</strong>：Claude 文章 RSS 为 2026-11-30。文章页正文没有单独标出日期。</li>
+<li><strong>时长</strong>：约 <strong>8 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：Boris 说他现在大部分工作在 Projects。这篇解释新 Project 的结构：每个新 Project 有一个主对话，叫 coordinator，你描述工作，Claude 把各项请求分到各自的 thread 并行执行。以前的 projects 是把聊天、文件和说明放在一起的文件夹，现在改名为 classic projects。可以对照昨天发过的“Projects can now message each other”。</li>
+<li><strong>跳转</strong>：从 “What changes for Team and Enterprise members” 看起。</li>
+</ul>
+<h5 id="paper-3-openai-developers-agent-ci-diagnosiscode-reviewsecurity-review">3. <a href="https://x.com/OpenAIDevs/status/2135824420178682339" rel="noopener">OpenAI Developers · 三个预制 agent 的发布线程</a> + 文档 <a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis" rel="noopener">CI diagnosis</a>、<a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review" rel="noopener">Code review</a>、<a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review" rel="noopener">Security review</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：OpenAI Developers。文档写这些预制 agent 沿用了 OpenAI 内部工具里的 prompts、skills 和配置。</li>
+<li><strong>发布日期</strong>：线程时间 2026-12-23T19:46:38Z，即北京时间 <strong>12-24 03:46</strong>（东京时间 04:46）。三页文档本身没有标日期。</li>
+<li><strong>时长</strong>：线程约 5 分钟，附带视频约 <strong>9 分钟</strong>；三页文档合计约 <strong>16 分钟</strong>。共约 <strong>30 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：这是 OpenAI 把内部 harness 里的做法公开成可定制模板。三个 agent 都只读 GitHub，只写报告，不运行代码、不评论、不重跑、不合并。</li>
+<li>CI diagnosis：给仓库和一次已完成的 GitHub Actions run ID。它找第一个相关错误，并检查同样条件下更早的运行是否也这样失败。文档写明，一次重试成功不能证明测试是 flaky。</li>
+<li>Code review：对比 merge base 和 PR head，沿着同一输入在两个版本里追踪。报告按影响排序，并列出需要人来决定的事项和没读到的路径。审查前后会核对 base、head 和文件数，变了就停。</li>
+<li>Security review：看谁能碰到改动的代码、可能获得什么新权限、哪些防护仍然有效，并标出缺失的证据。</li>
+<li>自定义：subagent 默认关闭。要拆开一次大审查，可以打开 multi-agent。文档还写，要做一次独立的二次审查，应另开 session，并把第一份报告作为草稿放进去；只打开 subagent 不会自动开始这次二次审查。</li>
+<li><strong>视频</strong>：帖子附带约 9 分钟视频。本次没有观看视频内容，视频里讲了什么以帖子文字和文档为准，<strong>未确认</strong>。</li>
+<li><strong>跳转</strong>：文档各看开头说明和 “Customize” 一节即可，接入 GitHub 的步骤可以略读。</li>
+</ul>
+<h5 id="paper-4-deepseek-harness-v040-alpha1-deepseek-harness">4. <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1" rel="noopener">DeepSeek Harness v0.4.0-alpha.1</a> — DeepSeek Harness</h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：DeepSeek Harness 官方 release。</li>
+<li><strong>发布日期</strong>：release 时间 2026-12-23T13:54:27Z，即北京时间 <strong>12-23 21:54</strong>（东京时间 22:54）。同一天稍早的 <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5" rel="noopener">v0.3.0-rc.5</a>（北京时间 12-23 16:33）只有 pwsh 参数和后台状态显示的小改动，不单列。</li>
+<li><strong>时长</strong>：约 <strong>10 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：和交互直接相关的几条：</li>
+<li>停止之后，如果还有排队消息，输入框主按钮会变成“继续发送队列”，按原来的顺序唤醒 agent，不插入新消息。对应提交在北京时间 12-23 14:39。</li>
+<li>CUA 在等待审批、提问或方案评审时显示暂停状态，并新增状态提示。</li>
+<li>新增辅助模型配置，标题、翻译、时间线和自动审查可以按任务选模型。设计理由见第 6 条。</li>
+<li>会话面板的后台任务列表不再显示还没转入后台的前台命令。</li>
+<li>重构 Session fork，修复崩溃后创建的分支包含崩溃轮次的问题。</li>
+<li><strong>跳转</strong>：先看“新增功能”和“体验优化”，接口迁移部分可以略过。</li>
+</ul>
+<h5 id="paper-5-deepseek-harness">5. DeepSeek Harness · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.zh.md" rel="noopener">压缩检查点改为引用近期对话</a> + <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/upgrade-guide/v0.3.0-rc.4/compaction-summary-output-room/guide.zh.md" rel="noopener">摘要请求按模型窗口检查输出空间</a></h5>
+<ul>
+<li><strong>标签</strong>：新</li>
+<li><strong>谁</strong>：DeepSeek Harness 升级指南。v0.4.0-alpha.1 的发布说明写了同一组变化：“替换全部已应答历史并引用近期对话，摘要请求放不下时缩小和重试，输出超上限时尝试调低和重试。”</li>
+<li><strong>发布日期</strong>：检查点形式的合并提交在北京时间 <strong>12-22 15:52</strong>，摘要退避的合并也在同一时刻。这些提交在 12-23 上午那份清单之后进入 master（master 在 12-17 之后一度没有新提交，12-23 恢复）。升级指南页面本身没有单独标日期。</li>
+<li><strong>时长</strong>：两篇合计约 <strong>14 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：压缩以前把最新一段消息原样留在检查点之后。现在默认把截至最后一条助手消息及其工具结果的已应答历史，全部换成一个检查点，再在检查点后面用文本引用近期消息和工具步骤。长工具参数和长工具结果会被截去中段，错误的工具调用和推理不引用。<code>retainTail: true</code> 可以回到保留原文尾部的旧形式。另一篇讲摘要请求放不下时，先截短请求里的长工具结果，再从最旧的消息开始省略，连续失败后暂停。这是“压缩后模型看到什么”的具体取舍，可以和 12-23 发过的“可回溯压缩”对照。</li>
+<li><strong>跳转</strong>：两篇都看“变更”一节，“迁移”可以略过。</li>
+</ul>
+<h5 id="paper-6-deepseek-harness-agent-note">6. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-20-auxiliary-models.zh.md" rel="noopener">各项任务独立选用模型并共用一个辅助模型默认值</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-12-20。该文件加入仓库的提交在北京时间 12-22 22:15。</li>
+<li><strong>时长</strong>：约 <strong>8 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：标题、翻译、时间线这类重复的后台请求可以共用一个较便宜的辅助模型，但自动审查能授权完全访问，所以默认跟随主模型。笔记还写到，适配器报错时停止本次操作，因为换账号可能改变接收输入和付费的一方。这是“哪些后台调用可以交给便宜模型，哪些不行”的产品边界。</li>
+</ul>
+<h5 id="paper-7-deepseek-harness-agent-note-surface">7. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-06-18-session-surface.zh.md" rel="noopener">会话 surface：事件日志上的有序投影</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-06-18。</li>
+<li><strong>时长</strong>：约 <strong>22 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：这是 Session 底层的一篇。事件日志是权威记录，surface 是从日志派生出来的有序投影，模型看到的消息由它产出。压缩这类操作通过 replace 把一段 surface 换掉，被遮住的事件仍留在日志里。和你关心的“智能 Session”以及压缩后能不能回到历史直接相关。</li>
+<li><strong>跳转</strong>：看“决策”里的 Append / Replace 两种操作，后面的持久化和崩溃恢复可以略读。</li>
+</ul>
+<h5 id="paper-8-deepseek-harness-agent-noteagent">8. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/architecture/2026-06-30-event-domain-semantics.zh.md" rel="noopener">事件域语义——会话是事实日志，agent 是实时事件通道</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-12-13。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-06-30。</li>
+<li><strong>时长</strong>：约 <strong>12 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：把事件分成三类：<code>session/*</code> 是持久、可回放的事实日志；<code>agent/*</code> 是运行时的实时信号和拦截；<code>tools/*</code> 是工具流水线。轮次和步骤边界只作为会话事件存在，不再镜像成 agent 事件。适合用来判断一个 harness 里“什么该存下来，什么只是当下的信号”。</li>
+</ul>
+<h5 id="paper-9-deepseek-harness-agent-note-loop">9. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/implemented/architecture/2026-12-19-agent-request-finish-event.zh.md" rel="noopener">每次结束的模型请求尝试都走同一个 loop 事件</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-12-19。该文件加入仓库的提交在北京时间 12-19 22:20。</li>
+<li><strong>时长</strong>：约 <strong>16 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：以前只有失败的请求会交给插件处理。回复因为输出上限被截断时，压缩插件想丢掉这条回复、缩小上下文再试，只能把结束伪装成失败。现在每次结束的尝试都经过 <code>agent/request-finish</code>，插件可以要求重试，被丢掉的尝试记为 <code>assistant/attempt</code>。笔记把几种替代方案为什么不行写得很具体，包括日志顺序会误导回放。</li>
+</ul>
+<h5 id="paper-10-deepseek-harness">10. DeepSeek Harness · 中途插话在界面上的几次调整</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness 设计笔记。</li>
+<li><strong>材料</strong>：</li>
+<li><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-07-30-web-queue-steer-action.zh.md" rel="noopener">将 Web 已排队消息转为活动轮次的 steering（中途引导）</a>，文件名日期 2026-07-30，约 18 分钟。</li>
+<li><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-08-04-web-context-source-and-steer-marks.zh.md" rel="noopener">Web transcript 标出上下文来源、召回与 steering</a>，文件名日期 2026-08-04，约 14 分钟。</li>
+<li><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/simplification/2026-07-31-web-ui-no-steer-entry-or-interjection-chrome.zh.md" rel="noopener">Web UI 去掉 steer 入口与插话 chrome</a>，文件名日期 2026-07-31，约 8 分钟。</li>
+<li><strong>时长</strong>：合计约 <strong>40 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：这三篇连起来是一段交互设计的来回。7-31 去掉了 Web 上的 steer 入口和“插话”标注，因为当时 composer 并不能 steer。7-30 给排队中的消息加了“插话发送”，把一条排队消息改成当前轮次的引导，并且规定如果插话窗口已经关上，原消息留在队列里继续走，不报失败。8-04 重新给插话加上标注，并让注入的上下文显示是谁注入的，名称从日志里读，不靠客户端自己维护一张表。对你来说，这是“用户在 agent 运行中说话，这句话算下一轮还是算打断当前轮”的具体产品答案。</li>
+<li><strong>跳转</strong>：按 7-31 → 7-30 → 8-04 的顺序读。</li>
+</ul>
+<h5 id="paper-11-deepseek-harness-agent-note">11. DeepSeek Harness Agent Note：<a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/notes/archived/feature/2026-09-17-persistent-plan-cards.zh.md" rel="noopener">常驻计划卡片与侧边栏阅读</a></h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：DeepSeek Harness。页面写 Status: implemented，Archived: 2026-09-30。</li>
+<li><strong>发布日期</strong>：文件名日期 2026-09-17。</li>
+<li><strong>时长</strong>：约 <strong>10 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：计划审批结束后，计划本身以前不容易再找到。现在每次提交的计划在回合末尾留一张卡片，可以在侧边栏打开全文。重新打开旧计划不会恢复已经结束的审批，也不会授权实施。可以和 12-14 发过的“计划审阅是一次决定，不是一道题”对照。</li>
+</ul>
+<h5 id="paper-12-codex-as-a-platform-build-on-the-open-agent-harness-openai-developers-blog">12. <a href="https://developers.openai.com/blog/codex-as-a-platform" rel="noopener">Codex as a platform: build on the open agent harness</a> — OpenAI Developers Blog</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Nicolas Bonamy、Derrick Choi，OpenAI Developers Blog。</li>
+<li><strong>发布日期</strong>：文章的 Markdown 版本里有 <strong>2026-07-07</strong>。网页正文没有看到单独的日期标注。</li>
+<li><strong>时长</strong>：约 <strong>18 分钟</strong>。</li>
+<li><strong>为什么和你有关</strong>：文章说 App、命令行和 IDE 只是同一个开源 Codex harness 的几种用法。这个 harness 负责收集上下文、使用工具、在设定的边界内运行、请求批准。重点是把 agent 放进围绕具体工作设计的软件里，而不是让每个团队都搬进通用编码助手。适合用来想 harness 作为平台时，哪些部分该开放给别人组装。</li>
+<li><strong>跳转</strong>：看 “The reusable part is the agent loop”、“An open harness developers can inspect and adapt”、“Choose the right integration layer”。</li>
+</ul>
+<h5 id="paper-13-the-path-to-agi-runs-through-the-enterprise-the-a16z-show">13. <a href="https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m" rel="noopener">The Path to AGI Runs Through the Enterprise</a> — The a16z Show</h5>
+<ul>
+<li><strong>标签</strong>：补读</li>
+<li><strong>谁</strong>：Ronnie Chatterji，OpenAI Chief Economist。对谈者是 a16z 的 Tim Roughgarden 和 Scott Duke Kominers。</li>
+<li><strong>发布日期</strong>：a16z RSS 为 Sun, 20 Dec 2026 19:23:43 +0000，即北京时间 <strong>12-21 03:23</strong>（东京时间 04:23）。</li>
+<li><strong>时长</strong>：页面标 <strong>01:19:18</strong>，约 79 分钟。</li>
+<li><strong>文字稿</strong>：节目页没有看到官方文字稿。</li>
+<li><strong>为什么和你有关</strong>：讲企业怎么采用 AI、哪些组织拿到更多价值、token 预算、通用模型和专用模型，以及 AI 应该被看成资本、劳动还是一种新的生产要素。和你想跟踪的商业化、组织怎么用 agent 有关，但不是 harness 设计本身，所以放在最后。</li>
+<li><strong>跳转</strong>：页面没有章节时间戳，<strong>未确认</strong>分段。</li>
+</ul>
+<hr/>
+<h4 id="paper-4050">今天的上手（另计 40–50 分钟）</h4>
+<p>选一个正在运行的 agent 任务，在它工作的中途补一句要求，做两次：</p>
+<ol>
+<li>让补充要求排在这一轮之后，作为下一轮。</li>
+<li>让补充要求插进当前这一轮。</li>
+</ol>
+<p>记下三件事：界面有没有告诉你这句话是排队还是插话；agent 是在当前步骤里改方向，还是做完才看到；如果你按了停止，排队的那句后来有没有办法继续发出去。然后对照第 4 条的“继续发送队列”和第 10 条的插话设计，看你用的产品把这几种情况分开了没有。</p>
+<hr/>
+<h4 id="paper-_2">看过但今天不收</h4>
+<ul>
+<li><strong>OpenAI · Animating worlds</strong>（RSS 为 2026-12-23 00:00 GMT，即北京时间 12-23 08:00）：GPT-Ada 和动画创作的展示，不是 harness 或交互设计。</li>
+<li><strong>Latent Space · OpenAI Best Practices for Persistent Mode, Skydive and Dots</strong>（页面 Dec 23，RSS 2026-12-23 15:00 GMT，即北京时间 12-23 23:00）：作者是 Latent Space 的 Richard MacManus，访谈对象是 OpenAI 的 Vaibhav Srivastav。二手整理，页面标 7 min read。Persistent mode、Skydive 和 dots 之前已经发过一手材料。</li>
+<li><strong>Sam Altman · 关于联邦 AI 监管机构的长帖</strong>（北京时间 12-24 04:56）：政策主张。</li>
+<li><strong>Claude · 手机小组件、Projects 互发消息的发布帖</strong>：小组件是功能更新；Projects 互发消息昨天已作为条目发过。</li>
+<li><strong>Anthropic · 量子拓扑形式化的客座文章</strong>（2026-12-23）：科研文章。</li>
+<li><strong>a16z 12-22 Gemini 产品竞赛、12-23 重播</strong>：嘉宾不在目标公司，或是旧节目重播。</li>
+<li><strong>Lenny’s 12-23 · Microsoft Copilot</strong>：嘉宾不在目标公司。</li>
+<li><strong>Manus</strong>：博客列表最新仍是 12-08 的客户故事。这次检索没有看到 Manus 在 12-23 之后的新设计文章。</li>
+<li><strong>DeepSeek API</strong>：这次没有单独核对到 12-14 之后的新更新。</li>
+<li><strong>Lex Fridman</strong>：最新仍是 12-20 已发的 #507。<strong>Dwarkesh</strong>：最新仍是 12-22 的机器人一期。</li>
+</ul>
+<hr/>
+<p><em>生成于 2026-12-24（Asia/Tokyo）。条目均打开过页面、RSS、GitHub 或 X 核对日期。</em></p>
+</div>
+<a class="back-top" href="#top">↑ 顶部</a>
+</body>
+</html>
